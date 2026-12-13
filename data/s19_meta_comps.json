@@ -67,8 +67,8 @@
       "label": "林小北Lindo",
       "badge": "林小北",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDM2MDI4Ng==&mid=2247561256&idx=2&sn=fab30d9aa0bdb0435ba5c789fbffa7ae&chksm=e8f42c99df83a58f33f52375185bc1734279a2257388a0b0cc56af9cb59431ced43edb96bde1&scene=178&cur_album_id=1573037158184042498&search_click_id=#rd",
-      "subtitle": "微信公众号·林小北Lindo《云S19 12.11日梯度》(2026-12-11 · 18套含云顶码) + 一图流12-10~13 · 以最新为准 · 已恢复内置默认（2026-12-13 16:17）",
-      "updatedAt": "2026-12-13 16:17"
+      "subtitle": "微信公众号·林小北Lindo《云S19 12.11日梯度》(2026-12-11 · 18套含云顶码) + 一图流12-10~13 · 以最新为准 · 已恢复内置默认（2026-12-13 16:51）",
+      "updatedAt": "2026-12-13 16:51"
     }
   ],
   "transitions": [
@@ -190,7 +190,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     },
     {
       "id": "tr_slayer_viego_early",
@@ -310,7 +310,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     },
     {
       "id": "tr_bodyguard_jax_sera",
@@ -437,7 +437,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     },
     {
       "id": "tr_beach_pop",
@@ -582,7 +582,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     },
     {
       "id": "tr_jugg_trickshot",
@@ -730,7 +730,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     },
     {
       "id": "tr_prodigy_malz_amumu",
@@ -862,7 +862,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     },
     {
       "id": "tr_pentakill_slayer",
@@ -993,7 +993,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     },
     {
       "id": "tr_jazz_ez_fast9",
@@ -1124,7 +1124,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     },
     {
       "id": "tr_heartsteel_encore",
@@ -1256,7 +1256,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     },
     {
       "id": "tr_ionic_drummer",
@@ -1382,7 +1382,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     },
     {
       "id": "tr_truedamage_renegade",
@@ -1516,7 +1516,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     },
     {
       "id": "tr_hyperpop_mage",
@@ -1654,7 +1654,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     },
     {
       "id": "tr_rock_jazz",
@@ -1794,7 +1794,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     },
     {
       "id": "tr_kda_ap",
@@ -1912,7 +1912,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-13 16:17"
+      "updatedAt": "2026-12-13 16:51"
     }
   ],
   "endgameComps": [
@@ -3424,12 +3424,12 @@
     },
     {
       "id": "imp_renata_fd0212",
-      "name": "护卫 烈娜塔·戈拉斯克",
+      "name": "护卫武器（贾克斯 · 萨勒芬妮）",
       "tier": "S",
       "winRate": 20.5,
       "top4Rate": 55.2,
       "avgPlace": 4.16,
-      "source": "Tactics + OP.GG + Blitz",
+      "source": "Tactics + OP.GG + Blitz + 林小北Lindo",
       "playstyle": "6级慢搜",
       "paceType": "reroll",
       "paceLabel": "6级慢搜",
@@ -3811,17 +3811,10 @@
         "linxiaobei": {
           "rank": 2,
           "tier": "S",
-          "authors": [
-            "林小北Lindo"
-          ],
-          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDM2MDI4Ng==&mid=2247561256&idx=2&sn=fab30d9aa0bdb0435ba5c789fbffa7ae&chksm=e8f42c99df83a58f33f52375185bc1734279a2257388a0b0cc56af9cb59431ced43edb96bde1&scene=178&cur_album_id=1573037158184042498&search_click_id=#rd",
           "origName": "护卫武器",
-          "tags": [
-            "T0.5",
-            "6护卫"
-          ],
           "compCode": "0240f41340744a427411412438443000TFTSet19",
           "note": "12.11云梯度#2 · 护卫武器(贾克斯+芬妮6护卫) · 12-8视频双端T0.5 · 铲12-12已称内鬼(铲≠云)",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDM2MDI4Ng==&mid=2247561256&idx=2&sn=fab30d9aa0bdb0435ba5c789fbffa7ae&chksm=e8f42c99df83a58f33f52375185bc1734279a2257388a0b0cc56af9cb59431ced43edb96bde1&scene=178&cur_album_id=1573037158184042498&search_click_id=#rd",
           "avgPlace": 4.16,
           "top4": 55.2,
           "winRate": 20.5,
@@ -6823,7 +6816,7 @@
       "winRate": 16.7,
       "top4Rate": 54.2,
       "avgPlace": 4.25,
-      "source": "Tactics + OP.GG + Blitz",
+      "source": "Tactics + OP.GG + Blitz + 林小北Lindo",
       "playstyle": "7级D牌",
       "paceType": "reroll",
       "paceLabel": "7级D牌",
@@ -7197,17 +7190,10 @@
         "linxiaobei": {
           "rank": 11,
           "tier": "A",
-          "authors": [
-            "林小北Lindo"
-          ],
-          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDM2MDI4Ng==&mid=2247561256&idx=2&sn=fab30d9aa0bdb0435ba5c789fbffa7ae&chksm=e8f42c99df83a58f33f52375185bc1734279a2257388a0b0cc56af9cb59431ced43edb96bde1&scene=178&cur_album_id=1573037158184042498&search_click_id=#rd",
           "origName": "赌德莱文",
-          "tags": [
-            "T1",
-            "赌3费"
-          ],
           "compCode": "0244740540342d3f63ef40a3fa437435TFTSet19",
           "note": "12.11云梯度#11 · 12-13一图流云T1/铲T1.5 · 云顶主流3费赌 · 拿到巨九直接T0 · 收集者/秘银德莱文T0.5 · 起手俄洛伊+冰甲转专属可玩 · 码取12-13一图流",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDM2MDI4Ng==&mid=2247561256&idx=2&sn=fab30d9aa0bdb0435ba5c789fbffa7ae&chksm=e8f42c99df83a58f33f52375185bc1734279a2257388a0b0cc56af9cb59431ced43edb96bde1&scene=178&cur_album_id=1573037158184042498&search_click_id=#rd",
           "avgPlace": 4.25,
           "top4": 54.2,
           "winRate": 16.7,
