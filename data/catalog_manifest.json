@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "40a965b831e227be",
+  "updatedAt": "2026-12-13T06:20:47Z",
+  "metaUrl": "data/s19_meta_comps.json",
+  "counts": {
+    "sources": 9,
+    "transitions": 14,
+    "endgameComps": 45
+  }
+}
