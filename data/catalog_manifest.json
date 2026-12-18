@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "f80d4f42e6eb454a",
-  "updatedAt": "2026-12-18T10:27:05Z",
+  "catalogVersion": "371926899e18757d",
+  "updatedAt": "2026-12-18T20:27:00Z",
   "metaUrl": "data/s19_meta_comps.json",
   "baseVersion": "aba9faaa91208824",
   "baseUrl": "data/s19_base_catalog.json",
   "counts": {
     "sources": 9,
     "transitions": 14,
-    "endgameComps": 51,
+    "endgameComps": 53,
     "champions": 93,
     "items": 131,
     "augments": 369
