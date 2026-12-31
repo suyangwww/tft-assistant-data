@@ -19,24 +19,24 @@
       "label": "Tactics.tools",
       "badge": "Tactics",
       "url": "https://tactics.tools/zh/team-compositions/latest/gm",
-      "subtitle": "Tactics.tools 钻石+排位实时榜单（763,555 局样本 · 按平均排名从高到低 · 更新于 2026-12-31 12:06）",
-      "updatedAt": "2026-12-31 12:06"
+      "subtitle": "Tactics.tools 钻石+排位实时榜单（932,045 局样本 · 按平均排名从高到低 · 更新于 2026-12-31 21:48）",
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "opgg",
       "label": "OP.GG",
       "badge": "OP.GG",
       "url": "https://op.gg/tft/meta-trends/comps",
-      "subtitle": "OP.GG Patch 19.2b 全球排位实时榜单（548万场对局 · 按 OP.GG Tier 排序 · 更新于 2026-12-31 12:06）",
-      "updatedAt": "2026-12-31 12:06"
+      "subtitle": "OP.GG Patch 19.2b 全球排位实时榜单（546万场对局 · 按 OP.GG Tier 排序 · 更新于 2026-12-31 21:48）",
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "blitz",
       "label": "Blitz",
       "badge": "Blitz",
       "url": "https://blitz.gg/tft/comps",
-      "subtitle": "Blitz.gg 全球铂金+实时榜单（按 Blitz Tier 排序 · 含实时站位 · 更新于 2026-12-31 12:06）",
-      "updatedAt": "2026-12-31 12:06"
+      "subtitle": "Blitz.gg 全球铂金+实时榜单（按 Blitz Tier 排序 · 含实时站位 · 更新于 2026-12-31 21:48）",
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "bilibili",
@@ -187,7 +187,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-31 12:06"
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "tr_kda_ap",
@@ -289,7 +289,7 @@
         "linxiaobei"
       ],
       "sourceStats": {},
-      "updatedAt": "2026-12-31 12:06"
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "tr_classical_guard",
@@ -410,127 +410,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-31 12:06"
-    },
-    {
-      "id": "tr_slayer_viego_early",
-      "name": "4舞者+EMO · 爆佛耶戈阿木木连胜叠层",
-      "winRate": 57.3,
-      "avgPlace": 4.01,
-      "level": "Lv.1~6",
-      "source": "Tactics + OP.GG + Blitz + 兔顶之弈 + 林小北Lindo",
-      "sourceIds": [
-        "tactics",
-        "opgg",
-        "blitz",
-        "tuding",
-        "linxiaobei"
-      ],
-      "traits": [
-        "舞者",
-        "EMO",
-        "五杀乐队",
-        "心之钢"
-      ],
-      "targetComps": [
-        "slayer_briar",
-        "draven_viego",
-        "pentakill_morde"
-      ],
-      "tip": "开局野怪直接爆佛耶戈必走！尽早让佛耶戈带饮血/血手/夜刃收割叠层，搭配凯隐+卡特+贝蕾亚开 4 舞者，阿木木孤立顶 1 排中吃满 EMO 双抗，7 级慢 D 三星佛耶戈+阿木木+贝蕾亚。",
-      "boardLayout": [
-        {
-          "id": "amumu",
-          "r": 0,
-          "c": 3,
-          "role": "tank"
-        },
-        {
-          "id": "olaf",
-          "r": 2,
-          "c": 1
-        },
-        {
-          "id": "katarina",
-          "r": 2,
-          "c": 2
-        },
-        {
-          "id": "kayn",
-          "r": 2,
-          "c": 4
-        },
-        {
-          "id": "viego",
-          "r": 2,
-          "c": 5,
-          "role": "carry"
-        },
-        {
-          "id": "briar",
-          "r": 2,
-          "c": 6,
-          "role": "carry"
-        }
-      ],
-      "carryItems": {
-        "viego": [
-          "bloodthirster",
-          "steraks",
-          "edge_of_night"
-        ],
-        "briar": [
-          "titans_resolve",
-          "bloodthirster",
-          "steraks"
-        ],
-        "amumu": [
-          "gargoyle",
-          "warmog",
-          "spirit_visage"
-        ]
-      },
-      "upgrades": [
-        {
-          "from": "olaf",
-          "to": [
-            "garen",
-            "yone"
-          ],
-          "note": "7~8级补永恩+亚索开满6舞者，8级挂盖伦开2编舞带日炎薄暮"
-        }
-      ],
-      "sourceStats": {
-        "blitz": {
-          "avgPlace": 3.74,
-          "top4": 60.6,
-          "boards": 20721,
-          "avpImprove": -0.42,
-          "holders": [],
-          "clusterIds": [
-            "7"
-          ]
-        },
-        "opgg": {
-          "avgPlace": 4.32,
-          "top4": 53.5,
-          "winRate": 11.1,
-          "count": 75979,
-          "matchedComps": [
-            "舞者 佛耶戈"
-          ]
-        },
-        "tactics": {
-          "avgPlace": 4.34,
-          "top4": 53.2,
-          "winRate": 12.3,
-          "count": 4438,
-          "matchedComps": [
-            "舞者 佛耶戈·阿木木"
-          ]
-        }
-      },
-      "updatedAt": "2026-12-31 12:06"
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "tr_truedamage_renegade",
@@ -647,31 +527,151 @@
           ]
         },
         "opgg": {
-          "avgPlace": 4.11,
-          "top4": 58.1,
-          "winRate": 14.2,
-          "count": 361526,
+          "avgPlace": 4.12,
+          "top4": 57.8,
+          "winRate": 14.1,
+          "count": 358412,
           "matchedComps": [
             "非主流 奇亚娜"
           ]
         },
         "tactics": {
-          "avgPlace": 4.07,
-          "top4": 58.7,
-          "winRate": 14.6,
-          "count": 56809,
+          "avgPlace": 4.06,
+          "top4": 58.9,
+          "winRate": 14.8,
+          "count": 69739,
           "matchedComps": [
             "非主流 奇亚娜·伊芙琳",
             "真实伤害 赛娜·阿木木"
           ]
         }
       },
-      "updatedAt": "2026-12-31 12:06"
+      "updatedAt": "2026-12-31 21:48"
+    },
+    {
+      "id": "tr_slayer_viego_early",
+      "name": "4舞者+EMO · 爆佛耶戈阿木木连胜叠层",
+      "winRate": 57.1,
+      "avgPlace": 4.02,
+      "level": "Lv.1~6",
+      "source": "Tactics + OP.GG + Blitz + 兔顶之弈 + 林小北Lindo",
+      "sourceIds": [
+        "tactics",
+        "opgg",
+        "blitz",
+        "tuding",
+        "linxiaobei"
+      ],
+      "traits": [
+        "舞者",
+        "EMO",
+        "五杀乐队",
+        "心之钢"
+      ],
+      "targetComps": [
+        "slayer_briar",
+        "draven_viego",
+        "pentakill_morde"
+      ],
+      "tip": "开局野怪直接爆佛耶戈必走！尽早让佛耶戈带饮血/血手/夜刃收割叠层，搭配凯隐+卡特+贝蕾亚开 4 舞者，阿木木孤立顶 1 排中吃满 EMO 双抗，7 级慢 D 三星佛耶戈+阿木木+贝蕾亚。",
+      "boardLayout": [
+        {
+          "id": "amumu",
+          "r": 0,
+          "c": 3,
+          "role": "tank"
+        },
+        {
+          "id": "olaf",
+          "r": 2,
+          "c": 1
+        },
+        {
+          "id": "katarina",
+          "r": 2,
+          "c": 2
+        },
+        {
+          "id": "kayn",
+          "r": 2,
+          "c": 4
+        },
+        {
+          "id": "viego",
+          "r": 2,
+          "c": 5,
+          "role": "carry"
+        },
+        {
+          "id": "briar",
+          "r": 2,
+          "c": 6,
+          "role": "carry"
+        }
+      ],
+      "carryItems": {
+        "viego": [
+          "bloodthirster",
+          "steraks",
+          "edge_of_night"
+        ],
+        "briar": [
+          "titans_resolve",
+          "bloodthirster",
+          "steraks"
+        ],
+        "amumu": [
+          "gargoyle",
+          "warmog",
+          "spirit_visage"
+        ]
+      },
+      "upgrades": [
+        {
+          "from": "olaf",
+          "to": [
+            "garen",
+            "yone"
+          ],
+          "note": "7~8级补永恩+亚索开满6舞者，8级挂盖伦开2编舞带日炎薄暮"
+        }
+      ],
+      "sourceStats": {
+        "blitz": {
+          "avgPlace": 3.74,
+          "top4": 60.6,
+          "boards": 20721,
+          "avpImprove": -0.42,
+          "holders": [],
+          "clusterIds": [
+            "7"
+          ]
+        },
+        "opgg": {
+          "avgPlace": 4.34,
+          "top4": 53.0,
+          "winRate": 10.8,
+          "count": 77804,
+          "matchedComps": [
+            "舞者 佛耶戈"
+          ]
+        },
+        "tactics": {
+          "avgPlace": 4.36,
+          "top4": 52.6,
+          "winRate": 11.8,
+          "count": 5583,
+          "matchedComps": [
+            "舞者 阿木木·佛耶戈"
+          ]
+        }
+      },
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "tr_jugg_trickshot",
       "name": "主宰+花式射手 · 奥拉夫纳尔打工",
-      "winRate": 56.9,
+      "winRate": 57.0,
       "avgPlace": 4.03,
       "level": "Lv.1~6",
       "source": "Tactics + OP.GG + Blitz + B站攻略 + 犬狐狸 + 兔顶之弈 + 林小北Lindo",
@@ -790,10 +790,10 @@
           ]
         },
         "opgg": {
-          "avgPlace": 4.32,
-          "top4": 53.4,
-          "winRate": 13.1,
-          "count": 753093,
+          "avgPlace": 4.31,
+          "top4": 53.6,
+          "winRate": 13.2,
+          "count": 746451,
           "matchedComps": [
             "大触打击乐 德莱文/卡莎",
             "花式射手 德莱文/卡莎",
@@ -801,23 +801,23 @@
           ]
         },
         "tactics": {
-          "avgPlace": 4.24,
-          "top4": 55.3,
-          "winRate": 13.0,
-          "count": 107185,
+          "avgPlace": 4.23,
+          "top4": 55.4,
+          "winRate": 13.1,
+          "count": 131710,
           "matchedComps": [
             "花式射手 卡莎·德莱文",
             "主宰 薇恩·扎克"
           ]
         }
       },
-      "updatedAt": "2026-12-31 12:06"
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "tr_beach_pop",
       "name": "3海之歌+2主唱 · 塔里克佐伊乐器回血",
-      "winRate": 56.0,
-      "avgPlace": 4.12,
+      "winRate": 56.4,
+      "avgPlace": 4.1,
       "level": "Lv.1~6",
       "source": "Tactics + OP.GG + Blitz + B站攻略 + 林小北Lindo",
       "traits": [
@@ -935,32 +935,32 @@
           ]
         },
         "opgg": {
-          "avgPlace": 4.29,
-          "top4": 55.6,
-          "winRate": 9.4,
-          "count": 202392,
+          "avgPlace": 4.21,
+          "top4": 57.0,
+          "winRate": 9.8,
+          "count": 182160,
           "matchedComps": [
             "主宰 艾希",
             "海之歌 塔莉垭/格雷福斯"
           ]
         },
         "tactics": {
-          "avgPlace": 4.58,
-          "top4": 49.9,
+          "avgPlace": 4.57,
+          "top4": 50.0,
           "winRate": 6.4,
-          "count": 14738,
+          "count": 17933,
           "matchedComps": [
             "海之歌 艾希·安妮",
             "海之歌 扎克·塔莉垭"
           ]
         }
       },
-      "updatedAt": "2026-12-31 12:06"
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "tr_prodigy_malz_amumu",
       "name": "3天才+EMO · 玛尔扎哈阿木木攒乐器",
-      "winRate": 55.6,
+      "winRate": 55.5,
       "avgPlace": 4.09,
       "level": "Lv.1~6",
       "source": "Tactics + OP.GG + Blitz + 兔顶之弈",
@@ -1070,30 +1070,30 @@
         },
         "opgg": {
           "avgPlace": 4.38,
-          "top4": 51.8,
-          "winRate": 12.7,
-          "count": 128630,
+          "top4": 51.9,
+          "winRate": 12.6,
+          "count": 129462,
           "matchedComps": [
             "天才 玛尔扎哈"
           ]
         },
         "tactics": {
-          "avgPlace": 4.39,
-          "top4": 51.3,
+          "avgPlace": 4.4,
+          "top4": 51.1,
           "winRate": 13.6,
-          "count": 6260,
+          "count": 7773,
           "matchedComps": [
             "天才 玛尔扎哈·阿木木"
           ]
         }
       },
-      "updatedAt": "2026-12-31 12:06"
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "tr_pentakill_slayer",
       "name": "3五杀+2舞者 · 奥拉夫纳尔卡特连胜",
-      "winRate": 54.4,
-      "avgPlace": 4.16,
+      "winRate": 54.5,
+      "avgPlace": 4.15,
       "level": "Lv.1~6",
       "source": "Tactics + OP.GG + Blitz + 犬狐狸 + 兔顶之弈",
       "traits": [
@@ -1212,10 +1212,10 @@
           ]
         },
         "opgg": {
-          "avgPlace": 4.41,
-          "top4": 51.3,
-          "winRate": 12.0,
-          "count": 237672,
+          "avgPlace": 4.39,
+          "top4": 51.6,
+          "winRate": 12.2,
+          "count": 234758,
           "matchedComps": [
             "编舞师 莫德凯撒",
             "五杀乐队 莫德凯撒"
@@ -1223,15 +1223,15 @@
         },
         "tactics": {
           "avgPlace": 4.48,
-          "top4": 49.9,
-          "winRate": 12.5,
-          "count": 14353,
+          "top4": 50.0,
+          "winRate": 12.4,
+          "count": 17720,
           "matchedComps": [
             "五杀乐队 莫德凯撒·约里克"
           ]
         }
       },
-      "updatedAt": "2026-12-31 12:06"
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "tr_bodyguard_jax_sera",
@@ -1342,31 +1342,31 @@
           ]
         },
         "opgg": {
-          "avgPlace": 4.29,
+          "avgPlace": 4.3,
           "top4": 53.5,
-          "winRate": 17.3,
-          "count": 306467,
+          "winRate": 17.2,
+          "count": 305196,
           "matchedComps": [
             "护卫 贾克斯"
           ]
         },
         "tactics": {
           "avgPlace": 4.28,
-          "top4": 53.7,
-          "winRate": 18.0,
-          "count": 45260,
+          "top4": 53.6,
+          "winRate": 17.9,
+          "count": 55612,
           "matchedComps": [
             "护卫 贾克斯·萨勒芬妮"
           ]
         }
       },
-      "updatedAt": "2026-12-31 12:06"
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "tr_rock_jazz",
       "name": "3摇滚+2安可 · 奥拉夫韦鲁斯过渡",
-      "winRate": 53.1,
-      "avgPlace": 4.4,
+      "winRate": 53.4,
+      "avgPlace": 4.39,
       "level": "Lv.1~6",
       "source": "Tactics + OP.GG + B站攻略",
       "traits": [
@@ -1467,31 +1467,31 @@
       ],
       "sourceStats": {
         "opgg": {
-          "avgPlace": 4.32,
-          "top4": 54.9,
-          "winRate": 8.6,
-          "count": 250550,
+          "avgPlace": 4.31,
+          "top4": 55.1,
+          "winRate": 8.7,
+          "count": 247092,
           "matchedComps": [
             "迅击鼓手 凯尔"
           ]
         },
         "tactics": {
-          "avgPlace": 4.48,
-          "top4": 51.3,
-          "winRate": 6.1,
-          "count": 35625,
+          "avgPlace": 4.47,
+          "top4": 51.6,
+          "winRate": 6.2,
+          "count": 43604,
           "matchedComps": [
             "五杀乐队 凯尔·约里克"
           ]
         }
       },
-      "updatedAt": "2026-12-31 12:06"
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "tr_hyperpop_mage",
       "name": "高能流行+法师 · 2★吉格斯早解芬妮",
-      "winRate": 49.1,
-      "avgPlace": 4.45,
+      "winRate": 49.2,
+      "avgPlace": 4.44,
       "level": "Lv.1~6",
       "source": "Tactics + OP.GG + Blitz + B站攻略 + 犬狐狸 + 兔顶之弈 + 林小北Lindo",
       "traits": [
@@ -1607,31 +1607,31 @@
           ]
         },
         "opgg": {
-          "avgPlace": 4.62,
-          "top4": 47.4,
-          "winRate": 14.4,
-          "count": 135425,
+          "avgPlace": 4.61,
+          "top4": 47.5,
+          "winRate": 14.3,
+          "count": 133194,
           "matchedComps": [
             "高能流行 萨勒芬妮"
           ]
         },
         "tactics": {
-          "avgPlace": 4.92,
-          "top4": 40.9,
+          "avgPlace": 4.91,
+          "top4": 41.2,
           "winRate": 10.6,
-          "count": 7385,
+          "count": 9004,
           "matchedComps": [
             "高能流行 可酷伯·萨勒芬妮"
           ]
         }
       },
-      "updatedAt": "2026-12-31 12:06"
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "tr_heartsteel_encore",
       "name": "3心之钢+2安可 · 瑟提EZ速升公式",
-      "winRate": 48.9,
-      "avgPlace": 4.48,
+      "winRate": 49.0,
+      "avgPlace": 4.47,
       "level": "Lv.1~6",
       "source": "Tactics + OP.GG + Blitz + B站攻略 + 兔顶之弈 + 林小北Lindo",
       "traits": [
@@ -1749,33 +1749,33 @@
           ]
         },
         "opgg": {
-          "avgPlace": 4.6,
-          "top4": 47.9,
-          "winRate": 12.2,
-          "count": 645003,
+          "avgPlace": 4.59,
+          "top4": 48.1,
+          "winRate": 12.3,
+          "count": 636986,
           "matchedComps": [
             "护卫 阿狸",
             "心之钢 厄斐琉斯"
           ]
         },
         "tactics": {
-          "avgPlace": 4.74,
-          "top4": 45.0,
-          "winRate": 9.2,
-          "count": 97174,
+          "avgPlace": 4.73,
+          "top4": 45.3,
+          "winRate": 9.4,
+          "count": 119726,
           "matchedComps": [
             "心之钢 厄斐琉斯·永恩",
             "大触打击乐 阿狸·盖伦"
           ]
         }
       },
-      "updatedAt": "2026-12-31 12:06"
+      "updatedAt": "2026-12-31 21:48"
     },
     {
       "id": "tr_jazz_ez_fast9",
       "name": "多羁绊拼多多 · EZ卢锡安加里奥速九",
-      "winRate": 47.6,
-      "avgPlace": 4.58,
+      "winRate": 47.8,
+      "avgPlace": 4.57,
       "level": "Lv.1~6",
       "source": "Tactics + OP.GG + Blitz + 兔顶之弈 + 林小北Lindo",
       "sourceIds": [
@@ -1876,20 +1876,19 @@
           ]
         },
         "opgg": {
-          "avgPlace": 4.4,
-          "top4": 51.7,
-          "winRate": 13.6,
-          "count": 354699,
+          "avgPlace": 4.39,
+          "top4": 51.9,
+          "winRate": 13.7,
+          "count": 331997,
           "matchedComps": [
-            "古典乐 烬",
-            "法师 巴德"
+            "古典乐 烬"
           ]
         },
         "tactics": {
-          "avgPlace": 4.81,
-          "top4": 43.5,
-          "winRate": 9.0,
-          "count": 33240,
+          "avgPlace": 4.79,
+          "top4": 43.9,
+          "winRate": 9.1,
+          "count": 40536,
           "matchedComps": [
             "古典乐 锤石·烬",
             "爵士乐 巴德·阿木木",
@@ -1897,7 +1896,7 @@
           ]
         }
       },
-      "updatedAt": "2026-12-31 12:06"
+      "updatedAt": "2026-12-31 21:48"
     }
   ],
   "endgameComps": [
@@ -3530,9 +3529,9 @@
       "id": "imp_vladimir_13941e",
       "name": "法师 弗拉基米尔",
       "tier": "A",
-      "winRate": 19.5,
-      "top4Rate": 51.4,
-      "avgPlace": 4.33,
+      "winRate": 19.6,
+      "top4Rate": 51.5,
+      "avgPlace": 4.32,
       "source": "OP.GG + Blitz",
       "playstyle": "速9运营",
       "paceType": "fast9",
@@ -3747,15 +3746,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 28,
+          "rank": 29,
           "tier": "B",
-          "avgPlace": 4.66,
-          "top4": 45.32,
-          "winRate": 16.29,
+          "avgPlace": 4.65,
+          "top4": 45.52,
+          "winRate": 16.42,
           "tags": [],
           "origName": "法师 弗拉基米尔",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/be52d8bcfc01e623dc42f8f5d200c4d1",
-          "count": 199543,
+          "count": 222425,
           "boardLayout": [
             {
               "id": "jax",
@@ -3837,7 +3836,7 @@
             "4-2 升8稳血",
             "5-1 上9大搜"
           ],
-          "earlyTip": "OP.GG 排位统计（199,543 场 · 前四率 45.3% · 均名 4.66），推荐按速9运营节奏运营。",
+          "earlyTip": "OP.GG 排位统计（222,425 场 · 前四率 45.5% · 均名 4.65），推荐按速9运营节奏运营。",
           "unlockTip": "目标 9 人口成型，核心羁绊 电子舞曲/护卫/迅击鼓手。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -3848,9 +3847,9 @@
       "id": "imp_yasuo_12a1a0",
       "name": "真实伤害 赛娜 凯南",
       "tier": "A",
-      "winRate": 18.3,
+      "winRate": 18.4,
       "top4Rate": 57.2,
-      "avgPlace": 4.11,
+      "avgPlace": 4.1,
       "source": "Tactics + Blitz",
       "playstyle": "7级D牌",
       "paceType": "reroll",
@@ -4076,16 +4075,16 @@
         "tactics": {
           "rank": 10,
           "tier": "A",
-          "avgPlace": 4.48,
-          "top4": 50.4,
-          "winRate": 15.25,
+          "avgPlace": 4.47,
+          "top4": 50.5,
+          "winRate": 15.37,
           "tags": [
             "7级D牌",
             "高吃鸡率"
           ],
           "origName": "真实伤害 赛娜 & 阿木木",
           "url": "https://tactics.tools/zh/team-builder/0240f4213ef3fc42643943c43d43e3eaTFTSet19",
-          "count": 10456,
+          "count": 12654,
           "boardLayout": [
             {
               "id": "akali",
@@ -4135,16 +4134,16 @@
             }
           ],
           "carryItems": {
+            "yasuo": [
+              "steraks",
+              "hand_of_justice",
+              "bloodthirster"
+            ],
             "senna": [
               "shojin",
               "infinity_edge",
               "blue_buff"
             ],
-            "yasuo": [
-              "steraks",
-              "bloodthirster",
-              "hand_of_justice"
-            ],
             "amumu": [
               "gargoyle",
               "crownguard",
@@ -4160,306 +4159,9 @@
             "4-1 升7慢D追3★",
             "成型后上8补羁绊"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（10,456 局样本 · 均名 4.48），按7级D牌节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（12,654 局样本 · 均名 4.47），按7级D牌节奏成型。",
           "unlockTip": "核心围绕 赛娜 / 阿木木 与 真实伤害/音乐制作人 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
-        }
-      }
-    },
-    {
-      "id": "imp_draven_89be2b",
-      "name": "K/DA 卡莎/德莱文",
-      "tier": "S",
-      "winRate": 17.9,
-      "top4Rate": 54.7,
-      "avgPlace": 4.19,
-      "source": "OP.GG + Blitz",
-      "playstyle": "7级D牌",
-      "paceType": "reroll",
-      "paceLabel": "7级D牌",
-      "levelTimeline": [
-        "2-1 升4",
-        "2-5 升5",
-        "3-2 升6",
-        "4-1 升7慢D追3★",
-        "成型后上8补羁绊"
-      ],
-      "keyTraits": [
-        "K/DA",
-        "花式射手",
-        "护卫",
-        "大触打击乐"
-      ],
-      "keyComponents": [
-        "giants_belt",
-        "recurve_bow",
-        "negatron_cloak",
-        "sparring_gloves",
-        "tear"
-      ],
-      "augmentTags": [
-        "reroll",
-        "combat"
-      ],
-      "earlyTip": "OP.GG 排位统计（5,158 场 · 前四率 44.9% · 均名 4.73），推荐按7级D牌节奏运营。",
-      "unlockTip": "目标 7 人口成型，核心羁绊 K/DA/花式射手/护卫。",
-      "warning": "",
-      "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。",
-      "boardLayout": [
-        {
-          "id": "gragas",
-          "r": 0,
-          "c": 1
-        },
-        {
-          "id": "illaoi",
-          "r": 0,
-          "c": 2
-        },
-        {
-          "id": "amumu",
-          "r": 0,
-          "c": 3,
-          "star": 3
-        },
-        {
-          "id": "braum",
-          "r": 0,
-          "c": 4,
-          "role": "tank",
-          "star": 3
-        },
-        {
-          "id": "draven",
-          "r": 3,
-          "c": 0,
-          "role": "carry",
-          "star": 3
-        },
-        {
-          "id": "kaisa",
-          "r": 3,
-          "c": 1,
-          "role": "carry",
-          "star": 3
-        },
-        {
-          "id": "twistedfate",
-          "r": 3,
-          "c": 5
-        },
-        {
-          "id": "vayne",
-          "r": 3,
-          "c": 6
-        }
-      ],
-      "carryItems": {
-        "braum": [
-          "gargoyle",
-          "spirit_visage",
-          "warmog"
-        ],
-        "draven": [
-          "infinity_edge",
-          "shojin",
-          "strikers_flail"
-        ],
-        "kaisa": [
-          "guinsoo",
-          "krakens_fury",
-          "last_whisper"
-        ],
-        "amumu": [
-          "crownguard",
-          "gargoyle",
-          "spirit_visage"
-        ]
-      },
-      "hasHeroAug": false,
-      "sourceRanks": {
-        "blitz": {
-          "rank": 26,
-          "tier": "B",
-          "avgPlace": 4.15,
-          "top4": 55.4,
-          "winRate": 18.2,
-          "origName": "花式射手 K/DA 德莱文",
-          "url": "https://blitz.gg/tft/comps/c_riuudg4d",
-          "count": 28696,
-          "boardLayout": [
-            {
-              "id": "gragas",
-              "r": 0,
-              "c": 1
-            },
-            {
-              "id": "illaoi",
-              "r": 0,
-              "c": 2
-            },
-            {
-              "id": "amumu",
-              "r": 0,
-              "c": 3,
-              "star": 3
-            },
-            {
-              "id": "braum",
-              "r": 0,
-              "c": 4,
-              "role": "tank",
-              "star": 3
-            },
-            {
-              "id": "draven",
-              "r": 3,
-              "c": 0,
-              "role": "carry",
-              "star": 3
-            },
-            {
-              "id": "kaisa",
-              "r": 3,
-              "c": 1,
-              "role": "carry",
-              "star": 3
-            },
-            {
-              "id": "twistedfate",
-              "r": 3,
-              "c": 5
-            },
-            {
-              "id": "vayne",
-              "r": 3,
-              "c": 6
-            }
-          ],
-          "carryItems": {
-            "braum": [
-              "gargoyle",
-              "spirit_visage",
-              "warmog"
-            ],
-            "draven": [
-              "infinity_edge",
-              "shojin",
-              "strikers_flail"
-            ],
-            "kaisa": [
-              "guinsoo",
-              "krakens_fury",
-              "last_whisper"
-            ],
-            "amumu": [
-              "crownguard",
-              "gargoyle",
-              "spirit_visage"
-            ]
-          },
-          "paceType": "reroll",
-          "paceLabel": "7级D牌",
-          "levelTimeline": [
-            "2-1 升4",
-            "2-5 升5",
-            "3-2 升6",
-            "3-5 升7"
-          ],
-          "earlyTip": "Blitz.gg 全球铂金+实时数据（28,696 场 · 前四率 55.4% · 均名 4.15），推荐按7级D牌节奏运行。",
-          "unlockTip": "核心羁绊 花式射手/大触打击乐/K/DA，优先给主力输出与前排凑齐三件套。",
-          "warning": "",
-          "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
-        },
-        "opgg": {
-          "rank": 6,
-          "tier": "S",
-          "avgPlace": 4.23,
-          "top4": 53.95,
-          "winRate": 17.7,
-          "tags": [],
-          "origName": "花式射手 德莱文/卡莎",
-          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/80b1ee9f885f498066d081cd60fd151f",
-          "count": 16869,
-          "boardLayout": [
-            {
-              "id": "braum",
-              "r": 0,
-              "c": 2,
-              "star": 3
-            },
-            {
-              "id": "amumu",
-              "r": 0,
-              "c": 3,
-              "role": "tank",
-              "star": 3
-            },
-            {
-              "id": "gragas",
-              "r": 0,
-              "c": 4
-            },
-            {
-              "id": "kaisa",
-              "r": 3,
-              "c": 0,
-              "role": "carry",
-              "star": 3
-            },
-            {
-              "id": "twistedfate",
-              "r": 3,
-              "c": 1
-            },
-            {
-              "id": "vayne",
-              "r": 3,
-              "c": 5
-            },
-            {
-              "id": "draven",
-              "r": 3,
-              "c": 6,
-              "role": "carry",
-              "star": 3
-            }
-          ],
-          "carryItems": {
-            "draven": [
-              "infinity_edge",
-              "shojin",
-              "last_whisper"
-            ],
-            "kaisa": [
-              "guinsoo",
-              "krakens_fury",
-              "last_whisper"
-            ],
-            "amumu": [
-              "gargoyle",
-              "spirit_visage",
-              "crownguard"
-            ],
-            "braum": [
-              "gargoyle",
-              "spirit_visage",
-              "warmog"
-            ]
-          },
-          "paceType": "reroll",
-          "paceLabel": "7级D牌",
-          "levelTimeline": [
-            "2-1 升4",
-            "2-5 升5",
-            "3-2 升6",
-            "4-1 升7慢D追3★",
-            "成型后上8补羁绊"
-          ],
-          "earlyTip": "OP.GG 排位统计（16,869 场 · 前四率 54.0% · 均名 4.23），推荐按7级D牌节奏运营。",
-          "unlockTip": "目标 7 人口成型，核心羁绊 花式射手/大触打击乐/主宰。",
-          "warning": "",
-          "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
         }
       }
     },
@@ -4666,6 +4368,303 @@
           "unlockTip": "拉露恩需7级+4个不同的【心之钢】或【天才】弈子；8级先开2经纪人，上9补蒙多开满3经纪人+3大触+3心之钢+2天才+2护卫+2主唱+2安可（7大羁绊零废位）！",
           "warning": "大触打击乐混音台平分【血量 + 法强】；务必把主C拉露恩放进经纪人【聚光灯格】吃满法强与回蓝！",
           "positionTip": "蒙多与蕾欧娜/布隆/俄洛伊/瑟提顶1排，奎桑提2排保护，拉露恩站经纪人聚光灯格主C输出，悠米与妮蔻沉底4排补减魔抗与2安可。"
+        }
+      }
+    },
+    {
+      "id": "imp_draven_89be2b",
+      "name": "K/DA 卡莎/德莱文",
+      "tier": "S",
+      "winRate": 17.6,
+      "top4Rate": 54.8,
+      "avgPlace": 4.19,
+      "source": "OP.GG + Blitz",
+      "playstyle": "7级D牌",
+      "paceType": "reroll",
+      "paceLabel": "7级D牌",
+      "levelTimeline": [
+        "2-1 升4",
+        "2-5 升5",
+        "3-2 升6",
+        "4-1 升7慢D追3★",
+        "成型后上8补羁绊"
+      ],
+      "keyTraits": [
+        "K/DA",
+        "花式射手",
+        "护卫",
+        "大触打击乐"
+      ],
+      "keyComponents": [
+        "giants_belt",
+        "recurve_bow",
+        "negatron_cloak",
+        "sparring_gloves",
+        "tear"
+      ],
+      "augmentTags": [
+        "reroll",
+        "combat"
+      ],
+      "earlyTip": "OP.GG 排位统计（5,158 场 · 前四率 44.9% · 均名 4.73），推荐按7级D牌节奏运营。",
+      "unlockTip": "目标 7 人口成型，核心羁绊 K/DA/花式射手/护卫。",
+      "warning": "",
+      "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。",
+      "boardLayout": [
+        {
+          "id": "gragas",
+          "r": 0,
+          "c": 1
+        },
+        {
+          "id": "illaoi",
+          "r": 0,
+          "c": 2
+        },
+        {
+          "id": "amumu",
+          "r": 0,
+          "c": 3,
+          "star": 3
+        },
+        {
+          "id": "braum",
+          "r": 0,
+          "c": 4,
+          "role": "tank",
+          "star": 3
+        },
+        {
+          "id": "draven",
+          "r": 3,
+          "c": 0,
+          "role": "carry",
+          "star": 3
+        },
+        {
+          "id": "kaisa",
+          "r": 3,
+          "c": 1,
+          "role": "carry",
+          "star": 3
+        },
+        {
+          "id": "twistedfate",
+          "r": 3,
+          "c": 5
+        },
+        {
+          "id": "vayne",
+          "r": 3,
+          "c": 6
+        }
+      ],
+      "carryItems": {
+        "braum": [
+          "gargoyle",
+          "spirit_visage",
+          "warmog"
+        ],
+        "draven": [
+          "infinity_edge",
+          "shojin",
+          "strikers_flail"
+        ],
+        "kaisa": [
+          "guinsoo",
+          "krakens_fury",
+          "last_whisper"
+        ],
+        "amumu": [
+          "crownguard",
+          "gargoyle",
+          "spirit_visage"
+        ]
+      },
+      "hasHeroAug": false,
+      "sourceRanks": {
+        "blitz": {
+          "rank": 26,
+          "tier": "B",
+          "avgPlace": 4.15,
+          "top4": 55.4,
+          "winRate": 18.2,
+          "origName": "花式射手 K/DA 德莱文",
+          "url": "https://blitz.gg/tft/comps/c_riuudg4d",
+          "count": 28696,
+          "boardLayout": [
+            {
+              "id": "gragas",
+              "r": 0,
+              "c": 1
+            },
+            {
+              "id": "illaoi",
+              "r": 0,
+              "c": 2
+            },
+            {
+              "id": "amumu",
+              "r": 0,
+              "c": 3,
+              "star": 3
+            },
+            {
+              "id": "braum",
+              "r": 0,
+              "c": 4,
+              "role": "tank",
+              "star": 3
+            },
+            {
+              "id": "draven",
+              "r": 3,
+              "c": 0,
+              "role": "carry",
+              "star": 3
+            },
+            {
+              "id": "kaisa",
+              "r": 3,
+              "c": 1,
+              "role": "carry",
+              "star": 3
+            },
+            {
+              "id": "twistedfate",
+              "r": 3,
+              "c": 5
+            },
+            {
+              "id": "vayne",
+              "r": 3,
+              "c": 6
+            }
+          ],
+          "carryItems": {
+            "braum": [
+              "gargoyle",
+              "spirit_visage",
+              "warmog"
+            ],
+            "draven": [
+              "infinity_edge",
+              "shojin",
+              "strikers_flail"
+            ],
+            "kaisa": [
+              "guinsoo",
+              "krakens_fury",
+              "last_whisper"
+            ],
+            "amumu": [
+              "crownguard",
+              "gargoyle",
+              "spirit_visage"
+            ]
+          },
+          "paceType": "reroll",
+          "paceLabel": "7级D牌",
+          "levelTimeline": [
+            "2-1 升4",
+            "2-5 升5",
+            "3-2 升6",
+            "3-5 升7"
+          ],
+          "earlyTip": "Blitz.gg 全球铂金+实时数据（28,696 场 · 前四率 55.4% · 均名 4.15），推荐按7级D牌节奏运行。",
+          "unlockTip": "核心羁绊 花式射手/大触打击乐/K/DA，优先给主力输出与前排凑齐三件套。",
+          "warning": "",
+          "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
+        },
+        "opgg": {
+          "rank": 6,
+          "tier": "S",
+          "avgPlace": 4.23,
+          "top4": 54.14,
+          "winRate": 16.91,
+          "tags": [],
+          "origName": "花式射手 德莱文/卡莎",
+          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/80b1ee9f885f498066d081cd60fd151f",
+          "count": 17523,
+          "boardLayout": [
+            {
+              "id": "braum",
+              "r": 0,
+              "c": 2,
+              "star": 3
+            },
+            {
+              "id": "amumu",
+              "r": 0,
+              "c": 3,
+              "role": "tank",
+              "star": 3
+            },
+            {
+              "id": "gragas",
+              "r": 0,
+              "c": 4
+            },
+            {
+              "id": "kaisa",
+              "r": 3,
+              "c": 0,
+              "role": "carry",
+              "star": 3
+            },
+            {
+              "id": "twistedfate",
+              "r": 3,
+              "c": 1
+            },
+            {
+              "id": "vayne",
+              "r": 3,
+              "c": 5
+            },
+            {
+              "id": "draven",
+              "r": 3,
+              "c": 6,
+              "role": "carry",
+              "star": 3
+            }
+          ],
+          "carryItems": {
+            "draven": [
+              "infinity_edge",
+              "shojin",
+              "last_whisper"
+            ],
+            "kaisa": [
+              "guinsoo",
+              "krakens_fury",
+              "last_whisper"
+            ],
+            "amumu": [
+              "gargoyle",
+              "spirit_visage",
+              "crownguard"
+            ],
+            "braum": [
+              "gargoyle",
+              "spirit_visage",
+              "warmog"
+            ]
+          },
+          "paceType": "reroll",
+          "paceLabel": "7级D牌",
+          "levelTimeline": [
+            "2-1 升4",
+            "2-5 升5",
+            "3-2 升6",
+            "4-1 升7慢D追3★",
+            "成型后上8补羁绊"
+          ],
+          "earlyTip": "OP.GG 排位统计（17,523 场 · 前四率 54.1% · 均名 4.23），推荐按7级D牌节奏运营。",
+          "unlockTip": "目标 7 人口成型，核心羁绊 花式射手/大触打击乐/主宰。",
+          "warning": "",
+          "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
         }
       }
     },
@@ -4884,7 +4883,7 @@
       "tier": "S",
       "winRate": 17.5,
       "top4Rate": 53.6,
-      "avgPlace": 4.28,
+      "avgPlace": 4.29,
       "source": "Tactics + OP.GG + Blitz + 林小北Lindo",
       "playstyle": "6级慢搜",
       "paceType": "reroll",
@@ -5181,13 +5180,13 @@
         "opgg": {
           "rank": 7,
           "tier": "A",
-          "avgPlace": 4.29,
-          "top4": 53.53,
-          "winRate": 17.28,
+          "avgPlace": 4.3,
+          "top4": 53.45,
+          "winRate": 17.25,
           "tags": [],
           "origName": "护卫 贾克斯",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/c387c44930c6586cd02366c296a9a43c",
-          "count": 306467,
+          "count": 305196,
           "boardLayout": [
             {
               "id": "jax",
@@ -5262,7 +5261,7 @@
             "3-2 升6卡50慢D",
             "主C/主坦3★后上7/8"
           ],
-          "earlyTip": "OP.GG 排位统计（306,467 场 · 前四率 53.5% · 均名 4.29），推荐按6级慢搜节奏运营。",
+          "earlyTip": "OP.GG 排位统计（305,196 场 · 前四率 53.5% · 均名 4.30），推荐按6级慢搜节奏运营。",
           "unlockTip": "目标 8 人口成型，核心羁绊 护卫/电子舞曲/K/DA。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -5271,15 +5270,15 @@
           "rank": 4,
           "tier": "S",
           "avgPlace": 4.28,
-          "top4": 53.7,
-          "winRate": 18.0,
+          "top4": 53.6,
+          "winRate": 17.93,
           "tags": [
             "6级D牌",
             "前四吃分"
           ],
           "origName": "护卫 贾克斯 & 萨勒芬妮",
           "url": "https://tactics.tools/zh/team-builder/0240f41340744a4273f44113ed412438TFTSet19",
-          "count": 45260,
+          "count": 55612,
           "boardLayout": [
             {
               "id": "jax",
@@ -5331,15 +5330,15 @@
             }
           ],
           "carryItems": {
-            "seraphine": [
-              "morello",
-              "void_staff",
-              "shojin"
-            ],
             "jax": [
               "titans_resolve",
               "shojin",
               "bloodthirster"
+            ],
+            "seraphine": [
+              "morello",
+              "void_staff",
+              "shojin"
             ],
             "nasus": [
               "spirit_visage",
@@ -5355,7 +5354,7 @@
             "3-2 升6卡50慢D",
             "主C/主坦3★后上7/8"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（45,260 局样本 · 均名 4.28），按6级慢搜节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（55,612 局样本 · 均名 4.28），按6级慢搜节奏成型。",
           "unlockTip": "核心围绕 贾克斯 / 萨勒芬妮 与 护卫/K/DA 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
@@ -6401,15 +6400,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 30,
+          "rank": 32,
           "tier": "B",
           "avgPlace": 4.7,
-          "top4": 44.89,
-          "winRate": 13.77,
+          "top4": 44.85,
+          "winRate": 13.76,
           "tags": [],
           "origName": "国风 霞",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/027d1e525e5459666bbec1fcb7659ee8",
-          "count": 168800,
+          "count": 170223,
           "boardLayout": [
             {
               "id": "ksante",
@@ -6491,7 +6490,7 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "OP.GG 排位统计（168,800 场 · 前四率 44.9% · 均名 4.70），推荐按标准·速8节奏运营。",
+          "earlyTip": "OP.GG 排位统计（170,223 场 · 前四率 44.9% · 均名 4.70），推荐按标准·速8节奏运营。",
           "unlockTip": "目标 9 人口成型，核心羁绊 国风/经纪人/心之钢。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -6499,16 +6498,16 @@
         "tactics": {
           "rank": 3,
           "tier": "S",
-          "avgPlace": 4.21,
-          "top4": 54.3,
-          "winRate": 15.78,
+          "avgPlace": 4.22,
+          "top4": 54.2,
+          "winRate": 15.8,
           "tags": [
             "速升9级",
             "前四吃分"
           ],
           "origName": "国风 霞 & 孙悟空",
-          "url": "https://tactics.tools/zh/team-builder/024054154004113ee43b43c43e441406TFTSet19",
-          "count": 12820,
+          "url": "https://tactics.tools/zh/team-builder/024054154004113ee43b43c43e441422TFTSet19",
+          "count": 15921,
           "boardLayout": [
             {
               "id": "leesin",
@@ -6581,7 +6580,7 @@
             "4-2 升8稳血",
             "5-1 上9大搜"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（12,820 局样本 · 均名 4.21），按速9运营节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（15,921 局样本 · 均名 4.22），按速9运营节奏成型。",
           "unlockTip": "核心围绕 霞 / 孙悟空 与 国风/心之钢 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
@@ -7101,8 +7100,8 @@
       "name": "花式射手 五杀乐队 德莱文",
       "tier": "S",
       "winRate": 16.9,
-      "top4Rate": 55.5,
-      "avgPlace": 4.15,
+      "top4Rate": 55.6,
+      "avgPlace": 4.14,
       "source": "Tactics + OP.GG + Blitz",
       "playstyle": "7级D牌",
       "paceType": "reroll",
@@ -7303,13 +7302,13 @@
         "opgg": {
           "rank": 5,
           "tier": "S",
-          "avgPlace": 4.22,
-          "top4": 54.19,
-          "winRate": 16.0,
+          "avgPlace": 4.21,
+          "top4": 54.45,
+          "winRate": 16.1,
           "tags": [],
           "origName": "大触打击乐 德莱文/卡莎",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/13e2cda5015b43ef1bb194342026c722",
-          "count": 415925,
+          "count": 412438,
           "boardLayout": [
             {
               "id": "olaf",
@@ -7384,7 +7383,7 @@
             "4-1 升7慢D追3★",
             "成型后上8补羁绊"
           ],
-          "earlyTip": "OP.GG 排位统计（415,925 场 · 前四率 54.2% · 均名 4.22），推荐按7级D牌节奏运营。",
+          "earlyTip": "OP.GG 排位统计（412,438 场 · 前四率 54.5% · 均名 4.21），推荐按7级D牌节奏运营。",
           "unlockTip": "目标 7 人口成型，核心羁绊 摇滚恶魔/大触打击乐/花式射手。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -7394,14 +7393,14 @@
           "tier": "S",
           "avgPlace": 4.13,
           "top4": 55.9,
-          "winRate": 17.28,
+          "winRate": 17.32,
           "tags": [
             "7级D牌",
             "前四吃分"
           ],
           "origName": "花式射手 卡莎 & 德莱文",
           "url": "https://tactics.tools/zh/team-builder/024474034053f63fa40a42d3ed437435TFTSet19",
-          "count": 51680,
+          "count": 63639,
           "boardLayout": [
             {
               "id": "swain",
@@ -7451,14 +7450,14 @@
             }
           ],
           "carryItems": {
-            "draven": [
-              "infinity_edge",
-              "shojin",
-              "last_whisper"
-            ],
             "kaisa": [
               "guinsoo",
               "krakens_fury",
+              "last_whisper"
+            ],
+            "draven": [
+              "infinity_edge",
+              "shojin",
               "last_whisper"
             ],
             "braum": [
@@ -7476,7 +7475,7 @@
             "4-1 升7慢D追3★",
             "成型后上8补羁绊"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（51,680 局样本 · 均名 4.13），按7级D牌节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（63,639 局样本 · 均名 4.13），按7级D牌节奏成型。",
           "unlockTip": "核心围绕 卡莎 / 德莱文 与 花式射手/摇滚恶魔 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
@@ -7693,9 +7692,9 @@
       "id": "imp_kennen_05b66a",
       "name": "护卫 凯南（他是电 他是光）",
       "tier": "S",
-      "winRate": 16.6,
-      "top4Rate": 55.7,
-      "avgPlace": 4.14,
+      "winRate": 16.4,
+      "top4Rate": 56.1,
+      "avgPlace": 4.13,
       "source": "OP.GG",
       "playstyle": "6级慢搜",
       "paceType": "reroll",
@@ -7800,15 +7799,15 @@
         "opgg": {
           "rank": 3,
           "tier": "S",
-          "avgPlace": 4.14,
-          "top4": 55.67,
-          "winRate": 16.58,
+          "avgPlace": 4.13,
+          "top4": 56.08,
+          "winRate": 16.44,
           "tags": [
             "需:我又蹦又唱"
           ],
           "origName": "护卫 莉莉娅（我又蹦又唱）",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/742cb82f3ab4871637a457eb957e95e2",
-          "count": 13740,
+          "count": 13759,
           "boardLayout": [
             {
               "id": "jax",
@@ -7886,7 +7885,7 @@
             "3-2 升6卡50慢D",
             "主C/主坦3★后上7/8"
           ],
-          "earlyTip": "OP.GG 排位统计（13,740 场 · 前四率 55.7% · 均名 4.14），推荐按6级慢搜节奏运营。",
+          "earlyTip": "OP.GG 排位统计（13,759 场 · 前四率 56.1% · 均名 4.13），推荐按6级慢搜节奏运营。",
           "unlockTip": "刚需条件：我又蹦又唱。",
           "warning": "本阵容强依赖【我又蹦又唱】，未拿到时勿强玩。",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -7896,10 +7895,10 @@
     {
       "id": "imp_nidalee_ab0d78",
       "name": "心之钢 经纪人 厄斐琉斯",
-      "tier": "B",
-      "winRate": 15.2,
-      "top4Rate": 49.6,
-      "avgPlace": 4.42,
+      "tier": "A",
+      "winRate": 16.0,
+      "top4Rate": 50.8,
+      "avgPlace": 4.36,
       "source": "OP.GG + Blitz",
       "playstyle": "速9运营",
       "paceType": "fast9",
@@ -8100,15 +8099,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 20,
-          "tier": "B",
-          "avgPlace": 4.54,
-          "top4": 47.33,
-          "winRate": 13.25,
+          "rank": 18,
+          "tier": "A",
+          "avgPlace": 4.41,
+          "top4": 49.85,
+          "winRate": 14.74,
           "tags": [],
           "origName": "编舞师 厄斐琉斯",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/398ccf4979d5d9a436ba0720d14c863e",
-          "count": 13423,
+          "count": 14189,
           "boardLayout": [
             {
               "id": "ksante",
@@ -8190,7 +8189,7 @@
             "4-2 升8稳血",
             "5-1 上9大搜"
           ],
-          "earlyTip": "OP.GG 排位统计（13,423 场 · 前四率 47.3% · 均名 4.54），推荐按速9运营节奏运营。",
+          "earlyTip": "OP.GG 排位统计（14,189 场 · 前四率 49.9% · 均名 4.41），推荐按速9运营节奏运营。",
           "unlockTip": "目标 9 人口成型，核心羁绊 心之钢/经纪人/编舞师。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -8201,9 +8200,9 @@
       "id": "imp_alune_a3831b",
       "name": "天才 玛尔扎哈",
       "tier": "S",
-      "winRate": 15.1,
-      "top4Rate": 55.1,
-      "avgPlace": 4.2,
+      "winRate": 15.4,
+      "top4Rate": 55.5,
+      "avgPlace": 4.19,
       "source": "Tactics + OP.GG + Blitz",
       "playstyle": "7级D牌",
       "paceType": "reroll",
@@ -8389,15 +8388,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 19,
-          "tier": "B",
-          "avgPlace": 4.5,
-          "top4": 49.34,
-          "winRate": 13.0,
+          "rank": 21,
+          "tier": "A",
+          "avgPlace": 4.44,
+          "top4": 50.57,
+          "winRate": 13.82,
           "tags": [],
           "origName": "天才 玛尔扎哈",
-          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/f188d3980e8d85e6295d2a02ddd524d3",
-          "count": 9805,
+          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/7d63c1d618d0685f425e7c19f37be06c",
+          "count": 9441,
           "boardLayout": [
             {
               "id": "ekko",
@@ -8470,7 +8469,7 @@
             "4-1 升7慢D追3★",
             "成型后上8补羁绊"
           ],
-          "earlyTip": "OP.GG 排位统计（9,805 场 · 前四率 49.3% · 均名 4.50），推荐按7级D牌节奏运营。",
+          "earlyTip": "OP.GG 排位统计（9,441 场 · 前四率 50.6% · 均名 4.44），推荐按7级D牌节奏运营。",
           "unlockTip": "目标 8 人口成型，核心羁绊 天才/主宰/真实伤害。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -8478,16 +8477,16 @@
         "tactics": {
           "rank": 7,
           "tier": "S",
-          "avgPlace": 4.39,
-          "top4": 51.3,
-          "winRate": 13.59,
+          "avgPlace": 4.4,
+          "top4": 51.1,
+          "winRate": 13.57,
           "tags": [
             "7级D牌",
             "高吃鸡率"
           ],
           "origName": "天才 玛尔扎哈 & 阿木木",
           "url": "https://tactics.tools/zh/team-builder/0241c4173ef3f63fc4114183e93ee3f5TFTSet19",
-          "count": 6260,
+          "count": 7773,
           "boardLayout": [
             {
               "id": "braum",
@@ -8561,7 +8560,7 @@
             "4-1 升7慢D追3★",
             "成型后上8补羁绊"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（6,260 局样本 · 均名 4.39），按7级D牌节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（7,773 局样本 · 均名 4.40），按7级D牌节奏成型。",
           "unlockTip": "核心围绕 玛尔扎哈 / 阿木木 与 天才/主宰 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
@@ -8571,8 +8570,8 @@
       "id": "imp_mordekaiser_3e9bd3",
       "name": "五杀乐队 莫德凯撒",
       "tier": "S",
-      "winRate": 14.6,
-      "top4Rate": 57.5,
+      "winRate": 14.7,
+      "top4Rate": 57.7,
       "avgPlace": 4.07,
       "source": "OP.GG + Blitz",
       "playstyle": "标准·速8",
@@ -8779,15 +8778,15 @@
         "opgg": {
           "rank": 1,
           "tier": "S",
-          "avgPlace": 3.94,
-          "top4": 60.18,
-          "winRate": 15.53,
+          "avgPlace": 3.93,
+          "top4": 60.45,
+          "winRate": 15.77,
           "tags": [
             "OP"
           ],
           "origName": "编舞师 莫德凯撒",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/9d688810155963d216a9513592d04b2b",
-          "count": 73741,
+          "count": 73775,
           "boardLayout": [
             {
               "id": "viego",
@@ -8869,7 +8868,7 @@
             "4-2 升8稳血",
             "5-1 上9大搜"
           ],
-          "earlyTip": "OP.GG 排位统计（73,741 场 · 前四率 60.2% · 均名 3.94），推荐按速9运营节奏运营。",
+          "earlyTip": "OP.GG 排位统计（73,775 场 · 前四率 60.5% · 均名 3.93），推荐按速9运营节奏运营。",
           "unlockTip": "目标 9 人口成型，核心羁绊 五杀乐队/编舞师/主宰。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -9080,15 +9079,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 13,
+          "rank": 17,
           "tier": "A",
-          "avgPlace": 4.4,
-          "top4": 51.21,
-          "winRate": 12.23,
+          "avgPlace": 4.41,
+          "top4": 50.89,
+          "winRate": 12.05,
           "tags": [],
           "origName": "离子火花 金克丝",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/35a99b9926059fdfb62bd38f4a1b0bfb",
-          "count": 292181,
+          "count": 298282,
           "boardLayout": [
             {
               "id": "leona",
@@ -9165,7 +9164,7 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "OP.GG 排位统计（292,181 场 · 前四率 51.2% · 均名 4.40），推荐按标准·速8节奏运营。",
+          "earlyTip": "OP.GG 排位统计（298,282 场 · 前四率 50.9% · 均名 4.41），推荐按标准·速8节奏运营。",
           "unlockTip": "目标 9 人口成型，核心羁绊 离子火花/护卫/主唱。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -9173,15 +9172,15 @@
         "tactics": {
           "rank": 13,
           "tier": "A",
-          "avgPlace": 4.53,
-          "top4": 49.0,
-          "winRate": 9.44,
+          "avgPlace": 4.52,
+          "top4": 49.2,
+          "winRate": 9.52,
           "tags": [
             "速升9级"
           ],
           "origName": "离子火花 金克丝 & 希瓦娜",
           "url": "https://tactics.tools/zh/team-builder/023f04153f64004393ed409419429441TFTSet19",
-          "count": 58208,
+          "count": 72209,
           "boardLayout": [
             {
               "id": "elise",
@@ -9254,7 +9253,7 @@
             "4-2 升8稳血",
             "5-1 上9大搜"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（58,208 局样本 · 均名 4.53），按速9运营节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（72,209 局样本 · 均名 4.52），按速9运营节奏成型。",
           "unlockTip": "核心围绕 金克丝 / 希瓦娜 与 离子火花/主唱 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
@@ -9265,9 +9264,9 @@
       "name": "非主流奇亚娜 · 伊芙琳（6级赌2费）",
       "tier": "S",
       "winRate": 13.9,
-      "top4Rate": 58.7,
-      "avgPlace": 4.08,
-      "source": "Tactics + OP.GG + Blitz + 林小北Lindo",
+      "top4Rate": 59.1,
+      "avgPlace": 4.05,
+      "source": "Tactics + Blitz + 林小北Lindo",
       "playstyle": "6级慢搜·暴击刺客",
       "paceType": "reroll",
       "paceLabel": "6级慢搜",
@@ -9548,106 +9547,19 @@
           "warning": "",
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
-        "opgg": {
-          "rank": 2,
-          "tier": "S",
-          "avgPlace": 4.11,
-          "top4": 58.06,
-          "winRate": 14.2,
-          "tags": [],
-          "origName": "非主流 奇亚娜",
-          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/4852cfb894cbd33aa7a0de965c9e15fd",
-          "count": 361526,
-          "boardLayout": [
-            {
-              "id": "evelynn",
-              "r": 0,
-              "c": 0,
-              "star": 3
-            },
-            {
-              "id": "kennen",
-              "r": 0,
-              "c": 1
-            },
-            {
-              "id": "ekko",
-              "r": 0,
-              "c": 2
-            },
-            {
-              "id": "gragas",
-              "r": 0,
-              "c": 3,
-              "role": "tank",
-              "star": 3
-            },
-            {
-              "id": "ksante",
-              "r": 0,
-              "c": 4
-            },
-            {
-              "id": "qiyana",
-              "r": 0,
-              "c": 5,
-              "role": "carry",
-              "star": 3
-            },
-            {
-              "id": "graves",
-              "r": 1,
-              "c": 2
-            }
-          ],
-          "carryItems": {
-            "qiyana": [
-              "hand_of_justice",
-              "edge_of_night",
-              "deathblade"
-            ],
-            "gragas": [
-              "gargoyle",
-              "evenshroud",
-              "spirit_visage"
-            ],
-            "evelynn": [
-              "nashor",
-              "rabadon",
-              "jeweled_gauntlet"
-            ],
-            "ekko": [
-              "evenshroud",
-              "sunfire",
-              "gargoyle"
-            ]
-          },
-          "paceType": "reroll",
-          "paceLabel": "6级慢搜",
-          "levelTimeline": [
-            "2-1 升4",
-            "2-5 升5",
-            "3-2 升6卡50慢D",
-            "主C/主坦3★后上7/8"
-          ],
-          "earlyTip": "OP.GG 排位统计（361,526 场 · 前四率 58.1% · 均名 4.11），推荐按6级慢搜节奏运营。",
-          "unlockTip": "目标 7 人口成型，核心羁绊 非主流/真实伤害/K/DA。",
-          "warning": "",
-          "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
-        },
         "tactics": {
           "rank": 1,
           "tier": "S",
-          "avgPlace": 3.98,
-          "top4": 60.6,
-          "winRate": 14.46,
+          "avgPlace": 3.97,
+          "top4": 60.8,
+          "winRate": 14.67,
           "tags": [
             "6级D牌",
             "前四吃分"
           ],
           "origName": "非主流 奇亚娜 & 伊芙琳",
           "url": "https://tactics.tools/zh/team-builder/0240f4034213fc3fe3e93ee3f3449412TFTSet19",
-          "count": 46353,
+          "count": 57085,
           "boardLayout": [
             {
               "id": "evelynn",
@@ -9698,8 +9610,8 @@
           ],
           "carryItems": {
             "evelynn": [
-              "rabadon",
               "nashor",
+              "rabadon",
               "jeweled_gauntlet"
             ],
             "qiyana": [
@@ -9721,7 +9633,7 @@
             "3-2 升6卡50慢D",
             "主C/主坦3★后上7/8"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（46,353 局样本 · 均名 3.98），按6级慢搜节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（57,085 局样本 · 均名 3.97），按6级慢搜节奏成型。",
           "unlockTip": "核心围绕 奇亚娜 / 伊芙琳 与 非主流/真实伤害 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
@@ -9732,8 +9644,8 @@
       "name": "高能炸弹（吉格斯 · 提莫）",
       "tier": "A",
       "winRate": 13.6,
-      "top4Rate": 45.9,
-      "avgPlace": 4.68,
+      "top4Rate": 46.0,
+      "avgPlace": 4.67,
       "source": "Tactics + OP.GG + Blitz + B站攻略 + 犬狐狸 + 兔顶之弈 + 林小北Lindo",
       "playstyle": "低费赌狗叠热度",
       "paceType": "reroll",
@@ -10321,15 +10233,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 24,
+          "rank": 25,
           "tier": "B",
-          "avgPlace": 4.62,
-          "top4": 47.36,
-          "winRate": 14.38,
+          "avgPlace": 4.61,
+          "top4": 47.48,
+          "winRate": 14.34,
           "tags": [],
           "origName": "高能流行 萨勒芬妮",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/b55786b6dae0a161980c5d43f3e18e3f",
-          "count": 135425,
+          "count": 133194,
           "boardLayout": [
             {
               "id": "garen",
@@ -10409,7 +10321,7 @@
             "5级卡50慢D追3★",
             "核心3★后上人口"
           ],
-          "earlyTip": "OP.GG 排位统计（135,425 场 · 前四率 47.4% · 均名 4.62），推荐按5级慢搜节奏运营。",
+          "earlyTip": "OP.GG 排位统计（133,194 场 · 前四率 47.5% · 均名 4.61），推荐按5级慢搜节奏运营。",
           "unlockTip": "目标 8 人口成型，核心羁绊 高能流行/编舞师/主唱。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -10417,15 +10329,15 @@
         "tactics": {
           "rank": 19,
           "tier": "B",
-          "avgPlace": 4.92,
-          "top4": 40.9,
-          "winRate": 10.63,
+          "avgPlace": 4.91,
+          "top4": 41.2,
+          "winRate": 10.61,
           "tags": [
             "6级D牌"
           ],
           "origName": "高能流行 可酷伯 & 萨勒芬妮",
           "url": "https://tactics.tools/zh/team-builder/0241044441642743442d42e3e9401431TFTSet19",
-          "count": 7385,
+          "count": 9004,
           "boardLayout": [
             {
               "id": "swain",
@@ -10501,7 +10413,7 @@
             "3-2 升6卡50慢D",
             "主C/主坦3★后上7/8"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（7,385 局样本 · 均名 4.92），按6级慢搜节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（9,004 局样本 · 均名 4.91），按6级慢搜节奏成型。",
           "unlockTip": "核心围绕 可酷伯 / 萨勒芬妮 与 高能流行/主唱 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
@@ -10931,6 +10843,297 @@
       }
     },
     {
+      "id": "imp_qiyana_754963",
+      "name": "K/DA 非主流 奇亚娜",
+      "tier": "S",
+      "winRate": 13.2,
+      "top4Rate": 55.0,
+      "avgPlace": 4.26,
+      "source": "OP.GG + Blitz",
+      "playstyle": "6级慢搜",
+      "paceType": "reroll",
+      "paceLabel": "6级慢搜",
+      "levelTimeline": [
+        "2-3 升4",
+        "3-1 升5",
+        "3-2 升6",
+        "5-1 升7"
+      ],
+      "keyTraits": [
+        "非主流",
+        "真实伤害",
+        "K/DA",
+        "主宰"
+      ],
+      "keyComponents": [
+        "large_rod",
+        "tear",
+        "chain_vest",
+        "bf_sword",
+        "sparring_gloves"
+      ],
+      "augmentTags": [
+        "reroll",
+        "combat"
+      ],
+      "earlyTip": "Blitz.gg 全球铂金+实时数据（82,612 场 · 前四率 49.4% · 均名 4.57），推荐按6级慢搜节奏运行。",
+      "unlockTip": "核心羁绊 非主流/真实伤害/K/DA，优先给主力输出与前排凑齐三件套。",
+      "warning": "",
+      "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。",
+      "boardLayout": [
+        {
+          "id": "qiyana",
+          "r": 0,
+          "c": 0,
+          "role": "carry",
+          "star": 3
+        },
+        {
+          "id": "gragas",
+          "r": 0,
+          "c": 1,
+          "role": "tank",
+          "star": 3
+        },
+        {
+          "id": "ekko",
+          "r": 0,
+          "c": 6
+        },
+        {
+          "id": "graves",
+          "r": 1,
+          "c": 0
+        },
+        {
+          "id": "kennen",
+          "r": 1,
+          "c": 6
+        },
+        {
+          "id": "evelynn",
+          "r": 2,
+          "c": 0,
+          "role": "carry",
+          "star": 3
+        },
+        {
+          "id": "aurora",
+          "r": 3,
+          "c": 0
+        },
+        {
+          "id": "leona",
+          "r": 3,
+          "c": 6
+        }
+      ],
+      "carryItems": {
+        "gragas": [
+          "crownguard",
+          "gargoyle",
+          "spirit_visage"
+        ],
+        "qiyana": [
+          "deathblade",
+          "edge_of_night",
+          "hand_of_justice"
+        ],
+        "evelynn": [
+          "hand_of_justice",
+          "jeweled_gauntlet",
+          "rabadon"
+        ],
+        "aurora": [
+          "morello",
+          "shojin",
+          "void_staff"
+        ]
+      },
+      "hasHeroAug": false,
+      "sourceRanks": {
+        "blitz": {
+          "rank": 22,
+          "tier": "A",
+          "avgPlace": 4.4,
+          "top4": 52.3,
+          "winRate": 12.4,
+          "origName": "K/DA 非主流 奇亚娜",
+          "url": "https://blitz.gg/tft/comps/c_qhuuihh6",
+          "count": 138680,
+          "boardLayout": [
+            {
+              "id": "qiyana",
+              "r": 0,
+              "c": 0,
+              "role": "carry",
+              "star": 3
+            },
+            {
+              "id": "gragas",
+              "r": 0,
+              "c": 1,
+              "role": "tank",
+              "star": 3
+            },
+            {
+              "id": "ekko",
+              "r": 0,
+              "c": 6
+            },
+            {
+              "id": "graves",
+              "r": 1,
+              "c": 0
+            },
+            {
+              "id": "kennen",
+              "r": 1,
+              "c": 6
+            },
+            {
+              "id": "evelynn",
+              "r": 2,
+              "c": 0,
+              "role": "carry",
+              "star": 3
+            },
+            {
+              "id": "aurora",
+              "r": 3,
+              "c": 0
+            },
+            {
+              "id": "leona",
+              "r": 3,
+              "c": 6
+            }
+          ],
+          "carryItems": {
+            "gragas": [
+              "crownguard",
+              "gargoyle",
+              "spirit_visage"
+            ],
+            "qiyana": [
+              "deathblade",
+              "edge_of_night",
+              "hand_of_justice"
+            ],
+            "evelynn": [
+              "hand_of_justice",
+              "jeweled_gauntlet",
+              "rabadon"
+            ],
+            "aurora": [
+              "morello",
+              "shojin",
+              "void_staff"
+            ]
+          },
+          "paceType": "reroll",
+          "paceLabel": "6级慢搜",
+          "levelTimeline": [
+            "2-3 升4",
+            "3-1 升5",
+            "3-2 升6",
+            "5-1 升7"
+          ],
+          "earlyTip": "Blitz.gg 全球铂金+实时数据（138,680 场 · 前四率 52.3% · 均名 4.40），推荐按6级慢搜节奏运行。",
+          "unlockTip": "核心羁绊 非主流/真实伤害/K/DA，优先给主力输出与前排凑齐三件套。",
+          "warning": "",
+          "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
+        },
+        "opgg": {
+          "rank": 2,
+          "tier": "S",
+          "avgPlace": 4.12,
+          "top4": 57.78,
+          "winRate": 14.05,
+          "tags": [],
+          "origName": "非主流 奇亚娜",
+          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/4852cfb894cbd33aa7a0de965c9e15fd",
+          "count": 358412,
+          "boardLayout": [
+            {
+              "id": "qiyana",
+              "r": 0,
+              "c": 1,
+              "role": "carry",
+              "star": 3
+            },
+            {
+              "id": "ekko",
+              "r": 0,
+              "c": 2
+            },
+            {
+              "id": "gragas",
+              "r": 0,
+              "c": 3,
+              "role": "tank",
+              "star": 3
+            },
+            {
+              "id": "kennen",
+              "r": 0,
+              "c": 4
+            },
+            {
+              "id": "evelynn",
+              "r": 0,
+              "c": 5,
+              "star": 3
+            },
+            {
+              "id": "graves",
+              "r": 1,
+              "c": 2
+            },
+            {
+              "id": "aurora",
+              "r": 3,
+              "c": 1
+            }
+          ],
+          "carryItems": {
+            "qiyana": [
+              "hand_of_justice",
+              "edge_of_night",
+              "deathblade"
+            ],
+            "gragas": [
+              "gargoyle",
+              "evenshroud",
+              "sunfire"
+            ],
+            "evelynn": [
+              "nashor",
+              "rabadon",
+              "jeweled_gauntlet"
+            ],
+            "ekko": [
+              "evenshroud",
+              "sunfire",
+              "gargoyle"
+            ]
+          },
+          "paceType": "reroll",
+          "paceLabel": "6级慢搜",
+          "levelTimeline": [
+            "2-1 升4",
+            "2-5 升5",
+            "3-2 升6卡50慢D",
+            "主C/主坦3★后上7/8"
+          ],
+          "earlyTip": "OP.GG 排位统计（358,412 场 · 前四率 57.8% · 均名 4.12），推荐按6级慢搜节奏运营。",
+          "unlockTip": "目标 7 人口成型，核心羁绊 非主流/真实伤害/主宰。",
+          "warning": "",
+          "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
+        }
+      }
+    },
+    {
       "id": "ahri_alune",
       "name": "编舞K/DA阿狸 · 拉露恩双C",
       "tier": "A",
@@ -11340,383 +11543,12 @@
       }
     },
     {
-      "id": "hero_kennen_electric",
-      "name": "护卫真伤 凯南（他是电 他是光）",
-      "tier": "A",
-      "winRate": 13.1,
-      "top4Rate": 51.1,
-      "avgPlace": 4.42,
-      "source": "OP.GG + B站攻略 + 林小北Lindo",
-      "playstyle": "5级慢搜·凯南专属海克斯",
-      "paceType": "reroll",
-      "paceLabel": "5级慢搜",
-      "hasHeroAug": true,
-      "levelTimeline": [
-        "2-1 拿专属【他是电 他是光】",
-        "2阶段不升人口吃息开3真伤",
-        "3-1/3-2 5级卡50金慢搜3★凯南+3★莉莉娅",
-        "追三后升7/8补蕾欧娜开6护卫3真伤"
-      ],
-      "keyTraits": [
-        "护卫",
-        "真实伤害"
-      ],
-      "keyComponents": [
-        "sparring_gloves",
-        "large_rod",
-        "tear",
-        "giants_belt",
-        "chain_vest"
-      ],
-      "augmentTags": [
-        "reroll",
-        "combat",
-        "item"
-      ],
-      "earlyTip": "仅在拿到凯南专属强化【他是电 他是光】时玩！凯南变身魔法刺客且每次击杀永久叠加真实伤害，5级慢D追3★凯南+3★莉莉娅，早点叠满真伤滚雪球。",
-      "unlockTip": "刚需专属海克斯【他是电 他是光】；8人口6护卫+3真实伤害零锁卡平滑成型（9级可补阿卡丽或提伯斯）。",
-      "warning": "无专属海克斯【他是电 他是光】严禁强玩！凯南站前排偏侧位对准敌方薄弱后排切入拿首杀叠真伤。",
-      "positionTip": "蕾欧娜/内瑟斯/奎桑提/贾克斯/莉莉娅一字顶1排开6护卫双抗，3★凯南站1排偏侧切入敌方后排收割，艾克保护侧翼，赛娜4排底角补真伤。",
-      "boardLayout": [
-        {
-          "id": "lillia",
-          "r": 0,
-          "c": 1,
-          "star": 3
-        },
-        {
-          "id": "nasus",
-          "r": 0,
-          "c": 2
-        },
-        {
-          "id": "leona",
-          "r": 0,
-          "c": 3,
-          "role": "tank"
-        },
-        {
-          "id": "ksante",
-          "r": 0,
-          "c": 4
-        },
-        {
-          "id": "jax",
-          "r": 0,
-          "c": 5
-        },
-        {
-          "id": "kennen",
-          "r": 0,
-          "c": 6,
-          "role": "carry",
-          "star": 3
-        },
-        {
-          "id": "ekko",
-          "r": 1,
-          "c": 4
-        },
-        {
-          "id": "senna",
-          "r": 3,
-          "c": 0
-        }
-      ],
-      "carryItems": {
-        "kennen": [
-          "jeweled_gauntlet",
-          "hand_of_justice",
-          "strikers_flail"
-        ],
-        "leona": [
-          "gargoyle",
-          "warmog",
-          "ionic_spark"
-        ],
-        "senna": [
-          "guinsoo",
-          "last_whisper",
-          "infinity_edge"
-        ]
-      },
-      "sourceRanks": {
-        "bilibili": {
-          "rank": 15,
-          "tier": "A",
-          "authors": [
-            "S19专属强化"
-          ],
-          "note": "专属【他是电 他是光】· 6护卫3真伤5级慢搜",
-          "url": "https://www.bilibili.com/video/BV1KA1CzFEFQ/",
-          "origName": "护卫真伤 凯南（他是电 他是光）",
-          "avgPlace": 4.18,
-          "top4": 56.8,
-          "winRate": 14.2,
-          "boardLayout": [
-            {
-              "id": "lillia",
-              "r": 0,
-              "c": 1,
-              "star": 3
-            },
-            {
-              "id": "nasus",
-              "r": 0,
-              "c": 2
-            },
-            {
-              "id": "leona",
-              "r": 0,
-              "c": 3,
-              "role": "tank"
-            },
-            {
-              "id": "ksante",
-              "r": 0,
-              "c": 4
-            },
-            {
-              "id": "jax",
-              "r": 0,
-              "c": 5
-            },
-            {
-              "id": "kennen",
-              "r": 0,
-              "c": 6,
-              "role": "carry",
-              "star": 3
-            },
-            {
-              "id": "ekko",
-              "r": 1,
-              "c": 4
-            },
-            {
-              "id": "senna",
-              "r": 3,
-              "c": 0
-            }
-          ],
-          "carryItems": {
-            "kennen": [
-              "jeweled_gauntlet",
-              "hand_of_justice",
-              "strikers_flail"
-            ],
-            "leona": [
-              "gargoyle",
-              "warmog",
-              "ionic_spark"
-            ],
-            "senna": [
-              "guinsoo",
-              "last_whisper",
-              "infinity_edge"
-            ]
-          },
-          "paceType": "reroll",
-          "paceLabel": "5级慢搜",
-          "levelTimeline": [
-            "2-1 拿专属【他是电 他是光】",
-            "2阶段不升人口吃息开3真伤",
-            "3-1/3-2 5级卡50金慢搜3★凯南+3★莉莉娅",
-            "追三后升7/8补蕾欧娜开6护卫3真伤"
-          ],
-          "earlyTip": "仅在拿到凯南专属强化【他是电 他是光】时玩！凯南变身魔法刺客且每次击杀永久叠加真实伤害，5级慢D追3★凯南+3★莉莉娅，早点叠满真伤滚雪球。",
-          "unlockTip": "刚需专属海克斯【他是电 他是光】；8人口6护卫+3真实伤害零锁卡平滑成型（9级可补阿卡丽或提伯斯）。",
-          "warning": "无专属海克斯【他是电 他是光】严禁强玩！凯南站前排偏侧位对准敌方薄弱后排切入拿首杀叠真伤。",
-          "positionTip": "蕾欧娜/内瑟斯/奎桑提/贾克斯/莉莉娅一字顶1排开6护卫双抗，3★凯南站1排偏侧切入敌方后排收割，艾克保护侧翼，赛娜4排底角补真伤。"
-        },
-        "linxiaobei": {
-          "tier": "B",
-          "origName": "凯南·他是电他是光",
-          "compCode": "0241340f44a4074274234114123ee3f1TFTSet19",
-          "note": "12-11一图流 · 云T1.5(大数据=胡了烂分水平)/铲T0 · 未进12.11梯度 · 云顶能2星且装备合适才拿",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDM2MDI4Ng==&mid=2247561256&idx=2&sn=fab30d9aa0bdb0435ba5c789fbffa7ae&chksm=e8f42c99df83a58f33f52375185bc1734279a2257388a0b0cc56af9cb59431ced43edb96bde1&scene=178&cur_album_id=1573037158184042498&search_click_id=#rd",
-          "avgPlace": 4.18,
-          "top4": 56.8,
-          "winRate": 14.2,
-          "boardLayout": [
-            {
-              "id": "lillia",
-              "r": 0,
-              "c": 1,
-              "star": 3
-            },
-            {
-              "id": "nasus",
-              "r": 0,
-              "c": 2
-            },
-            {
-              "id": "leona",
-              "r": 0,
-              "c": 3,
-              "role": "tank"
-            },
-            {
-              "id": "ksante",
-              "r": 0,
-              "c": 4
-            },
-            {
-              "id": "jax",
-              "r": 0,
-              "c": 5
-            },
-            {
-              "id": "kennen",
-              "r": 0,
-              "c": 6,
-              "role": "carry",
-              "star": 3
-            },
-            {
-              "id": "ekko",
-              "r": 1,
-              "c": 4
-            },
-            {
-              "id": "senna",
-              "r": 3,
-              "c": 0
-            }
-          ],
-          "carryItems": {
-            "kennen": [
-              "jeweled_gauntlet",
-              "hand_of_justice",
-              "strikers_flail"
-            ],
-            "leona": [
-              "gargoyle",
-              "warmog",
-              "ionic_spark"
-            ],
-            "senna": [
-              "guinsoo",
-              "last_whisper",
-              "infinity_edge"
-            ]
-          },
-          "paceType": "reroll",
-          "paceLabel": "5级慢搜",
-          "levelTimeline": [
-            "2-1 拿专属【他是电 他是光】",
-            "2阶段不升人口吃息开3真伤",
-            "3-1/3-2 5级卡50金慢搜3★凯南+3★莉莉娅",
-            "追三后升7/8补蕾欧娜开6护卫3真伤"
-          ],
-          "earlyTip": "仅在拿到凯南专属强化【他是电 他是光】时玩！凯南变身魔法刺客且每次击杀永久叠加真实伤害，5级慢D追3★凯南+3★莉莉娅，早点叠满真伤滚雪球。",
-          "unlockTip": "刚需专属海克斯【他是电 他是光】；8人口6护卫+3真实伤害零锁卡平滑成型（9级可补阿卡丽或提伯斯）。",
-          "warning": "无专属海克斯【他是电 他是光】严禁强玩！凯南站前排偏侧位对准敌方薄弱后排切入拿首杀叠真伤。",
-          "positionTip": "蕾欧娜/内瑟斯/奎桑提/贾克斯/莉莉娅一字顶1排开6护卫双抗，3★凯南站1排偏侧切入敌方后排收割，艾克保护侧翼，赛娜4排底角补真伤。"
-        },
-        "opgg": {
-          "rank": 17,
-          "tier": "A",
-          "avgPlace": 4.42,
-          "top4": 51.06,
-          "winRate": 13.09,
-          "tags": [
-            "需:他是电 他是光"
-          ],
-          "origName": "护卫 凯南（他是电 他是光）",
-          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/a45edb23b0f802f3dbbd3c61c49fd39f",
-          "count": 18898,
-          "boardLayout": [
-            {
-              "id": "jax",
-              "r": 0,
-              "c": 0,
-              "star": 3
-            },
-            {
-              "id": "leona",
-              "r": 0,
-              "c": 1
-            },
-            {
-              "id": "nasus",
-              "r": 0,
-              "c": 2,
-              "role": "tank",
-              "star": 3
-            },
-            {
-              "id": "kennen",
-              "r": 0,
-              "c": 3,
-              "role": "carry",
-              "star": 3
-            },
-            {
-              "id": "lillia",
-              "r": 0,
-              "c": 4,
-              "star": 3
-            },
-            {
-              "id": "ksante",
-              "r": 0,
-              "c": 5
-            },
-            {
-              "id": "vi",
-              "r": 0,
-              "c": 6
-            },
-            {
-              "id": "seraphine",
-              "r": 3,
-              "c": 1,
-              "star": 3
-            }
-          ],
-          "carryItems": {
-            "kennen": [
-              "thiefs_gloves"
-            ],
-            "seraphine": [
-              "morello",
-              "void_staff",
-              "shojin"
-            ],
-            "jax": [
-              "titans_resolve",
-              "shojin",
-              "bloodthirster"
-            ],
-            "nasus": [
-              "spirit_visage",
-              "gargoyle",
-              "warmog"
-            ]
-          },
-          "paceType": "reroll",
-          "paceLabel": "6级慢搜",
-          "levelTimeline": [
-            "2-1 升4",
-            "2-5 升5",
-            "3-2 升6卡50慢D",
-            "主C/主坦3★后上7/8"
-          ],
-          "earlyTip": "OP.GG 排位统计（18,898 场 · 前四率 51.1% · 均名 4.42），推荐按6级慢搜节奏运营。",
-          "unlockTip": "刚需条件：他是电 他是光。",
-          "warning": "本阵容强依赖【他是电 他是光】，未拿到时勿强玩。",
-          "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
-        }
-      }
-    },
-    {
       "id": "imp_yorick_f8b0f4",
       "name": "五杀乐队 莫德凯撒 盖伦",
       "tier": "A",
       "winRate": 13.1,
-      "top4Rate": 51.0,
-      "avgPlace": 4.42,
+      "top4Rate": 51.2,
+      "avgPlace": 4.41,
       "source": "Tactics + OP.GG + Blitz",
       "playstyle": "速9运营",
       "paceType": "fast9",
@@ -11917,15 +11749,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 25,
+          "rank": 24,
           "tier": "B",
-          "avgPlace": 4.62,
-          "top4": 47.27,
-          "winRate": 10.45,
+          "avgPlace": 4.6,
+          "top4": 47.61,
+          "winRate": 10.61,
           "tags": [],
           "origName": "五杀乐队 莫德凯撒",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/612bb690fe53572ebf10fd56e4446d52",
-          "count": 163931,
+          "count": 160983,
           "boardLayout": [
             {
               "id": "mordekaiser",
@@ -12005,24 +11837,24 @@
             "4-2 升8稳血",
             "5-1 上9大搜"
           ],
-          "earlyTip": "OP.GG 排位统计（163,931 场 · 前四率 47.3% · 均名 4.62），推荐按速9运营节奏运营。",
+          "earlyTip": "OP.GG 排位统计（160,983 场 · 前四率 47.6% · 均名 4.60），推荐按速9运营节奏运营。",
           "unlockTip": "目标 9 人口成型，核心羁绊 五杀乐队/编舞师/主宰。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
         },
         "tactics": {
-          "rank": 9,
+          "rank": 11,
           "tier": "A",
           "avgPlace": 4.48,
-          "top4": 49.9,
-          "winRate": 12.54,
+          "top4": 50.0,
+          "winRate": 12.43,
           "tags": [
             "速升9级",
             "高吃鸡率"
           ],
           "origName": "五杀乐队 莫德凯撒 & 约里克",
           "url": "https://tactics.tools/zh/team-builder/0240244740b4393e940140d41943f44bTFTSet19",
-          "count": 14353,
+          "count": 17720,
           "boardLayout": [
             {
               "id": "viego",
@@ -12095,498 +11927,9 @@
             "4-2 升8稳血",
             "5-1 上9大搜"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（14,353 局样本 · 均名 4.48），按速9运营节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（17,720 局样本 · 均名 4.48），按速9运营节奏成型。",
           "unlockTip": "核心围绕 莫德凯撒 / 约里克 与 五杀乐队/编舞师 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
-        }
-      }
-    },
-    {
-      "id": "juggernaut_vayne",
-      "name": "主宰花式射手薇恩",
-      "tier": "S",
-      "winRate": 12.9,
-      "top4Rate": 60.6,
-      "avgPlace": 4.02,
-      "source": "Blitz + B站攻略 + 犬狐狸 + 林小北Lindo",
-      "playstyle": "7级存85金三解锁",
-      "paceType": "standard",
-      "paceLabel": "标准·7级85金",
-      "levelTimeline": [
-        "2-1 升4",
-        "2-5 升5",
-        "3-2 升6吃满息",
-        "4-1 升7存85金三解锁",
-        "4-5 升8搜2★成阵"
-      ],
-      "keyTraits": [
-        "主宰",
-        "花式射手",
-        "摇滚恶魔"
-      ],
-      "keyComponents": [
-        "recurve_bow",
-        "negatron_cloak",
-        "bf_sword",
-        "large_rod",
-        "chain_vest"
-      ],
-      "augmentTags": [
-        "econ",
-        "combat"
-      ],
-      "earlyTip": "主宰+射手(奥拉夫+纳尔)配1个经济海克斯，核心节奏：7级战斗结束攒满85金！",
-      "unlockTip": "7级存85金一次性同时解锁薇恩(5星摇滚/花式)+派克(7级85金)+扎克(5不同海之歌/主宰)！",
-      "warning": "崔斯特(卡牌)自带重伤灼烧，绝对不要合成鬼书或日炎！",
-      "positionTip": "扎克1排中主抗，约里克/布隆/奥拉夫两侧护航，薇恩4排右角、卡牌左角、德莱文带轻语同侧破甲。",
-      "boardLayout": [
-        {
-          "id": "olaf",
-          "r": 0,
-          "c": 1
-        },
-        {
-          "id": "braum",
-          "r": 0,
-          "c": 2
-        },
-        {
-          "id": "zac",
-          "r": 0,
-          "c": 3,
-          "role": "tank"
-        },
-        {
-          "id": "yorick",
-          "r": 0,
-          "c": 4
-        },
-        {
-          "id": "pyke",
-          "r": 1,
-          "c": 5
-        },
-        {
-          "id": "twistedfate",
-          "r": 3,
-          "c": 0
-        },
-        {
-          "id": "draven",
-          "r": 3,
-          "c": 4
-        },
-        {
-          "id": "vayne",
-          "r": 3,
-          "c": 6,
-          "role": "carry"
-        }
-      ],
-      "carryItems": {
-        "vayne": [
-          "guinsoo",
-          "krakens_fury",
-          "infinity_edge"
-        ],
-        "zac": [
-          "gargoyle",
-          "warmog",
-          "crownguard"
-        ],
-        "draven": [
-          "last_whisper"
-        ],
-        "pyke": [
-          "thiefs_gloves"
-        ]
-      },
-      "sourceRanks": {
-        "bilibili": {
-          "rank": 5,
-          "tier": "S",
-          "authors": [
-            "林小北"
-          ],
-          "note": "林小北 · 7级85金三解锁",
-          "url": "https://www.bilibili.com/video/BV16skkz5Eez/",
-          "origName": "主宰花式射手薇恩",
-          "avgPlace": 3.98,
-          "top4": 58.6,
-          "winRate": 17.2,
-          "boardLayout": [
-            {
-              "id": "olaf",
-              "r": 0,
-              "c": 1
-            },
-            {
-              "id": "braum",
-              "r": 0,
-              "c": 2
-            },
-            {
-              "id": "zac",
-              "r": 0,
-              "c": 3,
-              "role": "tank"
-            },
-            {
-              "id": "yorick",
-              "r": 0,
-              "c": 4
-            },
-            {
-              "id": "pyke",
-              "r": 1,
-              "c": 5
-            },
-            {
-              "id": "twistedfate",
-              "r": 3,
-              "c": 0
-            },
-            {
-              "id": "draven",
-              "r": 3,
-              "c": 4
-            },
-            {
-              "id": "vayne",
-              "r": 3,
-              "c": 6,
-              "role": "carry"
-            }
-          ],
-          "carryItems": {
-            "vayne": [
-              "guinsoo",
-              "krakens_fury",
-              "infinity_edge"
-            ],
-            "zac": [
-              "gargoyle",
-              "warmog",
-              "crownguard"
-            ],
-            "draven": [
-              "last_whisper"
-            ],
-            "pyke": [
-              "thiefs_gloves"
-            ]
-          },
-          "paceType": "standard",
-          "paceLabel": "标准·7级85金",
-          "levelTimeline": [
-            "2-1 升4",
-            "2-5 升5",
-            "3-2 升6吃满息",
-            "4-1 升7存85金三解锁",
-            "4-5 升8搜2★成阵"
-          ],
-          "earlyTip": "主宰+射手(奥拉夫+纳尔)配1个经济海克斯，核心节奏：7级战斗结束攒满85金！",
-          "unlockTip": "7级存85金一次性同时解锁薇恩(5星摇滚/花式)+派克(7级85金)+扎克(5不同海之歌/主宰)！",
-          "warning": "崔斯特(卡牌)自带重伤灼烧，绝对不要合成鬼书或日炎！",
-          "positionTip": "扎克1排中主抗，约里克/布隆/奥拉夫两侧护航，薇恩4排右角、卡牌左角、德莱文带轻语同侧破甲。"
-        },
-        "quanhuli": {
-          "rank": 3,
-          "tier": "A",
-          "authors": [
-            "犬狐狸"
-          ],
-          "origName": "花射薇恩",
-          "avgPlace": 4.35,
-          "top4": 54.2,
-          "winRate": 9.2,
-          "count": 10000,
-          "url": "https://www.bilibili.com/video/BV1EmCwzcEY7/?t=97",
-          "note": "犬狐狸 12.05 榜单 #3 · 4花射4主宰 · 3阶段野怪前规划派克/扎克",
-          "boardLayout": [
-            {
-              "id": "olaf",
-              "r": 0,
-              "c": 1
-            },
-            {
-              "id": "yorick",
-              "r": 0,
-              "c": 2
-            },
-            {
-              "id": "braum",
-              "r": 0,
-              "c": 3
-            },
-            {
-              "id": "zac",
-              "r": 0,
-              "c": 4,
-              "role": "tank"
-            },
-            {
-              "id": "gnar",
-              "r": 3,
-              "c": 0
-            },
-            {
-              "id": "draven",
-              "r": 3,
-              "c": 2
-            },
-            {
-              "id": "pyke",
-              "r": 3,
-              "c": 4
-            },
-            {
-              "id": "vayne",
-              "r": 3,
-              "c": 5,
-              "role": "carry"
-            },
-            {
-              "id": "twistedfate",
-              "r": 3,
-              "c": 6
-            }
-          ],
-          "carryItems": {
-            "vayne": [
-              "guinsoo",
-              "krakens_fury",
-              "last_whisper"
-            ],
-            "zac": [
-              "gargoyle",
-              "spirit_visage",
-              "warmog"
-            ],
-            "yorick": [
-              "warmog",
-              "spirit_visage",
-              "gargoyle"
-            ],
-            "pyke": [
-              "edge_of_night",
-              "steraks",
-              "hand_of_justice"
-            ],
-            "twistedfate": [
-              "hextech_gunblade",
-              "guinsoo",
-              "jeweled_gauntlet"
-            ]
-          },
-          "earlyTip": "犬狐狸 12.05 实测热补后烂分王者：需在3阶段野怪前规划好派克(7级85金)与扎克(5不同海之歌/主宰)同步解锁，薇恩优先羊刀+海妖+轻语。",
-          "positionTip": "奥拉夫/约里克/布隆/扎克顶1排，纳尔左角、德莱文居中，派克/薇恩/崔斯特沉底右角抱团吃探戈攻速。",
-          "paceType": "standard",
-          "paceLabel": "标准·7级85金",
-          "levelTimeline": [
-            "2-1 升4",
-            "2-5 升5",
-            "3-2 升6吃满息",
-            "4-1 升7存85金三解锁",
-            "4-5 升8搜2★成阵"
-          ],
-          "unlockTip": "7级存85金一次性同时解锁薇恩(5星摇滚/花式)+派克(7级85金)+扎克(5不同海之歌/主宰)！",
-          "warning": "崔斯特(卡牌)自带重伤灼烧，绝对不要合成鬼书或日炎！"
-        },
-        "linxiaobei": {
-          "rank": 6,
-          "tier": "S",
-          "authors": [
-            "林小北Lindo"
-          ],
-          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDM2MDI4Ng==&mid=2247561256&idx=2&sn=fab30d9aa0bdb0435ba5c789fbffa7ae&chksm=e8f42c99df83a58f33f52375185bc1734279a2257388a0b0cc56af9cb59431ced43edb96bde1&scene=178&cur_album_id=1573037158184042498&search_click_id=#rd",
-          "origName": "主宰薇恩",
-          "tags": [
-            "T0.5",
-            "速升8级",
-            "4花射必开"
-          ],
-          "note": "12.11云梯度#6 (持平)",
-          "paceType": "standard",
-          "paceLabel": "标准·速8",
-          "levelTimeline": [
-            "2-1~3-2 纳尔打工(留主宰/摇滚牌，用芸阿娜注意7级别误解金克丝)",
-            "3-5 拉7解薇恩打工(3-7打野补海之歌解扎克，钱多顺手解派克)",
-            "4-2 拉8大D开4花射4主宰",
-            "二星薇恩+二星四费前排上9补派克/芮尔/努努(2★蔚换布隆)"
-          ],
-          "boardLayout": [
-            {
-              "id": "olaf",
-              "r": 0,
-              "c": 0
-            },
-            {
-              "id": "braum",
-              "r": 0,
-              "c": 1
-            },
-            {
-              "id": "yorick",
-              "r": 0,
-              "c": 3
-            },
-            {
-              "id": "zac",
-              "r": 0,
-              "c": 4,
-              "role": "tank"
-            },
-            {
-              "id": "gnar",
-              "r": 3,
-              "c": 0
-            },
-            {
-              "id": "pyke",
-              "r": 3,
-              "c": 2
-            },
-            {
-              "id": "draven",
-              "r": 3,
-              "c": 4
-            },
-            {
-              "id": "vayne",
-              "r": 3,
-              "c": 5,
-              "role": "carry"
-            },
-            {
-              "id": "twistedfate",
-              "r": 3,
-              "c": 6
-            }
-          ],
-          "carryItems": {
-            "vayne": [
-              "guinsoo",
-              "infinity_edge",
-              "krakens_fury"
-            ],
-            "zac": [
-              "gargoyle",
-              "warmog",
-              "spirit_visage"
-            ],
-            "yorick": [
-              "evenshroud",
-              "warmog",
-              "gargoyle"
-            ],
-            "pyke": [
-              "thiefs_gloves"
-            ]
-          },
-          "earlyTip": "没多余物理装备（养不起男枪）或经济一般7级解不出派克时玩主宰薇恩！8级必开4花射，大触打击乐优势打钱、常规平分血量+攻击力。",
-          "unlockTip": "扎克(7级5独特星级海之歌/主宰，塔里克只算一次)、薇恩(7级5独特星级射手/摇滚)；9级有派克补派克，其次芮尔/努努。",
-          "warning": "有卡牌禁止合日炎/鬼书，有轻语不用薄暮；用芸阿娜过渡时7级务必注意别带满3装误解锁金克丝！",
-          "positionTip": "奥拉夫/布隆/约里克/扎克顶1排（地狱偶像1排3列），纳尔左角、派克4排中左，德莱文/薇恩/崔斯特沉底右角吃探戈。",
-          "compCode": "024474023f63fa43f442437420435000TFTSet19",
-          "avgPlace": 3.98,
-          "top4": 58.6,
-          "winRate": 17.2
-        },
-        "blitz": {
-          "rank": 14,
-          "tier": "A",
-          "avgPlace": 4.02,
-          "top4": 60.6,
-          "winRate": 12.9,
-          "origName": "主宰 花式射手 薇恩",
-          "url": "https://blitz.gg/tft/comps/c_dj7jes7f",
-          "count": 53701,
-          "boardLayout": [
-            {
-              "id": "olaf",
-              "r": 0,
-              "c": 1
-            },
-            {
-              "id": "braum",
-              "r": 0,
-              "c": 2
-            },
-            {
-              "id": "yorick",
-              "r": 0,
-              "c": 3,
-              "role": "tank"
-            },
-            {
-              "id": "zac",
-              "r": 0,
-              "c": 4,
-              "role": "carry"
-            },
-            {
-              "id": "gnar",
-              "r": 3,
-              "c": 0
-            },
-            {
-              "id": "draven",
-              "r": 3,
-              "c": 1
-            },
-            {
-              "id": "pyke",
-              "r": 3,
-              "c": 3
-            },
-            {
-              "id": "twistedfate",
-              "r": 3,
-              "c": 5
-            },
-            {
-              "id": "vayne",
-              "r": 3,
-              "c": 6,
-              "role": "carry"
-            }
-          ],
-          "carryItems": {
-            "vayne": [
-              "guinsoo",
-              "krakens_fury",
-              "last_whisper"
-            ],
-            "yorick": [
-              "gargoyle",
-              "spirit_visage",
-              "warmog"
-            ],
-            "zac": [
-              "gargoyle",
-              "spirit_visage",
-              "warmog"
-            ],
-            "twistedfate": [
-              "guinsoo",
-              "hextech_gunblade",
-              "jeweled_gauntlet"
-            ]
-          },
-          "paceType": "fast9",
-          "paceLabel": "速9运营",
-          "levelTimeline": [
-            "2-1 升4",
-            "2-5 升5",
-            "3-2 升6",
-            "3-5 升7",
-            "4-2 升8"
-          ],
-          "earlyTip": "Blitz.gg 全球铂金+实时数据（53,701 场 · 前四率 60.6% · 均名 4.02），推荐按速9运营节奏运行。",
-          "unlockTip": "核心羁绊 主宰/花式射手/五杀乐队，优先给主力输出与前排凑齐三件套。",
-          "warning": "",
-          "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         }
       }
     },
@@ -12594,9 +11937,9 @@
       "id": "classical_jhin",
       "name": "古典乐烬",
       "tier": "S",
-      "winRate": 12.9,
-      "top4Rate": 50.7,
-      "avgPlace": 4.44,
+      "winRate": 13.0,
+      "top4Rate": 50.9,
+      "avgPlace": 4.43,
       "source": "Tactics + OP.GG + Blitz + B站攻略 + 兔顶之弈 + 林小北Lindo",
       "playstyle": "84转95稳吃分",
       "paceType": "standard",
@@ -13101,15 +12444,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 12,
+          "rank": 15,
           "tier": "A",
           "avgPlace": 4.39,
           "top4": 51.87,
-          "winRate": 13.72,
+          "winRate": 13.71,
           "tags": [],
           "origName": "古典乐 烬",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/6c1e36df25bbe645af06b1c4532b4e13",
-          "count": 339857,
+          "count": 331997,
           "boardLayout": [
             {
               "id": "nasus",
@@ -13194,7 +12537,7 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "OP.GG 排位统计（339,857 场 · 前四率 51.9% · 均名 4.39），推荐按标准·速8节奏运营。",
+          "earlyTip": "OP.GG 排位统计（331,997 场 · 前四率 51.9% · 均名 4.39），推荐按标准·速8节奏运营。",
           "unlockTip": "目标 9 人口成型，核心羁绊 古典乐/爵士乐/护卫。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -13202,15 +12545,15 @@
         "tactics": {
           "rank": 17,
           "tier": "B",
-          "avgPlace": 4.79,
-          "top4": 43.9,
-          "winRate": 9.15,
+          "avgPlace": 4.77,
+          "top4": 44.4,
+          "winRate": 9.28,
           "tags": [
             "速升8级"
           ],
           "origName": "古典乐 锤石 & 烬",
           "url": "https://tactics.tools/zh/team-builder/0241544a42340041143940841943243aTFTSet19",
-          "count": 29642,
+          "count": 36123,
           "boardLayout": [
             {
               "id": "thresh",
@@ -13283,211 +12626,867 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（29,642 局样本 · 均名 4.79），按标准·速8节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（36,123 局样本 · 均名 4.77），按标准·速8节奏成型。",
           "unlockTip": "核心围绕 锤石 / 烬 与 古典乐/爵士乐 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
       }
     },
     {
-      "id": "imp_qiyana_754963",
-      "name": "K/DA 非主流 奇亚娜",
+      "id": "hero_kennen_electric",
+      "name": "护卫真伤 凯南（他是电 他是光）",
       "tier": "A",
-      "winRate": 12.4,
-      "top4Rate": 52.3,
-      "avgPlace": 4.4,
-      "source": "Blitz",
-      "playstyle": "6级慢搜",
+      "winRate": 13.0,
+      "top4Rate": 50.7,
+      "avgPlace": 4.44,
+      "source": "OP.GG + B站攻略 + 林小北Lindo",
+      "playstyle": "5级慢搜·凯南专属海克斯",
       "paceType": "reroll",
-      "paceLabel": "6级慢搜",
+      "paceLabel": "5级慢搜",
+      "hasHeroAug": true,
       "levelTimeline": [
-        "2-3 升4",
-        "3-1 升5",
-        "3-2 升6",
-        "5-1 升7"
+        "2-1 拿专属【他是电 他是光】",
+        "2阶段不升人口吃息开3真伤",
+        "3-1/3-2 5级卡50金慢搜3★凯南+3★莉莉娅",
+        "追三后升7/8补蕾欧娜开6护卫3真伤"
       ],
       "keyTraits": [
-        "非主流",
-        "真实伤害",
-        "K/DA",
-        "主宰"
+        "护卫",
+        "真实伤害"
       ],
       "keyComponents": [
+        "sparring_gloves",
         "large_rod",
         "tear",
-        "chain_vest",
-        "bf_sword",
-        "sparring_gloves"
+        "giants_belt",
+        "chain_vest"
       ],
       "augmentTags": [
         "reroll",
-        "combat"
+        "combat",
+        "item"
       ],
-      "earlyTip": "Blitz.gg 全球铂金+实时数据（82,612 场 · 前四率 49.4% · 均名 4.57），推荐按6级慢搜节奏运行。",
-      "unlockTip": "核心羁绊 非主流/真实伤害/K/DA，优先给主力输出与前排凑齐三件套。",
-      "warning": "",
-      "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。",
+      "earlyTip": "仅在拿到凯南专属强化【他是电 他是光】时玩！凯南变身魔法刺客且每次击杀永久叠加真实伤害，5级慢D追3★凯南+3★莉莉娅，早点叠满真伤滚雪球。",
+      "unlockTip": "刚需专属海克斯【他是电 他是光】；8人口6护卫+3真实伤害零锁卡平滑成型（9级可补阿卡丽或提伯斯）。",
+      "warning": "无专属海克斯【他是电 他是光】严禁强玩！凯南站前排偏侧位对准敌方薄弱后排切入拿首杀叠真伤。",
+      "positionTip": "蕾欧娜/内瑟斯/奎桑提/贾克斯/莉莉娅一字顶1排开6护卫双抗，3★凯南站1排偏侧切入敌方后排收割，艾克保护侧翼，赛娜4排底角补真伤。",
       "boardLayout": [
         {
-          "id": "qiyana",
+          "id": "lillia",
           "r": 0,
-          "c": 0,
-          "role": "carry",
+          "c": 1,
           "star": 3
         },
         {
-          "id": "gragas",
+          "id": "nasus",
           "r": 0,
-          "c": 1,
-          "role": "tank",
+          "c": 2
+        },
+        {
+          "id": "leona",
+          "r": 0,
+          "c": 3,
+          "role": "tank"
+        },
+        {
+          "id": "ksante",
+          "r": 0,
+          "c": 4
+        },
+        {
+          "id": "jax",
+          "r": 0,
+          "c": 5
+        },
+        {
+          "id": "kennen",
+          "r": 0,
+          "c": 6,
+          "role": "carry",
           "star": 3
         },
         {
           "id": "ekko",
-          "r": 0,
-          "c": 6
-        },
-        {
-          "id": "graves",
           "r": 1,
-          "c": 0
+          "c": 4
         },
         {
-          "id": "kennen",
-          "r": 1,
-          "c": 6
-        },
-        {
-          "id": "evelynn",
-          "r": 2,
-          "c": 0,
-          "role": "carry",
-          "star": 3
-        },
-        {
-          "id": "aurora",
+          "id": "senna",
           "r": 3,
           "c": 0
-        },
-        {
-          "id": "leona",
-          "r": 3,
-          "c": 6
         }
       ],
       "carryItems": {
-        "gragas": [
-          "crownguard",
-          "gargoyle",
-          "spirit_visage"
-        ],
-        "qiyana": [
-          "deathblade",
-          "edge_of_night",
-          "hand_of_justice"
-        ],
-        "evelynn": [
-          "hand_of_justice",
+        "kennen": [
           "jeweled_gauntlet",
-          "rabadon"
+          "hand_of_justice",
+          "strikers_flail"
         ],
-        "aurora": [
-          "morello",
-          "shojin",
-          "void_staff"
+        "leona": [
+          "gargoyle",
+          "warmog",
+          "ionic_spark"
+        ],
+        "senna": [
+          "guinsoo",
+          "last_whisper",
+          "infinity_edge"
         ]
       },
-      "hasHeroAug": false,
       "sourceRanks": {
-        "blitz": {
-          "rank": 22,
+        "bilibili": {
+          "rank": 15,
           "tier": "A",
-          "avgPlace": 4.4,
-          "top4": 52.3,
-          "winRate": 12.4,
-          "origName": "K/DA 非主流 奇亚娜",
-          "url": "https://blitz.gg/tft/comps/c_qhuuihh6",
-          "count": 138680,
+          "authors": [
+            "S19专属强化"
+          ],
+          "note": "专属【他是电 他是光】· 6护卫3真伤5级慢搜",
+          "url": "https://www.bilibili.com/video/BV1KA1CzFEFQ/",
+          "origName": "护卫真伤 凯南（他是电 他是光）",
+          "avgPlace": 4.18,
+          "top4": 56.8,
+          "winRate": 14.2,
           "boardLayout": [
             {
-              "id": "qiyana",
+              "id": "lillia",
               "r": 0,
-              "c": 0,
-              "role": "carry",
+              "c": 1,
               "star": 3
             },
             {
-              "id": "gragas",
+              "id": "nasus",
               "r": 0,
-              "c": 1,
-              "role": "tank",
+              "c": 2
+            },
+            {
+              "id": "leona",
+              "r": 0,
+              "c": 3,
+              "role": "tank"
+            },
+            {
+              "id": "ksante",
+              "r": 0,
+              "c": 4
+            },
+            {
+              "id": "jax",
+              "r": 0,
+              "c": 5
+            },
+            {
+              "id": "kennen",
+              "r": 0,
+              "c": 6,
+              "role": "carry",
               "star": 3
             },
             {
               "id": "ekko",
-              "r": 0,
-              "c": 6
+              "r": 1,
+              "c": 4
             },
             {
-              "id": "graves",
-              "r": 1,
+              "id": "senna",
+              "r": 3,
               "c": 0
+            }
+          ],
+          "carryItems": {
+            "kennen": [
+              "jeweled_gauntlet",
+              "hand_of_justice",
+              "strikers_flail"
+            ],
+            "leona": [
+              "gargoyle",
+              "warmog",
+              "ionic_spark"
+            ],
+            "senna": [
+              "guinsoo",
+              "last_whisper",
+              "infinity_edge"
+            ]
+          },
+          "paceType": "reroll",
+          "paceLabel": "5级慢搜",
+          "levelTimeline": [
+            "2-1 拿专属【他是电 他是光】",
+            "2阶段不升人口吃息开3真伤",
+            "3-1/3-2 5级卡50金慢搜3★凯南+3★莉莉娅",
+            "追三后升7/8补蕾欧娜开6护卫3真伤"
+          ],
+          "earlyTip": "仅在拿到凯南专属强化【他是电 他是光】时玩！凯南变身魔法刺客且每次击杀永久叠加真实伤害，5级慢D追3★凯南+3★莉莉娅，早点叠满真伤滚雪球。",
+          "unlockTip": "刚需专属海克斯【他是电 他是光】；8人口6护卫+3真实伤害零锁卡平滑成型（9级可补阿卡丽或提伯斯）。",
+          "warning": "无专属海克斯【他是电 他是光】严禁强玩！凯南站前排偏侧位对准敌方薄弱后排切入拿首杀叠真伤。",
+          "positionTip": "蕾欧娜/内瑟斯/奎桑提/贾克斯/莉莉娅一字顶1排开6护卫双抗，3★凯南站1排偏侧切入敌方后排收割，艾克保护侧翼，赛娜4排底角补真伤。"
+        },
+        "linxiaobei": {
+          "tier": "B",
+          "origName": "凯南·他是电他是光",
+          "compCode": "0241340f44a4074274234114123ee3f1TFTSet19",
+          "note": "12-11一图流 · 云T1.5(大数据=胡了烂分水平)/铲T0 · 未进12.11梯度 · 云顶能2星且装备合适才拿",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDM2MDI4Ng==&mid=2247561256&idx=2&sn=fab30d9aa0bdb0435ba5c789fbffa7ae&chksm=e8f42c99df83a58f33f52375185bc1734279a2257388a0b0cc56af9cb59431ced43edb96bde1&scene=178&cur_album_id=1573037158184042498&search_click_id=#rd",
+          "avgPlace": 4.18,
+          "top4": 56.8,
+          "winRate": 14.2,
+          "boardLayout": [
+            {
+              "id": "lillia",
+              "r": 0,
+              "c": 1,
+              "star": 3
+            },
+            {
+              "id": "nasus",
+              "r": 0,
+              "c": 2
+            },
+            {
+              "id": "leona",
+              "r": 0,
+              "c": 3,
+              "role": "tank"
+            },
+            {
+              "id": "ksante",
+              "r": 0,
+              "c": 4
+            },
+            {
+              "id": "jax",
+              "r": 0,
+              "c": 5
             },
             {
               "id": "kennen",
-              "r": 1,
-              "c": 6
-            },
-            {
-              "id": "evelynn",
-              "r": 2,
-              "c": 0,
+              "r": 0,
+              "c": 6,
               "role": "carry",
               "star": 3
             },
             {
-              "id": "aurora",
-              "r": 3,
-              "c": 0
+              "id": "ekko",
+              "r": 1,
+              "c": 4
             },
             {
-              "id": "leona",
+              "id": "senna",
               "r": 3,
-              "c": 6
+              "c": 0
             }
           ],
           "carryItems": {
-            "gragas": [
-              "crownguard",
-              "gargoyle",
-              "spirit_visage"
-            ],
-            "qiyana": [
-              "deathblade",
-              "edge_of_night",
-              "hand_of_justice"
-            ],
-            "evelynn": [
-              "hand_of_justice",
+            "kennen": [
               "jeweled_gauntlet",
-              "rabadon"
+              "hand_of_justice",
+              "strikers_flail"
             ],
-            "aurora": [
+            "leona": [
+              "gargoyle",
+              "warmog",
+              "ionic_spark"
+            ],
+            "senna": [
+              "guinsoo",
+              "last_whisper",
+              "infinity_edge"
+            ]
+          },
+          "paceType": "reroll",
+          "paceLabel": "5级慢搜",
+          "levelTimeline": [
+            "2-1 拿专属【他是电 他是光】",
+            "2阶段不升人口吃息开3真伤",
+            "3-1/3-2 5级卡50金慢搜3★凯南+3★莉莉娅",
+            "追三后升7/8补蕾欧娜开6护卫3真伤"
+          ],
+          "earlyTip": "仅在拿到凯南专属强化【他是电 他是光】时玩！凯南变身魔法刺客且每次击杀永久叠加真实伤害，5级慢D追3★凯南+3★莉莉娅，早点叠满真伤滚雪球。",
+          "unlockTip": "刚需专属海克斯【他是电 他是光】；8人口6护卫+3真实伤害零锁卡平滑成型（9级可补阿卡丽或提伯斯）。",
+          "warning": "无专属海克斯【他是电 他是光】严禁强玩！凯南站前排偏侧位对准敌方薄弱后排切入拿首杀叠真伤。",
+          "positionTip": "蕾欧娜/内瑟斯/奎桑提/贾克斯/莉莉娅一字顶1排开6护卫双抗，3★凯南站1排偏侧切入敌方后排收割，艾克保护侧翼，赛娜4排底角补真伤。"
+        },
+        "opgg": {
+          "rank": 20,
+          "tier": "A",
+          "avgPlace": 4.44,
+          "top4": 50.69,
+          "winRate": 12.99,
+          "tags": [
+            "需:他是电 他是光"
+          ],
+          "origName": "护卫 凯南（他是电 他是光）",
+          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/a45edb23b0f802f3dbbd3c61c49fd39f",
+          "count": 18846,
+          "boardLayout": [
+            {
+              "id": "jax",
+              "r": 0,
+              "c": 0,
+              "star": 3
+            },
+            {
+              "id": "leona",
+              "r": 0,
+              "c": 1
+            },
+            {
+              "id": "nasus",
+              "r": 0,
+              "c": 2,
+              "role": "tank",
+              "star": 3
+            },
+            {
+              "id": "kennen",
+              "r": 0,
+              "c": 3,
+              "role": "carry",
+              "star": 3
+            },
+            {
+              "id": "lillia",
+              "r": 0,
+              "c": 4,
+              "star": 3
+            },
+            {
+              "id": "ksante",
+              "r": 0,
+              "c": 5
+            },
+            {
+              "id": "vi",
+              "r": 0,
+              "c": 6
+            },
+            {
+              "id": "seraphine",
+              "r": 3,
+              "c": 1,
+              "star": 3
+            }
+          ],
+          "carryItems": {
+            "kennen": [
+              "thiefs_gloves"
+            ],
+            "seraphine": [
               "morello",
+              "void_staff",
+              "shojin"
+            ],
+            "jax": [
+              "titans_resolve",
               "shojin",
-              "void_staff"
+              "bloodthirster"
+            ],
+            "nasus": [
+              "spirit_visage",
+              "warmog",
+              "gargoyle"
             ]
           },
           "paceType": "reroll",
           "paceLabel": "6级慢搜",
           "levelTimeline": [
-            "2-3 升4",
-            "3-1 升5",
-            "3-2 升6",
-            "5-1 升7"
+            "2-1 升4",
+            "2-5 升5",
+            "3-2 升6卡50慢D",
+            "主C/主坦3★后上7/8"
           ],
-          "earlyTip": "Blitz.gg 全球铂金+实时数据（138,680 场 · 前四率 52.3% · 均名 4.40），推荐按6级慢搜节奏运行。",
-          "unlockTip": "核心羁绊 非主流/真实伤害/K/DA，优先给主力输出与前排凑齐三件套。",
+          "earlyTip": "OP.GG 排位统计（18,846 场 · 前四率 50.7% · 均名 4.44），推荐按6级慢搜节奏运营。",
+          "unlockTip": "刚需条件：他是电 他是光。",
+          "warning": "本阵容强依赖【他是电 他是光】，未拿到时勿强玩。",
+          "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
+        }
+      }
+    },
+    {
+      "id": "juggernaut_vayne",
+      "name": "主宰花式射手薇恩",
+      "tier": "S",
+      "winRate": 12.9,
+      "top4Rate": 60.6,
+      "avgPlace": 4.02,
+      "source": "Blitz + B站攻略 + 犬狐狸 + 林小北Lindo",
+      "playstyle": "7级存85金三解锁",
+      "paceType": "standard",
+      "paceLabel": "标准·7级85金",
+      "levelTimeline": [
+        "2-1 升4",
+        "2-5 升5",
+        "3-2 升6吃满息",
+        "4-1 升7存85金三解锁",
+        "4-5 升8搜2★成阵"
+      ],
+      "keyTraits": [
+        "主宰",
+        "花式射手",
+        "摇滚恶魔"
+      ],
+      "keyComponents": [
+        "recurve_bow",
+        "negatron_cloak",
+        "bf_sword",
+        "large_rod",
+        "chain_vest"
+      ],
+      "augmentTags": [
+        "econ",
+        "combat"
+      ],
+      "earlyTip": "主宰+射手(奥拉夫+纳尔)配1个经济海克斯，核心节奏：7级战斗结束攒满85金！",
+      "unlockTip": "7级存85金一次性同时解锁薇恩(5星摇滚/花式)+派克(7级85金)+扎克(5不同海之歌/主宰)！",
+      "warning": "崔斯特(卡牌)自带重伤灼烧，绝对不要合成鬼书或日炎！",
+      "positionTip": "扎克1排中主抗，约里克/布隆/奥拉夫两侧护航，薇恩4排右角、卡牌左角、德莱文带轻语同侧破甲。",
+      "boardLayout": [
+        {
+          "id": "olaf",
+          "r": 0,
+          "c": 1
+        },
+        {
+          "id": "braum",
+          "r": 0,
+          "c": 2
+        },
+        {
+          "id": "zac",
+          "r": 0,
+          "c": 3,
+          "role": "tank"
+        },
+        {
+          "id": "yorick",
+          "r": 0,
+          "c": 4
+        },
+        {
+          "id": "pyke",
+          "r": 1,
+          "c": 5
+        },
+        {
+          "id": "twistedfate",
+          "r": 3,
+          "c": 0
+        },
+        {
+          "id": "draven",
+          "r": 3,
+          "c": 4
+        },
+        {
+          "id": "vayne",
+          "r": 3,
+          "c": 6,
+          "role": "carry"
+        }
+      ],
+      "carryItems": {
+        "vayne": [
+          "guinsoo",
+          "krakens_fury",
+          "infinity_edge"
+        ],
+        "zac": [
+          "gargoyle",
+          "warmog",
+          "crownguard"
+        ],
+        "draven": [
+          "last_whisper"
+        ],
+        "pyke": [
+          "thiefs_gloves"
+        ]
+      },
+      "sourceRanks": {
+        "bilibili": {
+          "rank": 5,
+          "tier": "S",
+          "authors": [
+            "林小北"
+          ],
+          "note": "林小北 · 7级85金三解锁",
+          "url": "https://www.bilibili.com/video/BV16skkz5Eez/",
+          "origName": "主宰花式射手薇恩",
+          "avgPlace": 3.98,
+          "top4": 58.6,
+          "winRate": 17.2,
+          "boardLayout": [
+            {
+              "id": "olaf",
+              "r": 0,
+              "c": 1
+            },
+            {
+              "id": "braum",
+              "r": 0,
+              "c": 2
+            },
+            {
+              "id": "zac",
+              "r": 0,
+              "c": 3,
+              "role": "tank"
+            },
+            {
+              "id": "yorick",
+              "r": 0,
+              "c": 4
+            },
+            {
+              "id": "pyke",
+              "r": 1,
+              "c": 5
+            },
+            {
+              "id": "twistedfate",
+              "r": 3,
+              "c": 0
+            },
+            {
+              "id": "draven",
+              "r": 3,
+              "c": 4
+            },
+            {
+              "id": "vayne",
+              "r": 3,
+              "c": 6,
+              "role": "carry"
+            }
+          ],
+          "carryItems": {
+            "vayne": [
+              "guinsoo",
+              "krakens_fury",
+              "infinity_edge"
+            ],
+            "zac": [
+              "gargoyle",
+              "warmog",
+              "crownguard"
+            ],
+            "draven": [
+              "last_whisper"
+            ],
+            "pyke": [
+              "thiefs_gloves"
+            ]
+          },
+          "paceType": "standard",
+          "paceLabel": "标准·7级85金",
+          "levelTimeline": [
+            "2-1 升4",
+            "2-5 升5",
+            "3-2 升6吃满息",
+            "4-1 升7存85金三解锁",
+            "4-5 升8搜2★成阵"
+          ],
+          "earlyTip": "主宰+射手(奥拉夫+纳尔)配1个经济海克斯，核心节奏：7级战斗结束攒满85金！",
+          "unlockTip": "7级存85金一次性同时解锁薇恩(5星摇滚/花式)+派克(7级85金)+扎克(5不同海之歌/主宰)！",
+          "warning": "崔斯特(卡牌)自带重伤灼烧，绝对不要合成鬼书或日炎！",
+          "positionTip": "扎克1排中主抗，约里克/布隆/奥拉夫两侧护航，薇恩4排右角、卡牌左角、德莱文带轻语同侧破甲。"
+        },
+        "quanhuli": {
+          "rank": 3,
+          "tier": "A",
+          "authors": [
+            "犬狐狸"
+          ],
+          "origName": "花射薇恩",
+          "avgPlace": 4.35,
+          "top4": 54.2,
+          "winRate": 9.2,
+          "count": 10000,
+          "url": "https://www.bilibili.com/video/BV1EmCwzcEY7/?t=97",
+          "note": "犬狐狸 12.05 榜单 #3 · 4花射4主宰 · 3阶段野怪前规划派克/扎克",
+          "boardLayout": [
+            {
+              "id": "olaf",
+              "r": 0,
+              "c": 1
+            },
+            {
+              "id": "yorick",
+              "r": 0,
+              "c": 2
+            },
+            {
+              "id": "braum",
+              "r": 0,
+              "c": 3
+            },
+            {
+              "id": "zac",
+              "r": 0,
+              "c": 4,
+              "role": "tank"
+            },
+            {
+              "id": "gnar",
+              "r": 3,
+              "c": 0
+            },
+            {
+              "id": "draven",
+              "r": 3,
+              "c": 2
+            },
+            {
+              "id": "pyke",
+              "r": 3,
+              "c": 4
+            },
+            {
+              "id": "vayne",
+              "r": 3,
+              "c": 5,
+              "role": "carry"
+            },
+            {
+              "id": "twistedfate",
+              "r": 3,
+              "c": 6
+            }
+          ],
+          "carryItems": {
+            "vayne": [
+              "guinsoo",
+              "krakens_fury",
+              "last_whisper"
+            ],
+            "zac": [
+              "gargoyle",
+              "spirit_visage",
+              "warmog"
+            ],
+            "yorick": [
+              "warmog",
+              "spirit_visage",
+              "gargoyle"
+            ],
+            "pyke": [
+              "edge_of_night",
+              "steraks",
+              "hand_of_justice"
+            ],
+            "twistedfate": [
+              "hextech_gunblade",
+              "guinsoo",
+              "jeweled_gauntlet"
+            ]
+          },
+          "earlyTip": "犬狐狸 12.05 实测热补后烂分王者：需在3阶段野怪前规划好派克(7级85金)与扎克(5不同海之歌/主宰)同步解锁，薇恩优先羊刀+海妖+轻语。",
+          "positionTip": "奥拉夫/约里克/布隆/扎克顶1排，纳尔左角、德莱文居中，派克/薇恩/崔斯特沉底右角抱团吃探戈攻速。",
+          "paceType": "standard",
+          "paceLabel": "标准·7级85金",
+          "levelTimeline": [
+            "2-1 升4",
+            "2-5 升5",
+            "3-2 升6吃满息",
+            "4-1 升7存85金三解锁",
+            "4-5 升8搜2★成阵"
+          ],
+          "unlockTip": "7级存85金一次性同时解锁薇恩(5星摇滚/花式)+派克(7级85金)+扎克(5不同海之歌/主宰)！",
+          "warning": "崔斯特(卡牌)自带重伤灼烧，绝对不要合成鬼书或日炎！"
+        },
+        "linxiaobei": {
+          "rank": 6,
+          "tier": "S",
+          "authors": [
+            "林小北Lindo"
+          ],
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDM2MDI4Ng==&mid=2247561256&idx=2&sn=fab30d9aa0bdb0435ba5c789fbffa7ae&chksm=e8f42c99df83a58f33f52375185bc1734279a2257388a0b0cc56af9cb59431ced43edb96bde1&scene=178&cur_album_id=1573037158184042498&search_click_id=#rd",
+          "origName": "主宰薇恩",
+          "tags": [
+            "T0.5",
+            "速升8级",
+            "4花射必开"
+          ],
+          "note": "12.11云梯度#6 (持平)",
+          "paceType": "standard",
+          "paceLabel": "标准·速8",
+          "levelTimeline": [
+            "2-1~3-2 纳尔打工(留主宰/摇滚牌，用芸阿娜注意7级别误解金克丝)",
+            "3-5 拉7解薇恩打工(3-7打野补海之歌解扎克，钱多顺手解派克)",
+            "4-2 拉8大D开4花射4主宰",
+            "二星薇恩+二星四费前排上9补派克/芮尔/努努(2★蔚换布隆)"
+          ],
+          "boardLayout": [
+            {
+              "id": "olaf",
+              "r": 0,
+              "c": 0
+            },
+            {
+              "id": "braum",
+              "r": 0,
+              "c": 1
+            },
+            {
+              "id": "yorick",
+              "r": 0,
+              "c": 3
+            },
+            {
+              "id": "zac",
+              "r": 0,
+              "c": 4,
+              "role": "tank"
+            },
+            {
+              "id": "gnar",
+              "r": 3,
+              "c": 0
+            },
+            {
+              "id": "pyke",
+              "r": 3,
+              "c": 2
+            },
+            {
+              "id": "draven",
+              "r": 3,
+              "c": 4
+            },
+            {
+              "id": "vayne",
+              "r": 3,
+              "c": 5,
+              "role": "carry"
+            },
+            {
+              "id": "twistedfate",
+              "r": 3,
+              "c": 6
+            }
+          ],
+          "carryItems": {
+            "vayne": [
+              "guinsoo",
+              "infinity_edge",
+              "krakens_fury"
+            ],
+            "zac": [
+              "gargoyle",
+              "warmog",
+              "spirit_visage"
+            ],
+            "yorick": [
+              "evenshroud",
+              "warmog",
+              "gargoyle"
+            ],
+            "pyke": [
+              "thiefs_gloves"
+            ]
+          },
+          "earlyTip": "没多余物理装备（养不起男枪）或经济一般7级解不出派克时玩主宰薇恩！8级必开4花射，大触打击乐优势打钱、常规平分血量+攻击力。",
+          "unlockTip": "扎克(7级5独特星级海之歌/主宰，塔里克只算一次)、薇恩(7级5独特星级射手/摇滚)；9级有派克补派克，其次芮尔/努努。",
+          "warning": "有卡牌禁止合日炎/鬼书，有轻语不用薄暮；用芸阿娜过渡时7级务必注意别带满3装误解锁金克丝！",
+          "positionTip": "奥拉夫/布隆/约里克/扎克顶1排（地狱偶像1排3列），纳尔左角、派克4排中左，德莱文/薇恩/崔斯特沉底右角吃探戈。",
+          "compCode": "024474023f63fa43f442437420435000TFTSet19",
+          "avgPlace": 3.98,
+          "top4": 58.6,
+          "winRate": 17.2
+        },
+        "blitz": {
+          "rank": 14,
+          "tier": "A",
+          "avgPlace": 4.02,
+          "top4": 60.6,
+          "winRate": 12.9,
+          "origName": "主宰 花式射手 薇恩",
+          "url": "https://blitz.gg/tft/comps/c_dj7jes7f",
+          "count": 53701,
+          "boardLayout": [
+            {
+              "id": "olaf",
+              "r": 0,
+              "c": 1
+            },
+            {
+              "id": "braum",
+              "r": 0,
+              "c": 2
+            },
+            {
+              "id": "yorick",
+              "r": 0,
+              "c": 3,
+              "role": "tank"
+            },
+            {
+              "id": "zac",
+              "r": 0,
+              "c": 4,
+              "role": "carry"
+            },
+            {
+              "id": "gnar",
+              "r": 3,
+              "c": 0
+            },
+            {
+              "id": "draven",
+              "r": 3,
+              "c": 1
+            },
+            {
+              "id": "pyke",
+              "r": 3,
+              "c": 3
+            },
+            {
+              "id": "twistedfate",
+              "r": 3,
+              "c": 5
+            },
+            {
+              "id": "vayne",
+              "r": 3,
+              "c": 6,
+              "role": "carry"
+            }
+          ],
+          "carryItems": {
+            "vayne": [
+              "guinsoo",
+              "krakens_fury",
+              "last_whisper"
+            ],
+            "yorick": [
+              "gargoyle",
+              "spirit_visage",
+              "warmog"
+            ],
+            "zac": [
+              "gargoyle",
+              "spirit_visage",
+              "warmog"
+            ],
+            "twistedfate": [
+              "guinsoo",
+              "hextech_gunblade",
+              "jeweled_gauntlet"
+            ]
+          },
+          "paceType": "fast9",
+          "paceLabel": "速9运营",
+          "levelTimeline": [
+            "2-1 升4",
+            "2-5 升5",
+            "3-2 升6",
+            "3-5 升7",
+            "4-2 升8"
+          ],
+          "earlyTip": "Blitz.gg 全球铂金+实时数据（53,701 场 · 前四率 60.6% · 均名 4.02），推荐按速9运营节奏运行。",
+          "unlockTip": "核心羁绊 主宰/花式射手/五杀乐队，优先给主力输出与前排凑齐三件套。",
           "warning": "",
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         }
@@ -13497,8 +13496,8 @@
       "id": "choreographer_ahri",
       "name": "编舞狐狸（盖伦主坦）",
       "tier": "S",
-      "winRate": 12.4,
-      "top4Rate": 48.0,
+      "winRate": 12.5,
+      "top4Rate": 48.2,
       "avgPlace": 4.58,
       "source": "Tactics + OP.GG + Blitz + B站攻略 + 兔顶之弈 + 林小北Lindo",
       "playstyle": "法系84运营",
@@ -13994,15 +13993,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 21,
+          "rank": 23,
           "tier": "B",
-          "avgPlace": 4.55,
-          "top4": 48.69,
-          "winRate": 13.32,
+          "avgPlace": 4.54,
+          "top4": 48.97,
+          "winRate": 13.38,
           "tags": [],
           "origName": "护卫 阿狸",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/75361b7c778a015ba6c5b5d77e26658a",
-          "count": 348619,
+          "count": 344586,
           "boardLayout": [
             {
               "id": "smeech",
@@ -14087,23 +14086,23 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "OP.GG 排位统计（348,619 场 · 前四率 48.7% · 均名 4.55），推荐按标准·速8节奏运营。",
+          "earlyTip": "OP.GG 排位统计（344,586 场 · 前四率 49.0% · 均名 4.54），推荐按标准·速8节奏运营。",
           "unlockTip": "目标 9 人口成型，核心羁绊 爵士乐/护卫/K/DA。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
         },
         "tactics": {
           "rank": 16,
-          "tier": "B",
-          "avgPlace": 4.76,
-          "top4": 44.5,
-          "winRate": 9.54,
+          "tier": "A",
+          "avgPlace": 4.75,
+          "top4": 44.9,
+          "winRate": 9.78,
           "tags": [
             "速升8级"
           ],
           "origName": "大触打击乐 阿狸 & 盖伦",
           "url": "https://tactics.tools/zh/team-builder/024054154004114393e93ee401412441TFTSet19",
-          "count": 64862,
+          "count": 80377,
           "boardLayout": [
             {
               "id": "garen",
@@ -14176,7 +14175,7 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（64,862 局样本 · 均名 4.76），按标准·速8节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（80,377 局样本 · 均名 4.75），按标准·速8节奏成型。",
           "unlockTip": "核心围绕 阿狸 / 盖伦 与 大触打击乐/主唱 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
@@ -14186,8 +14185,8 @@
       "id": "imp_alune_bc9bc2",
       "name": "天才 玛尔扎哈 拉克丝",
       "tier": "A",
-      "winRate": 12.3,
-      "top4Rate": 52.3,
+      "winRate": 12.2,
+      "top4Rate": 52.2,
       "avgPlace": 4.37,
       "source": "OP.GG + Blitz",
       "playstyle": "7级D牌",
@@ -14372,15 +14371,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 11,
+          "rank": 13,
           "tier": "A",
-          "avgPlace": 4.37,
-          "top4": 52.01,
-          "winRate": 12.68,
+          "avgPlace": 4.38,
+          "top4": 51.98,
+          "winRate": 12.48,
           "tags": [],
           "origName": "天才 玛尔扎哈",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/a737b4ad91fd3ecb04e3d5117ac81c98",
-          "count": 118825,
+          "count": 120021,
           "boardLayout": [
             {
               "id": "leona",
@@ -14458,7 +14457,7 @@
             "4-1 升7慢D追3★",
             "成型后上8补羁绊"
           ],
-          "earlyTip": "OP.GG 排位统计（118,825 场 · 前四率 52.0% · 均名 4.37），推荐按7级D牌节奏运营。",
+          "earlyTip": "OP.GG 排位统计（120,021 场 · 前四率 52.0% · 均名 4.38），推荐按7级D牌节奏运营。",
           "unlockTip": "目标 8 人口成型，核心羁绊 天才/K/DA/经纪人。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -14755,9 +14754,9 @@
       "id": "slayer_briar",
       "name": "舞者慢搜（佛耶戈 · 贝蕾亚 · 阿木木）",
       "tier": "S",
-      "winRate": 11.8,
-      "top4Rate": 53.7,
-      "avgPlace": 4.31,
+      "winRate": 11.6,
+      "top4Rate": 53.3,
+      "avgPlace": 4.32,
       "source": "Tactics + OP.GG + Blitz + 兔顶之弈 + 林小北Lindo",
       "playstyle": "7级6舞者赌3费",
       "paceType": "reroll",
@@ -15138,15 +15137,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 9,
+          "rank": 10,
           "tier": "A",
-          "avgPlace": 4.32,
-          "top4": 53.48,
-          "winRate": 11.11,
+          "avgPlace": 4.34,
+          "top4": 53.03,
+          "winRate": 10.82,
           "tags": [],
           "origName": "舞者 佛耶戈",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/b5b937b4790ea707493a42a612d7f09a",
-          "count": 75979,
+          "count": 77804,
           "boardLayout": [
             {
               "id": "yone",
@@ -15225,7 +15224,7 @@
             "4-1 升7慢D追3★",
             "成型后上8补羁绊"
           ],
-          "earlyTip": "OP.GG 排位统计（75,979 场 · 前四率 53.5% · 均名 4.32），推荐按7级D牌节奏运营。",
+          "earlyTip": "OP.GG 排位统计（77,804 场 · 前四率 53.0% · 均名 4.34），推荐按7级D牌节奏运营。",
           "unlockTip": "目标 8 人口成型，核心羁绊 舞者/心之钢/编舞师。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -15233,16 +15232,15 @@
         "tactics": {
           "rank": 6,
           "tier": "S",
-          "avgPlace": 4.34,
-          "top4": 53.2,
-          "winRate": 12.28,
+          "avgPlace": 4.36,
+          "top4": 52.6,
+          "winRate": 11.84,
           "tags": [
-            "7级D牌",
-            "前四吃分"
+            "7级D牌"
           ],
-          "origName": "舞者 佛耶戈 & 阿木木",
+          "origName": "舞者 阿木木 & 佛耶戈",
           "url": "https://tactics.tools/zh/team-builder/0240e3f83ef3f74393e93ee40143d43eTFTSet19",
-          "count": 4438,
+          "count": 5583,
           "boardLayout": [
             {
               "id": "viego",
@@ -15317,8 +15315,8 @@
             "4-1 升7慢D追3★",
             "成型后上8补羁绊"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（4,438 局样本 · 均名 4.34），按7级D牌节奏成型。",
-          "unlockTip": "核心围绕 佛耶戈 / 阿木木 与 舞者/心之钢 构筑。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（5,583 局样本 · 均名 4.36），按7级D牌节奏成型。",
+          "unlockTip": "核心围绕 阿木木 / 佛耶戈 与 舞者/心之钢 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
       }
@@ -15513,212 +15511,12 @@
       }
     },
     {
-      "id": "imp_alune_8c3618",
-      "name": "K/DA 心之钢 阿狸",
-      "tier": "B",
-      "winRate": 11.3,
-      "top4Rate": 48.4,
-      "avgPlace": 4.58,
-      "source": "OP.GG",
-      "playstyle": "速9运营",
-      "paceType": "fast9",
-      "paceLabel": "速9运营",
-      "levelTimeline": [
-        "2-1 升4",
-        "2-5 升5",
-        "3-2 升6",
-        "3-5 升7",
-        "4-2 升8"
-      ],
-      "keyTraits": [
-        "心之钢",
-        "经纪人",
-        "编舞师",
-        "护卫"
-      ],
-      "keyComponents": [
-        "large_rod",
-        "tear",
-        "chain_vest",
-        "bf_sword",
-        "giants_belt"
-      ],
-      "augmentTags": [
-        "econ",
-        "combat"
-      ],
-      "earlyTip": "Blitz.gg 全球铂金+实时数据（10,202 场 · 前四率 73.7% · 均名 3.22），推荐按速9运营节奏运行。",
-      "unlockTip": "核心羁绊 心之钢/经纪人/编舞师，优先给主力输出与前排凑齐三件套。",
-      "warning": "",
-      "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。",
-      "boardLayout": [
-        {
-          "id": "yone",
-          "r": 0,
-          "c": 1
-        },
-        {
-          "id": "leona",
-          "r": 0,
-          "c": 2
-        },
-        {
-          "id": "garen",
-          "r": 0,
-          "c": 3,
-          "role": "tank"
-        },
-        {
-          "id": "ksante",
-          "r": 0,
-          "c": 4
-        },
-        {
-          "id": "viego",
-          "r": 0,
-          "c": 5
-        },
-        {
-          "id": "alune",
-          "r": 3,
-          "c": 1
-        },
-        {
-          "id": "malzahar",
-          "r": 3,
-          "c": 5
-        },
-        {
-          "id": "ahri",
-          "r": 3,
-          "c": 6,
-          "role": "carry"
-        }
-      ],
-      "carryItems": {
-        "ahri": [
-          "jeweled_gauntlet",
-          "shojin",
-          "strikers_flail"
-        ],
-        "garen": [
-          "steraks",
-          "gargoyle",
-          "crownguard"
-        ],
-        "alune": [
-          "morello",
-          "void_staff",
-          "shojin"
-        ],
-        "leona": [
-          "gargoyle",
-          "spirit_visage",
-          "warmog"
-        ]
-      },
-      "hasHeroAug": false,
-      "sourceRanks": {
-        "opgg": {
-          "rank": 23,
-          "tier": "B",
-          "avgPlace": 4.58,
-          "top4": 48.38,
-          "winRate": 11.29,
-          "tags": [],
-          "origName": "编舞师 阿狸",
-          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/1d68772c646265a111546b4f1b5f0b17",
-          "count": 51981,
-          "boardLayout": [
-            {
-              "id": "yone",
-              "r": 0,
-              "c": 1
-            },
-            {
-              "id": "leona",
-              "r": 0,
-              "c": 2
-            },
-            {
-              "id": "garen",
-              "r": 0,
-              "c": 3,
-              "role": "tank"
-            },
-            {
-              "id": "ksante",
-              "r": 0,
-              "c": 4
-            },
-            {
-              "id": "viego",
-              "r": 0,
-              "c": 5
-            },
-            {
-              "id": "alune",
-              "r": 3,
-              "c": 1
-            },
-            {
-              "id": "malzahar",
-              "r": 3,
-              "c": 5
-            },
-            {
-              "id": "ahri",
-              "r": 3,
-              "c": 6,
-              "role": "carry"
-            }
-          ],
-          "carryItems": {
-            "ahri": [
-              "jeweled_gauntlet",
-              "shojin",
-              "strikers_flail"
-            ],
-            "garen": [
-              "steraks",
-              "gargoyle",
-              "crownguard"
-            ],
-            "alune": [
-              "morello",
-              "void_staff",
-              "shojin"
-            ],
-            "leona": [
-              "gargoyle",
-              "spirit_visage",
-              "warmog"
-            ]
-          },
-          "paceType": "standard",
-          "paceLabel": "标准·速8",
-          "levelTimeline": [
-            "2-1 升4",
-            "2-5 升5",
-            "3-2 升6",
-            "4-1 升7",
-            "4-2 升8大搜成型",
-            "血量健康上9补强"
-          ],
-          "earlyTip": "OP.GG 排位统计（51,981 场 · 前四率 48.4% · 均名 4.58），推荐按标准·速8节奏运营。",
-          "unlockTip": "目标 8 人口成型，核心羁绊 心之钢/编舞师/舞者。",
-          "warning": "",
-          "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
-        }
-      }
-    },
-    {
       "id": "imp_yuumi_bc4568",
       "name": "主宰 悠米",
       "tier": "B",
-      "winRate": 11.0,
-      "top4Rate": 48.1,
-      "avgPlace": 4.62,
+      "winRate": 11.2,
+      "top4Rate": 49.2,
+      "avgPlace": 4.57,
       "source": "OP.GG + Blitz",
       "playstyle": "标准·速8",
       "paceType": "standard",
@@ -15923,15 +15721,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 32,
+          "rank": 26,
           "tier": "B",
-          "avgPlace": 4.73,
-          "top4": 46.41,
-          "winRate": 10.11,
+          "avgPlace": 4.62,
+          "top4": 48.66,
+          "winRate": 10.62,
           "tags": [],
           "origName": "主宰 悠米",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/df571ca9ff8a19a04e05126c69aa82fd",
-          "count": 22787,
+          "count": 16435,
           "boardLayout": [
             {
               "id": "vi",
@@ -15994,8 +15792,8 @@
             ],
             "taliyah": [
               "void_staff",
-              "jeweled_gauntlet",
-              "shojin"
+              "shojin",
+              "morello"
             ],
             "yorick": [
               "gargoyle",
@@ -16013,8 +15811,208 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "OP.GG 排位统计（22,787 场 · 前四率 46.4% · 均名 4.73），推荐按标准·速8节奏运营。",
+          "earlyTip": "OP.GG 排位统计（16,435 场 · 前四率 48.7% · 均名 4.62），推荐按标准·速8节奏运营。",
           "unlockTip": "目标 9 人口成型，核心羁绊 主宰/海之歌/法师。",
+          "warning": "",
+          "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
+        }
+      }
+    },
+    {
+      "id": "imp_alune_8c3618",
+      "name": "K/DA 心之钢 阿狸",
+      "tier": "B",
+      "winRate": 10.8,
+      "top4Rate": 47.2,
+      "avgPlace": 4.65,
+      "source": "OP.GG",
+      "playstyle": "速9运营",
+      "paceType": "fast9",
+      "paceLabel": "速9运营",
+      "levelTimeline": [
+        "2-1 升4",
+        "2-5 升5",
+        "3-2 升6",
+        "3-5 升7",
+        "4-2 升8"
+      ],
+      "keyTraits": [
+        "心之钢",
+        "经纪人",
+        "编舞师",
+        "护卫"
+      ],
+      "keyComponents": [
+        "large_rod",
+        "tear",
+        "chain_vest",
+        "bf_sword",
+        "giants_belt"
+      ],
+      "augmentTags": [
+        "econ",
+        "combat"
+      ],
+      "earlyTip": "Blitz.gg 全球铂金+实时数据（10,202 场 · 前四率 73.7% · 均名 3.22），推荐按速9运营节奏运行。",
+      "unlockTip": "核心羁绊 心之钢/经纪人/编舞师，优先给主力输出与前排凑齐三件套。",
+      "warning": "",
+      "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。",
+      "boardLayout": [
+        {
+          "id": "yone",
+          "r": 0,
+          "c": 1
+        },
+        {
+          "id": "leona",
+          "r": 0,
+          "c": 2
+        },
+        {
+          "id": "garen",
+          "r": 0,
+          "c": 3,
+          "role": "tank"
+        },
+        {
+          "id": "ksante",
+          "r": 0,
+          "c": 4
+        },
+        {
+          "id": "viego",
+          "r": 0,
+          "c": 5
+        },
+        {
+          "id": "alune",
+          "r": 3,
+          "c": 1
+        },
+        {
+          "id": "malzahar",
+          "r": 3,
+          "c": 5
+        },
+        {
+          "id": "ahri",
+          "r": 3,
+          "c": 6,
+          "role": "carry"
+        }
+      ],
+      "carryItems": {
+        "ahri": [
+          "jeweled_gauntlet",
+          "shojin",
+          "strikers_flail"
+        ],
+        "garen": [
+          "steraks",
+          "gargoyle",
+          "crownguard"
+        ],
+        "alune": [
+          "void_staff",
+          "morello",
+          "shojin"
+        ],
+        "leona": [
+          "gargoyle",
+          "spirit_visage",
+          "warmog"
+        ]
+      },
+      "hasHeroAug": false,
+      "sourceRanks": {
+        "opgg": {
+          "rank": 30,
+          "tier": "B",
+          "avgPlace": 4.65,
+          "top4": 47.17,
+          "winRate": 10.78,
+          "tags": [],
+          "origName": "编舞师 阿狸",
+          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/1d68772c646265a111546b4f1b5f0b17",
+          "count": 52014,
+          "boardLayout": [
+            {
+              "id": "yone",
+              "r": 0,
+              "c": 1
+            },
+            {
+              "id": "leona",
+              "r": 0,
+              "c": 2
+            },
+            {
+              "id": "garen",
+              "r": 0,
+              "c": 3,
+              "role": "tank"
+            },
+            {
+              "id": "ksante",
+              "r": 0,
+              "c": 4
+            },
+            {
+              "id": "viego",
+              "r": 0,
+              "c": 5
+            },
+            {
+              "id": "alune",
+              "r": 3,
+              "c": 1
+            },
+            {
+              "id": "malzahar",
+              "r": 3,
+              "c": 5
+            },
+            {
+              "id": "ahri",
+              "r": 3,
+              "c": 6,
+              "role": "carry"
+            }
+          ],
+          "carryItems": {
+            "ahri": [
+              "jeweled_gauntlet",
+              "shojin",
+              "strikers_flail"
+            ],
+            "garen": [
+              "steraks",
+              "gargoyle",
+              "crownguard"
+            ],
+            "alune": [
+              "void_staff",
+              "morello",
+              "shojin"
+            ],
+            "leona": [
+              "gargoyle",
+              "spirit_visage",
+              "warmog"
+            ]
+          },
+          "paceType": "standard",
+          "paceLabel": "标准·速8",
+          "levelTimeline": [
+            "2-1 升4",
+            "2-5 升5",
+            "3-2 升6",
+            "4-1 升7",
+            "4-2 升8大搜成型",
+            "血量健康上9补强"
+          ],
+          "earlyTip": "OP.GG 排位统计（52,014 场 · 前四率 47.2% · 均名 4.65），推荐按标准·速8节奏运营。",
+          "unlockTip": "目标 8 人口成型，核心羁绊 心之钢/编舞师/舞者。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
         }
@@ -16024,9 +16022,9 @@
       "id": "imp_bard_62da64",
       "name": "法师 加里奥·巴德",
       "tier": "B",
-      "winRate": 10.8,
-      "top4Rate": 44.7,
-      "avgPlace": 4.71,
+      "winRate": 10.6,
+      "top4Rate": 44.3,
+      "avgPlace": 4.72,
       "source": "Tactics + Blitz",
       "playstyle": "6级慢搜",
       "paceType": "reroll",
@@ -16211,15 +16209,15 @@
         "tactics": {
           "rank": 21,
           "tier": "B",
-          "avgPlace": 4.96,
-          "top4": 39.5,
-          "winRate": 8.55,
+          "avgPlace": 5.0,
+          "top4": 38.7,
+          "winRate": 8.05,
           "tags": [
             "6级D牌"
           ],
           "origName": "法师 加里奥 & 巴德",
           "url": "https://tactics.tools/zh/team-builder/024443ff4154343f440042d4393ed419TFTSet19",
-          "count": 2270,
+          "count": 2795,
           "boardLayout": [
             {
               "id": "swain",
@@ -16269,15 +16267,15 @@
             }
           ],
           "carryItems": {
-            "lucian": [
-              "infinity_edge",
-              "shojin",
-              "last_whisper"
-            ],
             "bard": [
               "jeweled_gauntlet",
               "shojin",
               "morello"
+            ],
+            "lucian": [
+              "infinity_edge",
+              "shojin",
+              "last_whisper"
             ],
             "galio": [
               "gargoyle",
@@ -16293,7 +16291,7 @@
             "3-2 升6卡50慢D",
             "主C/主坦3★后上7/8"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（2,270 局样本 · 均名 4.96），按6级慢搜节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（2,795 局样本 · 均名 5.00），按6级慢搜节奏成型。",
           "unlockTip": "核心围绕 加里奥 / 巴德 与 法师/爵士乐 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
@@ -16304,8 +16302,8 @@
       "name": "心之钢双C（拉露恩 · 厄斐琉斯）",
       "tier": "A",
       "winRate": 10.2,
-      "top4Rate": 47.5,
-      "avgPlace": 4.62,
+      "top4Rate": 47.7,
+      "avgPlace": 4.61,
       "source": "Tactics + OP.GG + Blitz",
       "playstyle": "高心之钢双本命",
       "paceType": "standard",
@@ -16504,15 +16502,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 26,
+          "rank": 28,
           "tier": "B",
-          "avgPlace": 4.65,
-          "top4": 46.93,
-          "winRate": 10.97,
+          "avgPlace": 4.64,
+          "top4": 47.15,
+          "winRate": 11.01,
           "tags": [],
           "origName": "心之钢 厄斐琉斯",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/567cf92bd4e9735fb30365c25bab3d4d",
-          "count": 296384,
+          "count": 292400,
           "boardLayout": [
             {
               "id": "kayn",
@@ -16594,7 +16592,7 @@
             "4-2 升8稳血",
             "5-1 上9大搜"
           ],
-          "earlyTip": "OP.GG 排位统计（296,384 场 · 前四率 46.9% · 均名 4.65），推荐按速9运营节奏运营。",
+          "earlyTip": "OP.GG 排位统计（292,400 场 · 前四率 47.1% · 均名 4.64），推荐按速9运营节奏运营。",
           "unlockTip": "目标 9 人口成型，核心羁绊 心之钢/经纪人/舞者。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -16602,15 +16600,15 @@
         "tactics": {
           "rank": 15,
           "tier": "A",
-          "avgPlace": 4.7,
-          "top4": 45.9,
-          "winRate": 8.59,
+          "avgPlace": 4.69,
+          "top4": 46.1,
+          "winRate": 8.75,
           "tags": [
             "速升9级"
           ],
           "origName": "心之钢 厄斐琉斯 & 永恩",
           "url": "https://tactics.tools/zh/team-builder/0240e4283ff4004114393ee41243f3f1TFTSet19",
-          "count": 32312,
+          "count": 39349,
           "boardLayout": [
             {
               "id": "kayn",
@@ -16683,7 +16681,7 @@
             "4-2 升8稳血",
             "5-1 上9大搜"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（32,312 局样本 · 均名 4.70），按速9运营节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（39,349 局样本 · 均名 4.69），按速9运营节奏成型。",
           "unlockTip": "核心围绕 厄斐琉斯 / 永恩 与 心之钢/舞者 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
@@ -16693,9 +16691,9 @@
       "id": "jazz_jinx",
       "name": "爵士金克丝（新手首选）",
       "tier": "S",
-      "winRate": 9.9,
-      "top4Rate": 53.7,
-      "avgPlace": 4.34,
+      "winRate": 10.1,
+      "top4Rate": 54.1,
+      "avgPlace": 4.32,
       "source": "OP.GG + Blitz + B站攻略 + 林小北Lindo",
       "playstyle": "过渡最平滑84运营",
       "paceType": "standard",
@@ -17095,15 +17093,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 15,
+          "rank": 12,
           "tier": "A",
-          "avgPlace": 4.41,
-          "top4": 52.4,
-          "winRate": 9.28,
+          "avgPlace": 4.37,
+          "top4": 53.21,
+          "winRate": 9.62,
           "tags": [],
           "origName": "爵士乐 金克丝",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/414a4880cd13089247dd214ccedafd71",
-          "count": 152186,
+          "count": 147963,
           "boardLayout": [
             {
               "id": "annie",
@@ -17185,7 +17183,7 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "OP.GG 排位统计（152,186 场 · 前四率 52.4% · 均名 4.41），推荐按标准·速8节奏运营。",
+          "earlyTip": "OP.GG 排位统计（147,963 场 · 前四率 53.2% · 均名 4.37），推荐按标准·速8节奏运营。",
           "unlockTip": "目标 9 人口成型，核心羁绊 离子火花/爵士乐/法师。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -17196,9 +17194,9 @@
       "id": "imp_sett_643ebe",
       "name": "心之钢 瑟提（爆梗重拳）",
       "tier": "A",
-      "winRate": 9.6,
-      "top4Rate": 55.5,
-      "avgPlace": 4.26,
+      "winRate": 9.7,
+      "top4Rate": 55.7,
+      "avgPlace": 4.25,
       "source": "OP.GG + Blitz",
       "playstyle": "5级慢搜",
       "paceType": "reroll",
@@ -17382,17 +17380,17 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 14,
+          "rank": 16,
           "tier": "A",
-          "avgPlace": 4.4,
-          "top4": 52.34,
-          "winRate": 8.9,
+          "avgPlace": 4.39,
+          "top4": 52.73,
+          "winRate": 9.09,
           "tags": [
             "需:爆梗重拳"
           ],
           "origName": "心之钢 瑟提（爆梗重拳）",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/19c43bdfd1320ff6316d916db15712a3",
-          "count": 8643,
+          "count": 8556,
           "boardLayout": [
             {
               "id": "yone",
@@ -17447,7 +17445,7 @@
             "ksante": [
               "gargoyle",
               "spirit_visage",
-              "warmog"
+              "evenshroud"
             ],
             "aphelios": [
               "guinsoo",
@@ -17468,7 +17466,7 @@
             "5级卡50慢D追3★",
             "核心3★后上人口"
           ],
-          "earlyTip": "OP.GG 排位统计（8,643 场 · 前四率 52.3% · 均名 4.40），推荐按5级慢搜节奏运营。",
+          "earlyTip": "OP.GG 排位统计（8,556 场 · 前四率 52.7% · 均名 4.39），推荐按5级慢搜节奏运营。",
           "unlockTip": "刚需条件：爆梗重拳。",
           "warning": "本阵容强依赖【爆梗重拳】，未拿到时勿强玩。",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -17480,7 +17478,7 @@
       "name": "主宰 海之歌 薇恩",
       "tier": "S",
       "winRate": 9.6,
-      "top4Rate": 54.2,
+      "top4Rate": 54.3,
       "avgPlace": 4.36,
       "source": "Tactics + OP.GG + Blitz + 犬狐狸 + 兔顶之弈 + 林小北Lindo",
       "playstyle": "速9运营",
@@ -17982,15 +17980,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 18,
+          "rank": 22,
           "tier": "A",
           "avgPlace": 4.45,
-          "top4": 52.35,
-          "winRate": 9.12,
+          "top4": 52.42,
+          "winRate": 9.13,
           "tags": [],
           "origName": "主宰 薇恩",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/de78d5b5bc7bbd010fdfec4a11a9f7c5",
-          "count": 320299,
+          "count": 316490,
           "boardLayout": [
             {
               "id": "taric",
@@ -18072,7 +18070,7 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "OP.GG 排位统计（320,299 场 · 前四率 52.4% · 均名 4.45），推荐按标准·速8节奏运营。",
+          "earlyTip": "OP.GG 排位统计（316,490 场 · 前四率 52.4% · 均名 4.45），推荐按标准·速8节奏运营。",
           "unlockTip": "目标 9 人口成型，核心羁绊 主宰/海之歌/五杀乐队。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -18080,16 +18078,16 @@
         "tactics": {
           "rank": 5,
           "tier": "S",
-          "avgPlace": 4.34,
-          "top4": 54.8,
-          "winRate": 9.06,
+          "avgPlace": 4.33,
+          "top4": 55.0,
+          "winRate": 9.19,
           "tags": [
             "速升9级",
             "前四吃分"
           ],
           "origName": "主宰 薇恩 & 扎克",
           "url": "https://tactics.tools/zh/team-builder/024024474303f63fa43943743f442435TFTSet19",
-          "count": 55505,
+          "count": 68071,
           "boardLayout": [
             {
               "id": "zac",
@@ -18136,15 +18134,15 @@
             }
           ],
           "carryItems": {
-            "graves": [
-              "steraks",
-              "hand_of_justice",
-              "strikers_flail"
-            ],
             "vayne": [
               "guinsoo",
               "krakens_fury",
               "last_whisper"
+            ],
+            "graves": [
+              "steraks",
+              "hand_of_justice",
+              "strikers_flail"
             ],
             "zac": [
               "gargoyle",
@@ -18162,7 +18160,7 @@
             "4-2 升8稳血",
             "5-1 上9大搜"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（55,505 局样本 · 均名 4.34），按速9运营节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（68,071 局样本 · 均名 4.33），按速9运营节奏成型。",
           "unlockTip": "核心围绕 薇恩 / 扎克 与 主宰/五杀乐队 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
@@ -18755,15 +18753,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 27,
+          "rank": 31,
           "tier": "B",
           "avgPlace": 4.66,
-          "top4": 48.68,
-          "winRate": 9.42,
+          "top4": 48.67,
+          "winRate": 9.4,
           "tags": [],
           "origName": "法师 阿萝拉",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/4a67b55fa08c4f3dadf8007cde02eb16",
-          "count": 134347,
+          "count": 132673,
           "boardLayout": [
             {
               "id": "pyke",
@@ -18838,7 +18836,7 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "OP.GG 排位统计（134,347 场 · 前四率 48.7% · 均名 4.66），推荐按标准·速8节奏运营。",
+          "earlyTip": "OP.GG 排位统计（132,673 场 · 前四率 48.7% · 均名 4.66），推荐按标准·速8节奏运营。",
           "unlockTip": "目标 8 人口成型，核心羁绊 摇滚恶魔/非主流/爵士乐。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -18847,14 +18845,14 @@
           "rank": 12,
           "tier": "A",
           "avgPlace": 4.49,
-          "top4": 51.9,
-          "winRate": 8.77,
+          "top4": 51.8,
+          "winRate": 8.72,
           "tags": [
             "速升8级"
           ],
           "origName": "摇滚恶魔 阿萝拉 & 阿利斯塔",
           "url": "https://tactics.tools/zh/team-builder/024253f440042d4393ed3f3414414420TFTSet19",
-          "count": 31139,
+          "count": 37828,
           "boardLayout": [
             {
               "id": "locke",
@@ -18927,8 +18925,406 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（31,139 局样本 · 均名 4.49），按标准·速8节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（37,828 局样本 · 均名 4.49），按标准·速8节奏成型。",
           "unlockTip": "核心围绕 阿萝拉 / 阿利斯塔 与 摇滚恶魔/爵士乐 构筑。",
+          "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
+        }
+      }
+    },
+    {
+      "id": "imp_graves_380221",
+      "name": "海之歌 塔莉垭/格雷福斯",
+      "tier": "A",
+      "winRate": 9.5,
+      "top4Rate": 49.4,
+      "avgPlace": 4.56,
+      "source": "Tactics + OP.GG + Blitz",
+      "playstyle": "速9运营",
+      "paceType": "fast9",
+      "paceLabel": "速9运营",
+      "levelTimeline": [
+        "2-1 升4",
+        "2-5 升5",
+        "3-2 升6",
+        "4-1 升7",
+        "4-2 升8稳血",
+        "5-1 上9大搜"
+      ],
+      "keyTraits": [
+        "海之歌",
+        "主宰",
+        "主唱",
+        "大触打击乐"
+      ],
+      "keyComponents": [
+        "tear",
+        "giants_belt",
+        "large_rod",
+        "bf_sword",
+        "sparring_gloves"
+      ],
+      "augmentTags": [
+        "econ",
+        "combat"
+      ],
+      "earlyTip": "OP.GG 排位统计（44,445 场 · 前四率 49.2% · 均名 4.57），推荐按速9运营节奏运营。",
+      "unlockTip": "刚需条件：海之歌纹章。",
+      "warning": "",
+      "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。",
+      "boardLayout": [
+        {
+          "id": "zac",
+          "r": 0,
+          "c": 3,
+          "role": "tank"
+        },
+        {
+          "id": "renekton",
+          "r": 1,
+          "c": 1
+        },
+        {
+          "id": "taric",
+          "r": 1,
+          "c": 2
+        },
+        {
+          "id": "illaoi",
+          "r": 1,
+          "c": 4
+        },
+        {
+          "id": "syndra",
+          "r": 2,
+          "c": 0
+        },
+        {
+          "id": "pyke",
+          "r": 2,
+          "c": 2
+        },
+        {
+          "id": "graves",
+          "r": 2,
+          "c": 3,
+          "role": "carry"
+        },
+        {
+          "id": "taliyah",
+          "r": 3,
+          "c": 0,
+          "role": "carry"
+        },
+        {
+          "id": "yuumi",
+          "r": 3,
+          "c": 1
+        }
+      ],
+      "carryItems": {
+        "graves": [
+          "hand_of_justice",
+          "quicksilver",
+          "steraks"
+        ],
+        "yuumi": [
+          "morello",
+          "sea_shanty_emblem",
+          "void_staff"
+        ],
+        "zac": [
+          "gargoyle",
+          "spirit_visage",
+          "warmog"
+        ],
+        "taliyah": [
+          "jeweled_gauntlet",
+          "rabadon",
+          "shojin"
+        ]
+      },
+      "hasHeroAug": false,
+      "sourceRanks": {
+        "blitz": {
+          "rank": 30,
+          "tier": "B",
+          "avgPlace": 4.38,
+          "top4": 52.7,
+          "winRate": 11.4,
+          "origName": "海之歌 扎克 格雷福斯",
+          "url": "https://blitz.gg/tft/comps/c_hz2ey357",
+          "count": 34100,
+          "boardLayout": [
+            {
+              "id": "zac",
+              "r": 0,
+              "c": 3,
+              "role": "tank"
+            },
+            {
+              "id": "renekton",
+              "r": 1,
+              "c": 1
+            },
+            {
+              "id": "taric",
+              "r": 1,
+              "c": 2
+            },
+            {
+              "id": "illaoi",
+              "r": 1,
+              "c": 4
+            },
+            {
+              "id": "syndra",
+              "r": 2,
+              "c": 0
+            },
+            {
+              "id": "pyke",
+              "r": 2,
+              "c": 2
+            },
+            {
+              "id": "graves",
+              "r": 2,
+              "c": 3,
+              "role": "carry"
+            },
+            {
+              "id": "taliyah",
+              "r": 3,
+              "c": 0,
+              "role": "carry"
+            },
+            {
+              "id": "yuumi",
+              "r": 3,
+              "c": 1
+            }
+          ],
+          "carryItems": {
+            "graves": [
+              "hand_of_justice",
+              "quicksilver",
+              "steraks"
+            ],
+            "yuumi": [
+              "morello",
+              "sea_shanty_emblem",
+              "void_staff"
+            ],
+            "zac": [
+              "gargoyle",
+              "spirit_visage",
+              "warmog"
+            ],
+            "taliyah": [
+              "jeweled_gauntlet",
+              "rabadon",
+              "shojin"
+            ]
+          },
+          "paceType": "fast9",
+          "paceLabel": "速9运营",
+          "levelTimeline": [
+            "2-1 升4",
+            "2-5 升5",
+            "3-2 升6",
+            "3-5 升7",
+            "4-2 升8"
+          ],
+          "earlyTip": "Blitz.gg 全球铂金+实时数据（34,100 场 · 前四率 52.7% · 均名 4.38），推荐按速9运营节奏运行。",
+          "unlockTip": "核心羁绊 海之歌/主宰/主唱，优先给主力输出与前排凑齐三件套。",
+          "warning": "",
+          "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
+        },
+        "opgg": {
+          "rank": 14,
+          "tier": "A",
+          "avgPlace": 4.38,
+          "top4": 52.93,
+          "winRate": 10.84,
+          "tags": [
+            "需:海之歌纹章"
+          ],
+          "origName": "海之歌 塔莉垭/格雷福斯",
+          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/973104c25a5f59ee055fe93a7f7f1d9e",
+          "count": 43560,
+          "boardLayout": [
+            {
+              "id": "taric",
+              "r": 0,
+              "c": 1
+            },
+            {
+              "id": "renekton",
+              "r": 0,
+              "c": 2
+            },
+            {
+              "id": "zac",
+              "r": 0,
+              "c": 3,
+              "role": "tank"
+            },
+            {
+              "id": "illaoi",
+              "r": 0,
+              "c": 4
+            },
+            {
+              "id": "pyke",
+              "r": 0,
+              "c": 5
+            },
+            {
+              "id": "graves",
+              "r": 1,
+              "c": 2,
+              "role": "carry"
+            },
+            {
+              "id": "yuumi",
+              "r": 3,
+              "c": 1
+            },
+            {
+              "id": "syndra",
+              "r": 3,
+              "c": 5
+            },
+            {
+              "id": "taliyah",
+              "r": 3,
+              "c": 6,
+              "role": "carry"
+            }
+          ],
+          "carryItems": {
+            "taliyah": [
+              "jeweled_gauntlet",
+              "shojin",
+              "rabadon"
+            ],
+            "graves": [
+              "hand_of_justice",
+              "steraks",
+              "edge_of_night"
+            ],
+            "yuumi": [
+              "sea_shanty_emblem",
+              "void_staff",
+              "morello"
+            ],
+            "zac": [
+              "gargoyle",
+              "warmog",
+              "spirit_visage"
+            ]
+          },
+          "paceType": "fast9",
+          "paceLabel": "速9运营",
+          "levelTimeline": [
+            "2-1 升4",
+            "2-5 升5",
+            "3-2 升6",
+            "4-1 升7",
+            "4-2 升8稳血",
+            "5-1 上9大搜"
+          ],
+          "earlyTip": "OP.GG 排位统计（43,560 场 · 前四率 52.9% · 均名 4.38），推荐按速9运营节奏运营。",
+          "unlockTip": "刚需条件：海之歌纹章。",
+          "warning": "",
+          "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
+        },
+        "tactics": {
+          "rank": 20,
+          "tier": "B",
+          "avgPlace": 4.92,
+          "top4": 42.6,
+          "winRate": 6.22,
+          "tags": [
+            "速升8级"
+          ],
+          "origName": "海之歌 扎克 & 塔莉垭",
+          "url": "https://tactics.tools/zh/team-builder/0243044540542442e3e944944144242fTFTSet19",
+          "count": 4472,
+          "boardLayout": [
+            {
+              "id": "zac",
+              "r": 0,
+              "c": 1,
+              "role": "tank"
+            },
+            {
+              "id": "illaoi",
+              "r": 0,
+              "c": 2
+            },
+            {
+              "id": "taric",
+              "r": 0,
+              "c": 3
+            },
+            {
+              "id": "renekton",
+              "r": 0,
+              "c": 4
+            },
+            {
+              "id": "pyke",
+              "r": 0,
+              "c": 5
+            },
+            {
+              "id": "graves",
+              "r": 1,
+              "c": 2,
+              "role": "carry"
+            },
+            {
+              "id": "yuumi",
+              "r": 3,
+              "c": 1
+            },
+            {
+              "id": "taliyah",
+              "r": 3,
+              "c": 6,
+              "role": "carry"
+            }
+          ],
+          "carryItems": {
+            "graves": [
+              "steraks",
+              "hand_of_justice",
+              "edge_of_night"
+            ],
+            "taliyah": [
+              "jeweled_gauntlet",
+              "shojin",
+              "void_staff"
+            ],
+            "zac": [
+              "gargoyle",
+              "spirit_visage",
+              "crownguard"
+            ]
+          },
+          "paceType": "standard",
+          "paceLabel": "标准·速8",
+          "levelTimeline": [
+            "2-1 升4",
+            "2-5 升5",
+            "3-2 升6",
+            "4-1 升7",
+            "4-2 升8大搜成型",
+            "血量健康上9补强"
+          ],
+          "earlyTip": "Tactics.tools 钻石+实时聚类（4,472 局样本 · 均名 4.92），按标准·速8节奏成型。",
+          "unlockTip": "核心围绕 扎克 / 塔莉垭 与 海之歌/主宰 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
       }
@@ -19665,410 +20061,12 @@
       }
     },
     {
-      "id": "imp_graves_380221",
-      "name": "海之歌 塔莉垭/格雷福斯",
-      "tier": "B",
-      "winRate": 8.9,
-      "top4Rate": 48.2,
-      "avgPlace": 4.62,
-      "source": "Tactics + OP.GG + Blitz",
-      "playstyle": "速9运营",
-      "paceType": "fast9",
-      "paceLabel": "速9运营",
-      "levelTimeline": [
-        "2-1 升4",
-        "2-5 升5",
-        "3-2 升6",
-        "4-1 升7",
-        "4-2 升8稳血",
-        "5-1 上9大搜"
-      ],
-      "keyTraits": [
-        "海之歌",
-        "主宰",
-        "主唱",
-        "大触打击乐"
-      ],
-      "keyComponents": [
-        "tear",
-        "giants_belt",
-        "large_rod",
-        "bf_sword",
-        "sparring_gloves"
-      ],
-      "augmentTags": [
-        "econ",
-        "combat"
-      ],
-      "earlyTip": "OP.GG 排位统计（44,445 场 · 前四率 49.2% · 均名 4.57），推荐按速9运营节奏运营。",
-      "unlockTip": "刚需条件：海之歌纹章。",
-      "warning": "",
-      "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。",
-      "boardLayout": [
-        {
-          "id": "zac",
-          "r": 0,
-          "c": 3,
-          "role": "tank"
-        },
-        {
-          "id": "renekton",
-          "r": 1,
-          "c": 1
-        },
-        {
-          "id": "taric",
-          "r": 1,
-          "c": 2
-        },
-        {
-          "id": "illaoi",
-          "r": 1,
-          "c": 4
-        },
-        {
-          "id": "syndra",
-          "r": 2,
-          "c": 0
-        },
-        {
-          "id": "pyke",
-          "r": 2,
-          "c": 2
-        },
-        {
-          "id": "graves",
-          "r": 2,
-          "c": 3,
-          "role": "carry"
-        },
-        {
-          "id": "taliyah",
-          "r": 3,
-          "c": 0,
-          "role": "carry"
-        },
-        {
-          "id": "yuumi",
-          "r": 3,
-          "c": 1
-        }
-      ],
-      "carryItems": {
-        "graves": [
-          "hand_of_justice",
-          "quicksilver",
-          "steraks"
-        ],
-        "yuumi": [
-          "morello",
-          "sea_shanty_emblem",
-          "void_staff"
-        ],
-        "zac": [
-          "gargoyle",
-          "spirit_visage",
-          "warmog"
-        ],
-        "taliyah": [
-          "jeweled_gauntlet",
-          "rabadon",
-          "shojin"
-        ]
-      },
-      "hasHeroAug": false,
-      "sourceRanks": {
-        "blitz": {
-          "rank": 30,
-          "tier": "B",
-          "avgPlace": 4.38,
-          "top4": 52.7,
-          "winRate": 11.4,
-          "origName": "海之歌 扎克 格雷福斯",
-          "url": "https://blitz.gg/tft/comps/c_hz2ey357",
-          "count": 34100,
-          "boardLayout": [
-            {
-              "id": "zac",
-              "r": 0,
-              "c": 3,
-              "role": "tank"
-            },
-            {
-              "id": "renekton",
-              "r": 1,
-              "c": 1
-            },
-            {
-              "id": "taric",
-              "r": 1,
-              "c": 2
-            },
-            {
-              "id": "illaoi",
-              "r": 1,
-              "c": 4
-            },
-            {
-              "id": "syndra",
-              "r": 2,
-              "c": 0
-            },
-            {
-              "id": "pyke",
-              "r": 2,
-              "c": 2
-            },
-            {
-              "id": "graves",
-              "r": 2,
-              "c": 3,
-              "role": "carry"
-            },
-            {
-              "id": "taliyah",
-              "r": 3,
-              "c": 0,
-              "role": "carry"
-            },
-            {
-              "id": "yuumi",
-              "r": 3,
-              "c": 1
-            }
-          ],
-          "carryItems": {
-            "graves": [
-              "hand_of_justice",
-              "quicksilver",
-              "steraks"
-            ],
-            "yuumi": [
-              "morello",
-              "sea_shanty_emblem",
-              "void_staff"
-            ],
-            "zac": [
-              "gargoyle",
-              "spirit_visage",
-              "warmog"
-            ],
-            "taliyah": [
-              "jeweled_gauntlet",
-              "rabadon",
-              "shojin"
-            ]
-          },
-          "paceType": "fast9",
-          "paceLabel": "速9运营",
-          "levelTimeline": [
-            "2-1 升4",
-            "2-5 升5",
-            "3-2 升6",
-            "3-5 升7",
-            "4-2 升8"
-          ],
-          "earlyTip": "Blitz.gg 全球铂金+实时数据（34,100 场 · 前四率 52.7% · 均名 4.38），推荐按速9运营节奏运行。",
-          "unlockTip": "核心羁绊 海之歌/主宰/主唱，优先给主力输出与前排凑齐三件套。",
-          "warning": "",
-          "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
-        },
-        "opgg": {
-          "rank": 22,
-          "tier": "B",
-          "avgPlace": 4.56,
-          "top4": 49.47,
-          "winRate": 9.21,
-          "tags": [
-            "需:海之歌纹章"
-          ],
-          "origName": "海之歌 塔莉垭/格雷福斯",
-          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/973104c25a5f59ee055fe93a7f7f1d9e",
-          "count": 60584,
-          "boardLayout": [
-            {
-              "id": "taric",
-              "r": 0,
-              "c": 1
-            },
-            {
-              "id": "renekton",
-              "r": 0,
-              "c": 2
-            },
-            {
-              "id": "zac",
-              "r": 0,
-              "c": 3,
-              "role": "tank"
-            },
-            {
-              "id": "illaoi",
-              "r": 0,
-              "c": 4
-            },
-            {
-              "id": "pyke",
-              "r": 0,
-              "c": 5
-            },
-            {
-              "id": "graves",
-              "r": 1,
-              "c": 2,
-              "role": "carry"
-            },
-            {
-              "id": "yuumi",
-              "r": 3,
-              "c": 1
-            },
-            {
-              "id": "syndra",
-              "r": 3,
-              "c": 5
-            },
-            {
-              "id": "taliyah",
-              "r": 3,
-              "c": 6,
-              "role": "carry"
-            }
-          ],
-          "carryItems": {
-            "taliyah": [
-              "jeweled_gauntlet",
-              "shojin",
-              "rabadon"
-            ],
-            "graves": [
-              "hand_of_justice",
-              "steraks",
-              "bloodthirster"
-            ],
-            "zac": [
-              "gargoyle",
-              "warmog",
-              "spirit_visage"
-            ],
-            "yuumi": [
-              "sea_shanty_emblem",
-              "void_staff",
-              "morello"
-            ]
-          },
-          "paceType": "fast9",
-          "paceLabel": "速9运营",
-          "levelTimeline": [
-            "2-1 升4",
-            "2-5 升5",
-            "3-2 升6",
-            "4-1 升7",
-            "4-2 升8稳血",
-            "5-1 上9大搜"
-          ],
-          "earlyTip": "OP.GG 排位统计（60,584 场 · 前四率 49.5% · 均名 4.56），推荐按速9运营节奏运营。",
-          "unlockTip": "刚需条件：海之歌纹章。",
-          "warning": "",
-          "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
-        },
-        "tactics": {
-          "rank": 20,
-          "tier": "B",
-          "avgPlace": 4.93,
-          "top4": 42.4,
-          "winRate": 6.14,
-          "tags": [
-            "速升8级"
-          ],
-          "origName": "海之歌 扎克 & 塔莉垭",
-          "url": "https://tactics.tools/zh/team-builder/0243044540542442e3e944944144242fTFTSet19",
-          "count": 3617,
-          "boardLayout": [
-            {
-              "id": "zac",
-              "r": 0,
-              "c": 1,
-              "role": "tank"
-            },
-            {
-              "id": "illaoi",
-              "r": 0,
-              "c": 2
-            },
-            {
-              "id": "taric",
-              "r": 0,
-              "c": 3
-            },
-            {
-              "id": "renekton",
-              "r": 0,
-              "c": 4
-            },
-            {
-              "id": "pyke",
-              "r": 0,
-              "c": 5
-            },
-            {
-              "id": "graves",
-              "r": 1,
-              "c": 2,
-              "role": "carry"
-            },
-            {
-              "id": "yuumi",
-              "r": 3,
-              "c": 1
-            },
-            {
-              "id": "taliyah",
-              "r": 3,
-              "c": 6,
-              "role": "carry"
-            }
-          ],
-          "carryItems": {
-            "taliyah": [
-              "jeweled_gauntlet",
-              "shojin",
-              "void_staff"
-            ],
-            "graves": [
-              "steraks",
-              "hand_of_justice",
-              "edge_of_night"
-            ],
-            "zac": [
-              "gargoyle",
-              "spirit_visage",
-              "crownguard"
-            ]
-          },
-          "paceType": "standard",
-          "paceLabel": "标准·速8",
-          "levelTimeline": [
-            "2-1 升4",
-            "2-5 升5",
-            "3-2 升6",
-            "4-1 升7",
-            "4-2 升8大搜成型",
-            "血量健康上9补强"
-          ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（3,617 局样本 · 均名 4.93），按标准·速8节奏成型。",
-          "unlockTip": "核心围绕 扎克 / 塔莉垭 与 海之歌/主宰 构筑。",
-          "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
-        }
-      }
-    },
-    {
       "id": "juggernaut_ashe",
       "name": "海之歌主宰艾希（艾希 · 安妮 · 璐璐）",
       "tier": "S",
       "winRate": 8.7,
       "top4Rate": 56.6,
-      "avgPlace": 4.24,
+      "avgPlace": 4.23,
       "source": "Tactics + OP.GG + Blitz + 林小北Lindo",
       "playstyle": "6级慢搜·前四吃分王",
       "paceType": "reroll",
@@ -20356,13 +20354,13 @@
         "opgg": {
           "rank": 4,
           "tier": "S",
-          "avgPlace": 4.17,
-          "top4": 58.17,
+          "avgPlace": 4.15,
+          "top4": 58.32,
           "winRate": 9.41,
           "tags": [],
           "origName": "主宰 艾希",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/c24e8c1a24b4d60060ebe6b568c87c3a",
-          "count": 141808,
+          "count": 138600,
           "boardLayout": [
             {
               "id": "yorick",
@@ -20441,7 +20439,7 @@
             "3-2 升6卡50慢D",
             "主C/主坦3★后上7/8"
           ],
-          "earlyTip": "OP.GG 排位统计（141,808 场 · 前四率 58.2% · 均名 4.17），推荐按6级慢搜节奏运营。",
+          "earlyTip": "OP.GG 排位统计（138,600 场 · 前四率 58.3% · 均名 4.15），推荐按6级慢搜节奏运营。",
           "unlockTip": "目标 8 人口成型，核心羁绊 主宰/海之歌/法师。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -20449,15 +20447,15 @@
         "tactics": {
           "rank": 8,
           "tier": "A",
-          "avgPlace": 4.46,
-          "top4": 52.3,
-          "winRate": 6.46,
+          "avgPlace": 4.45,
+          "top4": 52.4,
+          "winRate": 6.47,
           "tags": [
             "6级D牌"
           ],
           "origName": "海之歌 艾希 & 安妮",
           "url": "https://tactics.tools/zh/team-builder/024304443f03f241642e4393e943f442TFTSet19",
-          "count": 11121,
+          "count": 13461,
           "boardLayout": [
             {
               "id": "zac",
@@ -20508,15 +20506,15 @@
             }
           ],
           "carryItems": {
-            "lulu": [
-              "shojin",
-              "archangel",
-              "blue_buff"
-            ],
             "ashe": [
               "infinity_edge",
               "last_whisper",
               "deathblade"
+            ],
+            "lulu": [
+              "shojin",
+              "archangel",
+              "blue_buff"
             ],
             "annie": [
               "gargoyle",
@@ -20532,7 +20530,7 @@
             "3-2 升6卡50慢D",
             "主C/主坦3★后上7/8"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（11,121 局样本 · 均名 4.46），按6级慢搜节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（13,461 局样本 · 均名 4.45），按6级慢搜节奏成型。",
           "unlockTip": "核心围绕 艾希 / 安妮 与 海之歌/主宰 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
@@ -20543,8 +20541,8 @@
       "name": "五杀乐队 凯尔·约里克",
       "tier": "A",
       "winRate": 8.4,
-      "top4Rate": 54.5,
-      "avgPlace": 4.33,
+      "top4Rate": 54.7,
+      "avgPlace": 4.32,
       "source": "Tactics + OP.GG + Blitz",
       "playstyle": "标准·速8",
       "paceType": "standard",
@@ -20749,15 +20747,15 @@
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
         },
         "opgg": {
-          "rank": 8,
+          "rank": 9,
           "tier": "A",
-          "avgPlace": 4.32,
-          "top4": 54.86,
-          "winRate": 8.64,
+          "avgPlace": 4.31,
+          "top4": 55.08,
+          "winRate": 8.72,
           "tags": [],
           "origName": "迅击鼓手 凯尔",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/b1277196eb5690319ce209148e894b11",
-          "count": 250550,
+          "count": 247092,
           "boardLayout": [
             {
               "id": "smeech",
@@ -20837,23 +20835,23 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "OP.GG 排位统计（250,550 场 · 前四率 54.9% · 均名 4.32），推荐按标准·速8节奏运营。",
+          "earlyTip": "OP.GG 排位统计（247,092 场 · 前四率 55.1% · 均名 4.31），推荐按标准·速8节奏运营。",
           "unlockTip": "目标 9 人口成型，核心羁绊 爵士乐/五杀乐队/摇滚恶魔。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
         },
         "tactics": {
-          "rank": 11,
+          "rank": 9,
           "tier": "A",
-          "avgPlace": 4.48,
-          "top4": 51.3,
-          "winRate": 6.11,
+          "avgPlace": 4.47,
+          "top4": 51.6,
+          "winRate": 6.2,
           "tags": [
             "速升8级"
           ],
           "origName": "五杀乐队 凯尔 & 约里克",
           "url": "https://tactics.tools/zh/team-builder/024473f440042d4393ed40d41441943fTFTSet19",
-          "count": 35625,
+          "count": 43604,
           "boardLayout": [
             {
               "id": "yorick",
@@ -20900,15 +20898,15 @@
             }
           ],
           "carryItems": {
-            "kayle": [
-              "jeweled_gauntlet",
-              "guinsoo",
-              "strikers_flail"
-            ],
             "locke": [
               "thiefs_gloves",
               "edge_of_night",
               "jeweled_gauntlet"
+            ],
+            "kayle": [
+              "jeweled_gauntlet",
+              "guinsoo",
+              "strikers_flail"
             ],
             "yorick": [
               "gargoyle",
@@ -20926,290 +20924,8 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（35,625 局样本 · 均名 4.48），按标准·速8节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（43,604 局样本 · 均名 4.47），按标准·速8节奏成型。",
           "unlockTip": "核心围绕 凯尔 / 约里克 与 五杀乐队/摇滚恶魔 构筑。",
-          "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
-        }
-      }
-    },
-    {
-      "id": "imp_bard_c3b887",
-      "name": "法师 巴德",
-      "tier": "B",
-      "winRate": 8.1,
-      "top4Rate": 44.9,
-      "avgPlace": 4.78,
-      "source": "Tactics + OP.GG",
-      "playstyle": "7级D牌",
-      "paceType": "reroll",
-      "paceLabel": "7级D牌",
-      "levelTimeline": [
-        "2-1 升4",
-        "2-5 升5",
-        "3-2 升6",
-        "4-1 升7慢D追3★",
-        "成型后上8补羁绊"
-      ],
-      "keyTraits": [
-        "护卫",
-        "爵士乐",
-        "主唱",
-        "法师"
-      ],
-      "keyComponents": [
-        "large_rod",
-        "giants_belt",
-        "tear",
-        "sparring_gloves",
-        "recurve_bow"
-      ],
-      "augmentTags": [
-        "reroll",
-        "combat"
-      ],
-      "earlyTip": "OP.GG 排位统计（7,957 场 · 前四率 50.2% · 均名 4.55），推荐按7级D牌节奏运营。",
-      "unlockTip": "目标 7 人口成型，核心羁绊 护卫/爵士乐/主唱。",
-      "warning": "",
-      "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。",
-      "boardLayout": [
-        {
-          "id": "ksante",
-          "r": 0,
-          "c": 1
-        },
-        {
-          "id": "galio",
-          "r": 0,
-          "c": 2
-        },
-        {
-          "id": "amumu",
-          "r": 0,
-          "c": 3,
-          "role": "tank",
-          "star": 3
-        },
-        {
-          "id": "swain",
-          "r": 0,
-          "c": 4
-        },
-        {
-          "id": "jax",
-          "r": 0,
-          "c": 5
-        },
-        {
-          "id": "mel",
-          "r": 3,
-          "c": 1
-        },
-        {
-          "id": "bard",
-          "r": 3,
-          "c": 6,
-          "role": "carry",
-          "star": 3
-        }
-      ],
-      "carryItems": {
-        "bard": [
-          "jeweled_gauntlet",
-          "shojin",
-          "strikers_flail"
-        ],
-        "amumu": [
-          "gargoyle",
-          "spirit_visage",
-          "crownguard"
-        ],
-        "mel": [
-          "void_staff",
-          "morello",
-          "shojin"
-        ],
-        "galio": [
-          "gargoyle",
-          "spirit_visage",
-          "warmog"
-        ]
-      },
-      "hasHeroAug": false,
-      "sourceRanks": {
-        "opgg": {
-          "rank": 29,
-          "tier": "B",
-          "avgPlace": 4.68,
-          "top4": 47.33,
-          "winRate": 10.07,
-          "tags": [],
-          "origName": "法师 巴德",
-          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/ac2db870f8153ccee2c1a33328eb8a32",
-          "count": 14842,
-          "boardLayout": [
-            {
-              "id": "ksante",
-              "r": 0,
-              "c": 1
-            },
-            {
-              "id": "galio",
-              "r": 0,
-              "c": 2
-            },
-            {
-              "id": "amumu",
-              "r": 0,
-              "c": 3,
-              "role": "tank",
-              "star": 3
-            },
-            {
-              "id": "swain",
-              "r": 0,
-              "c": 4
-            },
-            {
-              "id": "jax",
-              "r": 0,
-              "c": 5
-            },
-            {
-              "id": "mel",
-              "r": 3,
-              "c": 1
-            },
-            {
-              "id": "bard",
-              "r": 3,
-              "c": 6,
-              "role": "carry",
-              "star": 3
-            }
-          ],
-          "carryItems": {
-            "bard": [
-              "jeweled_gauntlet",
-              "shojin",
-              "strikers_flail"
-            ],
-            "amumu": [
-              "gargoyle",
-              "spirit_visage",
-              "crownguard"
-            ],
-            "mel": [
-              "void_staff",
-              "morello",
-              "shojin"
-            ],
-            "galio": [
-              "gargoyle",
-              "spirit_visage",
-              "warmog"
-            ]
-          },
-          "paceType": "reroll",
-          "paceLabel": "7级D牌",
-          "levelTimeline": [
-            "2-1 升4",
-            "2-5 升5",
-            "3-2 升6",
-            "4-1 升7慢D追3★",
-            "成型后上8补羁绊"
-          ],
-          "earlyTip": "OP.GG 排位统计（14,842 场 · 前四率 47.3% · 均名 4.68），推荐按7级D牌节奏运营。",
-          "unlockTip": "目标 7 人口成型，核心羁绊 护卫/爵士乐/主唱。",
-          "warning": "",
-          "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
-        },
-        "tactics": {
-          "rank": 18,
-          "tier": "B",
-          "avgPlace": 4.88,
-          "top4": 42.5,
-          "winRate": 6.17,
-          "tags": [
-            "7级D牌"
-          ],
-          "origName": "爵士乐 巴德 & 阿木木",
-          "url": "https://tactics.tools/zh/team-builder/024074153ef3f440041142d4393ed419TFTSet19",
-          "count": 1328,
-          "boardLayout": [
-            {
-              "id": "swain",
-              "r": 0,
-              "c": 1
-            },
-            {
-              "id": "galio",
-              "r": 0,
-              "c": 2
-            },
-            {
-              "id": "amumu",
-              "r": 0,
-              "c": 3,
-              "role": "tank",
-              "star": 3
-            },
-            {
-              "id": "ksante",
-              "r": 0,
-              "c": 4
-            },
-            {
-              "id": "jax",
-              "r": 0,
-              "c": 5
-            },
-            {
-              "id": "mel",
-              "r": 3,
-              "c": 0,
-              "role": "carry"
-            },
-            {
-              "id": "lucian",
-              "r": 3,
-              "c": 1
-            },
-            {
-              "id": "bard",
-              "r": 3,
-              "c": 6,
-              "role": "carry",
-              "star": 3
-            }
-          ],
-          "carryItems": {
-            "mel": [
-              "void_staff",
-              "morello",
-              "shojin"
-            ],
-            "bard": [
-              "jeweled_gauntlet",
-              "shojin",
-              "strikers_flail"
-            ],
-            "amumu": [
-              "gargoyle",
-              "spirit_visage",
-              "crownguard"
-            ]
-          },
-          "paceType": "reroll",
-          "paceLabel": "7级D牌",
-          "levelTimeline": [
-            "2-1 升4",
-            "2-5 升5",
-            "3-2 升6",
-            "4-1 升7慢D追3★",
-            "成型后上8补羁绊"
-          ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（1,328 局样本 · 均名 4.88），按7级D牌节奏成型。",
-          "unlockTip": "核心围绕 巴德 / 阿木木 与 爵士乐/护卫 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
       }
@@ -21217,11 +20933,11 @@
     {
       "id": "imp_tibbers_49d598",
       "name": "离子火花 安妮（专属海克斯）",
-      "tier": "B",
-      "winRate": 6.8,
-      "top4Rate": 55.9,
-      "avgPlace": 4.22,
-      "source": "Blitz",
+      "tier": "A",
+      "winRate": 7.1,
+      "top4Rate": 55.3,
+      "avgPlace": 4.26,
+      "source": "OP.GG + Blitz",
       "playstyle": "6级慢搜",
       "paceType": "reroll",
       "paceLabel": "6级慢搜",
@@ -21422,6 +21138,294 @@
           "unlockTip": "核心羁绊 离子火花/主唱/法师，优先给主力输出与前排凑齐三件套。",
           "warning": "专属英雄海克斯体系，需拿到对应强化后再走。",
           "positionTip": "已同步 Blitz.gg 推荐 4×7 站位，可根据对手刺客/技能对位微调。"
+        },
+        "opgg": {
+          "rank": 8,
+          "tier": "A",
+          "avgPlace": 4.3,
+          "top4": 54.74,
+          "winRate": 7.38,
+          "tags": [
+            "需:齿痕"
+          ],
+          "origName": "离子火花 伊莉丝（齿痕）",
+          "url": "https://op.gg/zh-cn/tft/meta-trends/comps/4ea0a756d7064b0a170c76616bfa8c7c",
+          "count": 7183,
+          "boardLayout": [
+            {
+              "id": "annie",
+              "r": 0,
+              "c": 1
+            },
+            {
+              "id": "swain",
+              "r": 0,
+              "c": 2
+            },
+            {
+              "id": "shyvana",
+              "r": 0,
+              "c": 3,
+              "role": "tank"
+            },
+            {
+              "id": "tibbers",
+              "r": 0,
+              "c": 4
+            },
+            {
+              "id": "elise",
+              "r": 0,
+              "c": 5,
+              "role": "carry",
+              "star": 3
+            },
+            {
+              "id": "gwen",
+              "r": 1,
+              "c": 2
+            },
+            {
+              "id": "jinx",
+              "r": 3,
+              "c": 1
+            },
+            {
+              "id": "aurora",
+              "r": 3,
+              "c": 5
+            }
+          ],
+          "carryItems": {
+            "elise": [
+              "jeweled_gauntlet",
+              "hand_of_justice",
+              "strikers_flail"
+            ],
+            "shyvana": [
+              "gargoyle",
+              "spirit_visage",
+              "warmog"
+            ],
+            "gwen": [
+              "void_staff",
+              "jeweled_gauntlet",
+              "hand_of_justice"
+            ],
+            "jinx": [
+              "guinsoo",
+              "infinity_edge",
+              "deathblade"
+            ]
+          },
+          "paceType": "reroll",
+          "paceLabel": "5级慢搜",
+          "levelTimeline": [
+            "2-1 不升人口",
+            "3-1 升5攒50金",
+            "5级卡50慢D追3★",
+            "核心3★后上人口"
+          ],
+          "earlyTip": "OP.GG 排位统计（7,183 场 · 前四率 54.7% · 均名 4.30），推荐按5级慢搜节奏运营。",
+          "unlockTip": "刚需条件：齿痕。",
+          "warning": "本阵容强依赖【齿痕】，未拿到时勿强玩。",
+          "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
+        }
+      }
+    },
+    {
+      "id": "imp_bard_c3b887",
+      "name": "法师 巴德",
+      "tier": "B",
+      "winRate": 6.7,
+      "top4Rate": 42.4,
+      "avgPlace": 4.88,
+      "source": "Tactics",
+      "playstyle": "7级D牌",
+      "paceType": "reroll",
+      "paceLabel": "7级D牌",
+      "levelTimeline": [
+        "2-1 升4",
+        "2-5 升5",
+        "3-2 升6",
+        "4-1 升7慢D追3★",
+        "成型后上8补羁绊"
+      ],
+      "keyTraits": [
+        "护卫",
+        "爵士乐",
+        "主唱",
+        "法师"
+      ],
+      "keyComponents": [
+        "large_rod",
+        "giants_belt",
+        "tear",
+        "sparring_gloves",
+        "recurve_bow"
+      ],
+      "augmentTags": [
+        "reroll",
+        "combat"
+      ],
+      "earlyTip": "OP.GG 排位统计（7,957 场 · 前四率 50.2% · 均名 4.55），推荐按7级D牌节奏运营。",
+      "unlockTip": "目标 7 人口成型，核心羁绊 护卫/爵士乐/主唱。",
+      "warning": "",
+      "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。",
+      "boardLayout": [
+        {
+          "id": "swain",
+          "r": 0,
+          "c": 1
+        },
+        {
+          "id": "galio",
+          "r": 0,
+          "c": 2
+        },
+        {
+          "id": "amumu",
+          "r": 0,
+          "c": 3,
+          "role": "tank",
+          "star": 3
+        },
+        {
+          "id": "ksante",
+          "r": 0,
+          "c": 4
+        },
+        {
+          "id": "jax",
+          "r": 0,
+          "c": 5
+        },
+        {
+          "id": "mel",
+          "r": 3,
+          "c": 0,
+          "role": "carry"
+        },
+        {
+          "id": "lucian",
+          "r": 3,
+          "c": 1
+        },
+        {
+          "id": "bard",
+          "r": 3,
+          "c": 6,
+          "role": "carry",
+          "star": 3
+        }
+      ],
+      "carryItems": {
+        "bard": [
+          "jeweled_gauntlet",
+          "shojin",
+          "strikers_flail"
+        ],
+        "mel": [
+          "void_staff",
+          "morello",
+          "shojin"
+        ],
+        "amumu": [
+          "gargoyle",
+          "spirit_visage",
+          "crownguard"
+        ]
+      },
+      "hasHeroAug": false,
+      "sourceRanks": {
+        "tactics": {
+          "rank": 18,
+          "tier": "B",
+          "avgPlace": 4.88,
+          "top4": 42.4,
+          "winRate": 6.67,
+          "tags": [
+            "7级D牌"
+          ],
+          "origName": "爵士乐 巴德 & 阿木木",
+          "url": "https://tactics.tools/zh/team-builder/024074153ef3f440041142d4393ed419TFTSet19",
+          "count": 1618,
+          "boardLayout": [
+            {
+              "id": "swain",
+              "r": 0,
+              "c": 1
+            },
+            {
+              "id": "galio",
+              "r": 0,
+              "c": 2
+            },
+            {
+              "id": "amumu",
+              "r": 0,
+              "c": 3,
+              "role": "tank",
+              "star": 3
+            },
+            {
+              "id": "ksante",
+              "r": 0,
+              "c": 4
+            },
+            {
+              "id": "jax",
+              "r": 0,
+              "c": 5
+            },
+            {
+              "id": "mel",
+              "r": 3,
+              "c": 0,
+              "role": "carry"
+            },
+            {
+              "id": "lucian",
+              "r": 3,
+              "c": 1
+            },
+            {
+              "id": "bard",
+              "r": 3,
+              "c": 6,
+              "role": "carry",
+              "star": 3
+            }
+          ],
+          "carryItems": {
+            "bard": [
+              "jeweled_gauntlet",
+              "shojin",
+              "strikers_flail"
+            ],
+            "mel": [
+              "void_staff",
+              "morello",
+              "shojin"
+            ],
+            "amumu": [
+              "gargoyle",
+              "spirit_visage",
+              "crownguard"
+            ]
+          },
+          "paceType": "reroll",
+          "paceLabel": "7级D牌",
+          "levelTimeline": [
+            "2-1 升4",
+            "2-5 升5",
+            "3-2 升6",
+            "4-1 升7慢D追3★",
+            "成型后上8补羁绊"
+          ],
+          "earlyTip": "Tactics.tools 钻石+实时聚类（1,618 局样本 · 均名 4.88），按7级D牌节奏成型。",
+          "unlockTip": "核心围绕 巴德 / 阿木木 与 爵士乐/护卫 构筑。",
+          "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
       }
     },
@@ -21429,9 +21433,9 @@
       "id": "imp_yone_bff78c",
       "name": "舞者 永恩",
       "tier": "A",
-      "winRate": 6.4,
-      "top4Rate": 47.6,
-      "avgPlace": 4.65,
+      "winRate": 6.6,
+      "top4Rate": 48.6,
+      "avgPlace": 4.62,
       "source": "Tactics + OP.GG",
       "playstyle": "标准·速8",
       "paceType": "standard",
@@ -21535,15 +21539,15 @@
       "hasHeroAug": false,
       "sourceRanks": {
         "opgg": {
-          "rank": 31,
+          "rank": 27,
           "tier": "B",
-          "avgPlace": 4.71,
-          "top4": 46.56,
-          "winRate": 6.6,
+          "avgPlace": 4.63,
+          "top4": 48.48,
+          "winRate": 7.06,
           "tags": [],
           "origName": "编舞师 亚索/永恩",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/14624fc087c6031d44c0d08b3381e61c",
-          "count": 15952,
+          "count": 17328,
           "boardLayout": [
             {
               "id": "viego",
@@ -21621,7 +21625,7 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "OP.GG 排位统计（15,952 场 · 前四率 46.6% · 均名 4.71），推荐按标准·速8节奏运营。",
+          "earlyTip": "OP.GG 排位统计（17,328 场 · 前四率 48.5% · 均名 4.63），推荐按标准·速8节奏运营。",
           "unlockTip": "目标 8 人口成型，核心羁绊 舞者/编舞师/心之钢。",
           "warning": "",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -21631,13 +21635,13 @@
           "tier": "A",
           "avgPlace": 4.6,
           "top4": 48.7,
-          "winRate": 6.2,
+          "winRate": 6.06,
           "tags": [
             "速升8级"
           ],
           "origName": "舞者 亚索 & 永恩",
           "url": "https://tactics.tools/zh/team-builder/0240e4114393e93ed3ee40141243d43eTFTSet19",
-          "count": 2791,
+          "count": 3631,
           "boardLayout": [
             {
               "id": "yasuo",
@@ -21684,15 +21688,15 @@
             }
           ],
           "carryItems": {
-            "yone": [
-              "titans_resolve",
-              "bloodthirster",
-              "hand_of_justice"
-            ],
             "yasuo": [
               "infinity_edge",
               "hand_of_justice",
               "edge_of_night"
+            ],
+            "yone": [
+              "titans_resolve",
+              "bloodthirster",
+              "hand_of_justice"
             ],
             "garen": [
               "gargoyle",
@@ -21710,7 +21714,7 @@
             "4-2 升8大搜成型",
             "血量健康上9补强"
           ],
-          "earlyTip": "Tactics.tools 钻石+实时聚类（2,791 局样本 · 均名 4.60），按标准·速8节奏成型。",
+          "earlyTip": "Tactics.tools 钻石+实时聚类（3,631 局样本 · 均名 4.60），按标准·速8节奏成型。",
           "unlockTip": "核心围绕 亚索 / 永恩 与 舞者/心之钢 构筑。",
           "positionTip": "前排坦克顶 1 排承伤，核心输出沉底 4 排安全角落。"
         }
@@ -21720,9 +21724,9 @@
       "id": "imp_olaf_123005",
       "name": "主宰 奥拉夫（狂斧渐强音）",
       "tier": "A",
-      "winRate": 6.1,
-      "top4Rate": 54.4,
-      "avgPlace": 4.35,
+      "winRate": 6.2,
+      "top4Rate": 54.5,
+      "avgPlace": 4.34,
       "source": "OP.GG",
       "playstyle": "5级慢搜",
       "paceType": "reroll",
@@ -21811,11 +21815,6 @@
           "protectors_vow",
           "crownguard"
         ],
-        "graves": [
-          "hand_of_justice",
-          "infinity_edge",
-          "steraks"
-        ],
         "karthus": [
           "jeweled_gauntlet",
           "shojin",
@@ -21825,17 +21824,17 @@
       "hasHeroAug": true,
       "sourceRanks": {
         "opgg": {
-          "rank": 10,
+          "rank": 11,
           "tier": "A",
-          "avgPlace": 4.35,
-          "top4": 54.35,
-          "winRate": 6.11,
+          "avgPlace": 4.34,
+          "top4": 54.55,
+          "winRate": 6.17,
           "tags": [
             "需:狂斧渐强音"
           ],
           "origName": "主宰 奥拉夫（狂斧渐强音）",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/37df672f5c82bd7af78675ad8657a099",
-          "count": 9863,
+          "count": 9740,
           "boardLayout": [
             {
               "id": "annie",
@@ -21893,11 +21892,6 @@
               "protectors_vow",
               "crownguard"
             ],
-            "graves": [
-              "hand_of_justice",
-              "infinity_edge",
-              "steraks"
-            ],
             "karthus": [
               "jeweled_gauntlet",
               "shojin",
@@ -21912,7 +21906,7 @@
             "5级卡50慢D追3★",
             "核心3★后上人口"
           ],
-          "earlyTip": "OP.GG 排位统计（9,863 场 · 前四率 54.4% · 均名 4.35），推荐按5级慢搜节奏运营。",
+          "earlyTip": "OP.GG 排位统计（9,740 场 · 前四率 54.5% · 均名 4.34），推荐按5级慢搜节奏运营。",
           "unlockTip": "刚需条件：狂斧渐强音。",
           "warning": "本阵容强依赖【狂斧渐强音】，未拿到时勿强玩。",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
@@ -21923,9 +21917,9 @@
       "id": "imp_renekton_765d37",
       "name": "迅击鼓手 雷克顿（救生员值班中）",
       "tier": "A",
-      "winRate": 4.5,
-      "top4Rate": 53.1,
-      "avgPlace": 4.41,
+      "winRate": 4.3,
+      "top4Rate": 53.0,
+      "avgPlace": 4.42,
       "source": "OP.GG",
       "playstyle": "6级慢搜",
       "paceType": "reroll",
@@ -22028,17 +22022,17 @@
       "hasHeroAug": true,
       "sourceRanks": {
         "opgg": {
-          "rank": 16,
+          "rank": 19,
           "tier": "A",
-          "avgPlace": 4.41,
-          "top4": 53.07,
-          "winRate": 4.5,
+          "avgPlace": 4.42,
+          "top4": 53.05,
+          "winRate": 4.35,
           "tags": [
             "需:救生员值班中"
           ],
           "origName": "迅击鼓手 雷克顿（救生员值班中）",
           "url": "https://op.gg/zh-cn/tft/meta-trends/comps/e6bfb9e46e0e1f93c5bf0e650a559db3",
-          "count": 10660,
+          "count": 10812,
           "boardLayout": [
             {
               "id": "jax",
@@ -22115,7 +22109,7 @@
             "3-2 升6卡50慢D",
             "主C/主坦3★后上7/8"
           ],
-          "earlyTip": "OP.GG 排位统计（10,660 场 · 前四率 53.1% · 均名 4.41），推荐按6级慢搜节奏运营。",
+          "earlyTip": "OP.GG 排位统计（10,812 场 · 前四率 53.0% · 均名 4.42），推荐按6级慢搜节奏运营。",
           "unlockTip": "刚需条件：救生员值班中。",
           "warning": "本阵容强依赖【救生员值班中】，未拿到时勿强玩。",
           "positionTip": "前排坦克顶 1 排抗伤，核心输出沉底 4 排角落。"
